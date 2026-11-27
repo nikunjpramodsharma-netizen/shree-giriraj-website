@@ -64,6 +64,11 @@ export const PUBLISHED_ON: Record<string, string> = {
   "tenant-police-verification-mumbai": "2026-11-07",
   "under-construction-vs-ready-to-move-flat": "2026-09-16",
   "what-a-sale-deed-contains": "2026-09-08",
+  "borivali-vs-kandivali-vs-malad-west": "2026-11-27",
+  "buy-shop-office-borivali-kandivali-malad": "2026-11-27",
+  "charkop-mhada-row-house-for-sale": "2026-11-27",
+  "flats-by-budget-borivali-kandivali-malad": "2026-11-27",
+  "gorai-row-house-bungalow-for-sale": "2026-11-27",
   // Long form guides under /guides.
   "how-to-check-a-builder-rera-page": "2026-11-14",
   "new-projects-borivali-west": "2026-11-14",

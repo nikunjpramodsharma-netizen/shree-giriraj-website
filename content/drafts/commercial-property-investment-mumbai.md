@@ -53,6 +53,7 @@ relatedFaqs:
   - Is GST charged on commercial rent?
   - Can you get a loan on a commercial property?
 readNext:
+  - buy-shop-office-borivali-kandivali-malad
   - best-area-to-invest-in-mumbai
   - rental-yield-mumbai
   - rent-deposit-months-western-suburbs

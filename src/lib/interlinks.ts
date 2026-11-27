@@ -92,7 +92,7 @@ const SERVICE_MAP: Record<string, { tools: string[]; articles: string[]; service
   },
   "commercial-plots": {
     tools: ["rental-yield-calculator", "bmc-property-tax-calculator"],
-    articles: ["commercial-property-investment-mumbai", "ready-reckoner-rate-mumbai"],
+    articles: ["buy-shop-office-borivali-kandivali-malad", "commercial-property-investment-mumbai", "ready-reckoner-rate-mumbai"],
     services: ["investment-advisory", "resale-flats"],
   },
   interiors: {
@@ -102,7 +102,7 @@ const SERVICE_MAP: Record<string, { tools: string[]; articles: string[]; service
   },
   "mhada-paperwork": {
     tools: ["property-valuation-calculator-mumbai", "stamp-duty-calculator-mumbai", "capital-gains-calculator-property"],
-    articles: ["mhada-flat-transfer", "home-loan-on-mhada-flat", "mhada-allotment-letter", "how-to-buy-mhada-flat-in-resale"],
+    articles: ["mhada-flat-transfer", "home-loan-on-mhada-flat", "how-to-buy-mhada-flat-in-resale", "charkop-mhada-row-house-for-sale", "mhada-allotment-letter"],
     services: ["resale-flats", "rentals"],
   },
 };
@@ -111,7 +111,7 @@ const AREA_RECIPE = {
   services: ["resale-flats", "new-project-bookings", "rentals", "investment-advisory"],
   tools: ["stamp-duty-calculator-mumbai", "home-loan-emi-calculator", "property-valuation-calculator-mumbai", "rental-yield-calculator"],
   // Buying reads first: the area guides are where buyers land (audit 16 Nov 2026).
-  articles: ["property-rates-borivali-kandivali-malad", "1-bhk-price-borivali-kandivali-malad", "buy-first-flat-in-mumbai", "best-area-to-invest-in-mumbai", "rent-or-buy-borivali-kandivali-malad", "rent-deposit-months-western-suburbs"],
+  articles: ["property-rates-borivali-kandivali-malad", "borivali-vs-kandivali-vs-malad-west", "flats-by-budget-borivali-kandivali-malad", "1-bhk-price-borivali-kandivali-malad", "buy-first-flat-in-mumbai", "best-area-to-invest-in-mumbai", "rent-or-buy-borivali-kandivali-malad", "rent-deposit-months-western-suburbs"],
 };
 
 const TOOL_MAP: Record<string, { services: string[]; articles: string[] }> = {
@@ -290,7 +290,7 @@ const LISTING_RECIPE: Record<ListingIntent, { services: string[]; tools: string[
   sale: {
     services: ["resale-flats", "new-project-bookings", "investment-advisory"],
     tools: ["stamp-duty-calculator-mumbai", "carpet-area-calculator", "home-loan-emi-calculator"],
-    articles: ["1-bhk-price-borivali-kandivali-malad", "buy-first-flat-in-mumbai", "stamp-duty-and-registration-charges-mumbai", "carpet-area-vs-built-up-area"],
+    articles: ["flats-by-budget-borivali-kandivali-malad", "1-bhk-price-borivali-kandivali-malad", "buy-first-flat-in-mumbai", "stamp-duty-and-registration-charges-mumbai", "carpet-area-vs-built-up-area"],
   },
   rent: {
     services: ["rentals", "interiors"],

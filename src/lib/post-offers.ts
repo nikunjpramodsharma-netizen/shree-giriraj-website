@@ -304,6 +304,46 @@ export const POST_OFFERS: Record<string, PostOffer> = {
     button: "Get a real price",
     intentKey: "intentBuy",
   },
+  "charkop-mhada-row-house-for-sale": {
+    heading: "Looking at a Charkop row house?",
+    body: "We check the allotment, the transfer history and the permissions before you pay a token, and handle the MHADA transfer with the Mumbai Board. Kandivali West is part of our everyday patch.",
+    whatsapp:
+      "Hi Shree Giriraj, I am looking for a row house in Charkop, sector ___. My budget is about ___.",
+    button: "Find Charkop row houses",
+    intentKey: "intentBuy",
+  },
+  "gorai-row-house-bungalow-for-sale": {
+    heading: "Looking for a row house or bungalow in Gorai?",
+    body: "We check the papers before you pay a token and handle any MHADA transfer with the Mumbai Board. Borivali West is our home suburb, and the office is in Chikoowadi.",
+    whatsapp:
+      "Hi Shree Giriraj, I am looking for a row house or bungalow in Gorai. My budget is about ___.",
+    button: "Find homes in Gorai",
+    intentKey: "intentBuy",
+  },
+  "borivali-vs-kandivali-vs-malad-west": {
+    heading: "Still choosing between Borivali, Kandivali and Malad?",
+    body: "Tell us the size, your budget and where you work. We send the flats that fit in the suburb that suits you, usually the same day. Free, with no obligation.",
+    whatsapp:
+      "Hi Shree Giriraj, I am choosing between Borivali, Kandivali and Malad West. I need a ___ BHK, my budget is about ___ and I work in ___.",
+    button: "Get my shortlist",
+    intentKey: "intentBuy",
+  },
+  "buy-shop-office-borivali-kandivali-malad": {
+    heading: "Buying a shop or office?",
+    body: "We shortlist shops and offices to buy in Borivali, Kandivali and Malad, check the building's commercial use and papers, and see the purchase through to registration.",
+    whatsapp:
+      "Hi Shree Giriraj, I want to buy a ___ (shop or office) in ___. My budget is about ___.",
+    button: "Find shops and offices",
+    intentKey: "intentBuy",
+  },
+  "flats-by-budget-borivali-kandivali-malad": {
+    heading: "Know your budget? See the flats it reaches",
+    body: "Send your budget, the size and the suburb you prefer. We reply with the flats that fit and the cash you need on top, usually the same day.",
+    whatsapp:
+      "Hi Shree Giriraj, my budget is about ___ for a ___ BHK in ___. What can I get?",
+    button: "Get flats in my budget",
+    intentKey: "intentBuy",
+  },
   "sell-flat-in-mumbai": {
     heading: "Selling your flat? Start with the registered sales near it",
     body: "Send us the society, size and floor. We reply with recent registered sales near your building and a fair listing price, then bring buyers who can complete and prepare the papers their bank asks for. Borivali, Kandivali and Malad.",

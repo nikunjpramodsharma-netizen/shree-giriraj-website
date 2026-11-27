@@ -69,6 +69,7 @@ relatedFaqs:
   - Which is better for investment, Borivali or Kandivali?
   - Is Borivali a posh area in Mumbai?
 readNext:
+  - borivali-vs-kandivali-vs-malad-west
   - rental-yield-mumbai
   - how-to-invest-in-real-estate-india
   - first-investment-flat-small-budget-mumbai

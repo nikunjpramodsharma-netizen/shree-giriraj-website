@@ -42,6 +42,8 @@ relatedFaqs:
   - Do I need to be in a particular income group to buy a MHADA flat?
   - Can I get a home loan on a MHADA resale flat?
 readNext:
+  - charkop-mhada-row-house-for-sale
+  - gorai-row-house-bungalow-for-sale
   - can-we-sell-mhada-flat
   - home-loan-on-mhada-flat
   - encumbrance-certificate

@@ -388,7 +388,7 @@ const PAGES: Record<string, Omit<AreaPage, "slug" | "name">> = {
       pocketsNote: "Asking rates per square foot as reported, with the portal and month. Asking is not the registered price.",
       pocketScenes: [
         { kicker: "West · Gujarati heart", title: "Mahavir Nagar", text: "It is about 450 metres from the Kandivali West metro. It has the MCA gymkhana, good schools and a vegetarian Khau Galli across several lanes. The highest asking rate in the West.", image: { src: "/premium/metro-entrance.jpg", alt: "The concourse of a modern metro station" } },
-        { kicker: "West · the MHADA grid", title: "Charkop", text: "Sectors have been cut by twelve metre roads and six metre lanes since 1986, with mangroves at Sector 8. A 53 society complex is heading for cluster redevelopment, where several societies are rebuilt together. It would triple each owner's carpet area.", image: { src: "/premium/mumbai-aerial-green.jpg", alt: "Towers of the western suburbs among trees, with the creek and mangroves beyond" } },
+        { kicker: "West · the MHADA grid", title: "Charkop", text: "Sectors have been cut by twelve metre roads and six metre lanes since 1986, with mangroves at Sector 8. Elsewhere in Kandivali West, in Ekta Nagar, the 53 society Chhatrapati Shivaji Raje Complex, another MHADA layout, is heading for cluster redevelopment, where several societies are rebuilt together. It would take most homes from about 225 to about 610 sq ft.", image: { src: "/premium/mumbai-aerial-green.jpg", alt: "Towers of the western suburbs among trees, with the creek and mangroves beyond" } },
         { kicker: "East · against the forest", title: "Thakur Village and Lokhandwala", text: "Thakur Village has about 50,000 people over two square kilometres, with wide internal roads and Thakur College since 1992. Lokhandwala Township beside it is the East's premium gated address.", image: { src: "/premium/u/tower-03.jpg", alt: "The city's towers glowing at night, seen from above" } },
         { kicker: "East · the new Kandivali", title: "Akurli Road", text: "Mahindra's plant has stood here since 1948. Beside it are Mahindra Vista, Godrej Reserve on 18.5 acres, Kalpataru and Lodha, with Growel's 101 at the highway end.", image: { src: "/premium/u/tower-14.jpg", alt: "A large residential complex with its windows lit at night" } },
       ],
@@ -525,7 +525,7 @@ const PAGES: Record<string, Omit<AreaPage, "slug" | "name">> = {
       },
       {
         q: "Is Charkop in Kandivali West?",
-        a: "Yes. Charkop is a planned MHADA layout on the western side of Kandivali, with sectors cut by twelve metre roads and six metre lanes since 1986, and mangroves at Sector 8. Sectors 2 and 4 ask 25,950 to 26,150 rupees per sq ft and Sector 3 about 27,700. A 53 society complex is heading for cluster redevelopment, where several societies are rebuilt together.",
+        a: "Yes. Charkop is a planned MHADA layout on the western side of Kandivali, with sectors cut by twelve metre roads and six metre lanes since 1986, and mangroves at Sector 8. Sectors 2 and 4 ask 25,950 to 26,150 rupees per sq ft and Sector 3 about 27,700. Charkop's row houses sit in the same MHADA layout, and their resale follows the Board's transfer rules.",
       },
       {
         q: "How do I check a new launch in Kandivali West?",
@@ -537,7 +537,8 @@ const PAGES: Record<string, Omit<AreaPage, "slug" | "name">> = {
       { label: "Wikipedia, Kandivli railway station, opened 1907", url: "https://en.wikipedia.org/wiki/Kandivli_railway_station" },
       { label: "Wikipedia, Mahavir Nagar", url: "https://en.wikipedia.org/wiki/Mahavir_Nagar" },
       { label: "Charkop sites and services scheme, 1986, MHADA layout", url: "https://www.slideshare.net/slideshow/charkop-sector-1-sites-services-scheme-1/33065368" },
-      { label: "Dwello, Chhatrapati Shivaji Raje Complex cluster redevelopment", url: "https://dwello.in/news/kandivalis-big-upgrade-53-residential-societies-eye-cluster-redevelopment-plans" },
+      { label: "Dwello, 28 January 2026, Chhatrapati Shivaji Raje Complex: 53 MHADA societies, 3,488 families, 225 sq ft homes, about 610 sq ft proposed", url: "https://dwello.in/news/kandivalis-big-upgrade-53-residential-societies-eye-cluster-redevelopment-plans" },
+      { label: "Housing.com, Chatrapati Shivaji Raje Complex, Ekta Nagar, Kandivali West", url: "https://www.housing.com/in/buy/projects/page/237046-chatrapati-shivaji-raje-complex-by-reputed-builder-in-kandivali-west" },
       { label: "Thakur Group, about the company and Thakur Village", url: "https://www.thakurgroupofcos.com/about/index.html" },
       { label: "Wikipedia, Yellow Line (Metro 2A) stations and dates", url: "https://en.wikipedia.org/wiki/Yellow_Line_(Mumbai_Metro)" },
       { label: "Wikipedia, Line 7 (Mumbai Metro) stations and dates", url: "https://en.wikipedia.org/wiki/Line_7_(Mumbai_Metro)" },

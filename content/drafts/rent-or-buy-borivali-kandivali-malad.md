@@ -69,6 +69,7 @@ relatedFaqs:
   - How long must I stay for buying to win?
   - Is a rent vs buy calculator accurate?
 readNext:
+  - borivali-vs-kandivali-vs-malad-west
   - rental-yield-mumbai
   - 1-bhk-price-borivali-kandivali-malad
   - rent-deposit-months-western-suburbs

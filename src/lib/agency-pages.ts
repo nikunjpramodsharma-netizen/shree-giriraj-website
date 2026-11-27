@@ -137,7 +137,7 @@ export const AGENCY_PAGES: AgencyPage[] = [
       "Kandivali West runs from family societies near the metro to the planned MHADA sectors of Charkop. We know each of them by building, not just by name.",
     pockets: [
       { name: "Mahavir Nagar", line: "the Gujarati heart of the West, about 450 metres from the Kandivali West metro, with good schools and a row of food lanes." },
-      { name: "Charkop", line: "MHADA sectors laid out since 1986, with a 53 society complex heading for cluster redevelopment." },
+      { name: "Charkop", line: "MHADA sectors laid out since 1986, cut by twelve metre roads, with flats and row houses and mangroves at Sector 8." },
       { name: "Dahanukarwadi", line: "more space for the money, a short ride from Mahavir Nagar." },
       { name: "The Link Road towers", line: "the newer buildings, where we check the occupancy certificate and the maintenance first." },
     ],

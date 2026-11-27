@@ -68,6 +68,8 @@ relatedFaqs:
   - What salary do I need to buy a 1 BHK in Mumbai?
   - Is there a 1 BHK under 80 lakh in these suburbs?
 readNext:
+  - flats-by-budget-borivali-kandivali-malad
+  - borivali-vs-kandivali-vs-malad-west
   - buy-first-flat-in-mumbai
   - best-area-to-invest-in-mumbai
   - carpet-area-vs-built-up-area
