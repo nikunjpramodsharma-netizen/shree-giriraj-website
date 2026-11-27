@@ -70,6 +70,9 @@ function entriesFor(
   }));
 }
 
+/** The date the service page bodies were last edited, in any locale. */
+const SERVICES_LASTMOD = "2026-11-18";
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [posts, pages, projects] = await Promise.all([
     client.fetch<LocaleIndexRow[]>(postLocaleIndexQuery).catch(() => []),
@@ -90,8 +93,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // only and this listed them as such; they now carry Hindi, Marathi and
     // Gujarati bodies, and any locale that lost its body would drop out of
     // both the cluster and the sitemap together.
+    //
+    // lastmod is the date the service bodies were last edited (18 November
+    // 2026: the Hindi, Marathi and Gujarati bodies lost their last English
+    // sections). Google last crawled /hi/services/commercial-plots on 19
+    // September and still judged it from that crawl in late November; a
+    // truthful lastmod gives it a reason to come back. Move the date whenever
+    // the service copy changes.
     const locales = getRepoService(slug) ? repoServiceLocales(slug) : LOCALES;
-    out.push(...entriesFor(`/services/${slug}`, locales, undefined, 0.8));
+    out.push(...entriesFor(`/services/${slug}`, locales, SERVICES_LASTMOD, 0.8));
   }
   out.push(...entriesFor("/projects", LOCALES, undefined, 0.6));
   out.push(...entriesFor("/blog", LOCALES, undefined, 0.6));
