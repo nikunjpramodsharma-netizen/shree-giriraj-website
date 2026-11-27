@@ -206,35 +206,28 @@ The PMAY-U 2.0 guidelines set out the route:
 ## Common questions
 
 **Does a bank need a MHADA NOC for a home loan?**
-Yes. Before a bank or housing finance company takes a MHADA flat as security, it needs MHADA's written consent. The owner applies for it. Lottery winners get it in the IHLMS 2.0 app, and owners on Form 4.
+Yes. Before a bank or housing finance company takes a MHADA flat as security, it needs MHADA's written consent, which the owner applies for. Lottery winners get it in the MHADA IHLMS 2.0 app, and owners and resale buyers file Form 4 with the Estate Manager, a notified service with a limit of 12 working days from MHADA's notification of 13 July 2015.
 
-**How do I get a NOC from MHADA for a home loan?**
-A lottery winner logs in to MHADA IHLMS 2.0 and opens Application List. Then they choose the winning application, tap Apply for NOC, submit the details and download the NOC.
+**How do lottery winners get the MHADA home loan NOC?**
+Log in to MHADA IHLMS 2.0, open Application List, choose the winning application, tap Apply for NOC, fill in the details and submit, then tap Download NOC and give it to your bank. Start the bank paperwork early, as MHADA's FAQ says the first 10 percent is due within 30 to 45 days under the Provisional Offer Letter.
 
-An owner or resale buyer files Form 4 with the Estate Manager. The file has these papers:
-
-- A self declaration
-- Dues receipts
-- Any earlier lender's no dues certificate
-- The allotment letter, with the stamp duty receipts for every change of hands
+**How do owners get the MHADA NOC for a mortgage loan?**
+Owners file Form 4 with the Estate Manager for their division. The file needs a self declaration in MHADA's format, a no dues certificate from any earlier lender, certified receipts for all arrears and the current month, and the allotment letter with the stamp duty receipts for every change of hands. Form 4 names the lender, so choose your bank first.
 
 **Can I get a home loan on a MHADA resale flat?**
-Yes. The Mumbai Board's forms point to the buyer being on its record before the loan NOC. The Form 4 affidavit lists paying the seller as a reason for the loan. The person MHADA allotted the flat to swears it. So plan the transfer and the loan together. Match the two timelines before you agree a payment date with the seller.
+Yes. The Mumbai Board's forms point to the buyer being on its record before the loan NOC, because the Form 4 affidavit lists paying the seller as a reason for the loan and is sworn by the person MHADA allotted the flat to. Plan the transfer and the loan NOC as one timeline before you agree a payment date with the seller.
 
-**How long does the MHADA NOC for a home loan take?**
-For owners and resale buyers, the NOC to mortgage a flat has a notified limit of 12 working days. That limit is in MHADA's notification of 13 July 2015. Lottery winners apply in the IHLMS 2.0 app. An early start keeps the loan ready for the payments the Provisional Offer Letter schedules.
+**Can I change my bank after getting a MHADA loan NOC?**
+Yes. MHADA's lottery FAQ allows a fresh NOC application for a different bank once you cancel the NOC you submitted earlier. For owners, Form 4 names the lender, so a new bank means a new application. Keep the dues receipts and the allotment letter ready so the second file goes through quickly.
 
-**Is there a MHADA home loan calculator?**
-No separate one is needed, because a MHADA flat's EMI is worked out like any other home loan. Enter the loan amount, your lender's rate and the tenure in a home loan EMI calculator. Add stamp duty and registration to see the full cost of the flat.
+**Is there a MHADA home loan interest rate?**
+No, MHADA gives the NOC and does not set a rate. Your bank or housing finance company sets the rate, as it would for any other flat, and rates change, so compare lenders on the day you apply. A MHADA flat's EMI works like any other loan, so a standard home loan EMI calculator gives the instalment.
 
-**Can I apply for a new loan NOC if I choose a different bank?**
-Yes. MHADA's lottery FAQ allows a new loan NOC application once you cancel the one you submitted earlier. For PMAY, the guidelines say that if you move a loan to another lender, the subsidy cannot be claimed again. A borrower who had not claimed it before moving the loan cannot claim it afterwards.
-
-**Can I take a mortgage loan on my MHADA property for renovation?**
-Yes, the Mumbai Board's Form 4 affidavit names renovating the flat as one of the reasons for a loan. The owner files Form 4 for the NOC, and the lender decides the amount and the rate. The same form covers paying off an earlier lender.
+**Can I take a mortgage loan on my MHADA flat for renovation?**
+Yes, the Mumbai Board's Form 4 affidavit names renovating the flat as one of three reasons for a loan, alongside paying off a previous lender and paying the balance to the seller. The owner files Form 4 for the NOC, and the lender decides the amount and the rate.
 
 **Is the PMAY subsidy available on a MHADA flat?**
-Possibly. PMAY-U 2.0 covers families earning up to ₹9 lakh with no pucca house anywhere in India. The loan can be up to ₹25 lakh, for a house up to ₹35 lakh. The subsidy is 4 percent on the first ₹8 lakh, up to ₹1.80 lakh for loans longer than five years. A MHADA allotment may fall under the 20 year exclusion, so confirm before counting on it.
+Possibly. PMAY-U 2.0 covers families earning up to 9 lakh rupees a year with no pucca house anywhere in India, a loan up to 25 lakh and a house value up to 35 lakh. The subsidy is 4 percent on the first 8 lakh, up to 1.80 lakh rupees. A MHADA allotment in the last 20 years may count against you, so confirm on the PMAY-U 2.0 portal.
 
 ---
 

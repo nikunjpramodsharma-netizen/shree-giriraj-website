@@ -191,32 +191,26 @@ The practical steps are simple:
 
 ## Common questions
 
-**Who pays property tax on a MHADA flat?**
-The BMC bills it as a percentage of capital value. MCGM's residential rates add up to 0.775 percent a year, and the water lines can differ with a metered connection. The Regulations make the society, or the allottees where there is no society, responsible for municipal taxes. Homes of 500 sq ft carpet or less are exempt.
+**How do I pay MHADA lease rent and service charges online?**
+Mumbai Board allottees pay online at consumermb.mhada.gov.in, the Board's billing portal. Enter the consumer number printed on your Board bill or rent receipt, enter your mobile number and confirm the one time password, then view the bill, pay it and save the receipt. As checked on 16 November 2026, the portal also links the Konkan, Pune, Nashik, Nagpur, Amravati and Aurangabad boards.
+
+**Who sends the bill for a MHADA flat?**
+Three bodies can bill a MHADA flat. The Mumbai Board charges ground rent, rent and service charges until a society takes over, and the registered housing society then bills your share of common services, ground rent and taxes. The BMC (MCGM) bills property tax on the flat's capital value. Each bill covers a different thing, so keep all three sets of receipts.
+
+**What is ground rent and lease rent on a MHADA flat?**
+Both are charges for the land under the building. Until a society is registered, the allottee pays ground rent to the Estate Manager by the 5th of every month from the date of allotment. Once the society is registered, the Board leases the land to it for 90 years, and the society pays lease rent each year at 2½ percent of the premium of land.
 
 **What are MHADA service charges?**
-They are the Board's charges for common services such as water, a watchman and a sweeper. Under Regulation 27 they are shared among the tenants of each building. Where a society exists, it bills your share.
+MHADA service charges pay for common services such as water, a watchman, a sweeper, an electrician and a plumber. Regulation 27 says the Board shares them among the tenants of each building where it provides these services. The society, or the Board where there is no society, tells each allottee their share and should show the break up of each item.
 
-**What is ground rent on a MHADA flat?**
-It is the rent for the land under the building. Until a society is registered, the allottee pays it to the Estate Manager by the 5th of every month. Afterwards the society pays lease rent on the land.
+**Who pays property tax on a MHADA flat?**
+The BMC bills property tax on a MHADA flat, and your society normally passes your share on in its bill. The Regulations make the society, or the allottees where there is no society, responsible for municipal taxes. MCGM's residential rates add up to 0.775 percent of capital value a year, so a ₹60,00,000 capital value gives ₹46,500. Homes of 500 sq ft carpet or less are exempt, and the tax is separate from service charges.
 
-**Do dues need to be clear before a MHADA NOC?**
-Yes for a sale, where Regulation 25 requires the buyer to have paid all dues to the Board. The transfer checklist asks for a certified copy of the latest receipt showing no arrears of rent.
+**Do I need to clear MHADA dues before selling or getting a NOC?**
+Yes. For a sale, Regulation 25 lets the society permit the transfer only after five years from allotment and once the buyer has paid all dues to the Board. The Mumbai Board's transfer checklist asks for the latest receipt showing no arrears of rent. A no dues certificate is a separate service on Form 3, with a limit of 19 working days.
 
-**Can I pay MHADA service charges online?**
-The Board announced online payment of service charges for its tenants in 2021, and its Estate Management page links a Mumbai Board billing portal. Check that your flat is on it.
-
-**How long does a no dues certificate take?**
-The notified limit is 19 working days, as our [MHADA NOCs guide](/blog/mhada-noc-online) lists from the Right to Public Services notification.
-
-**Is property tax separate from MHADA service charges?**
-Yes. Property tax is the BMC's. Service charges are for common services and are billed by the Board or the society.
-
-**How do I pay MHADA lease rent online?**
-Mumbai Board allottees pay at consumermb.mhada.gov.in by entering their consumer number and confirming a one time password on their mobile. Once a society is registered and holds the lease, the society pays lease rent to the Board and bills members their share.
-
-**Do I need to clear dues before selling my MHADA flat?**
-Yes, the buyer must have paid all dues to the Board before the society can permit the sale under Regulation 25. In practice the seller clears them and hands over the latest receipt, which the Board's transfer checklist asks for.
+**What happens if there are arrears on a MHADA flat?**
+MHADA can recover unpaid dues with interest, as arrears of land revenue under sections 67 and 180 of the Maharashtra Housing and Area Development Act, 1976. The allotment form leaves the interest rate blank, so we quote none. Ask the Estate Manager's office or your society for a statement, pay the Board, society and BMC dues, and keep every receipt.
 
 ---
 

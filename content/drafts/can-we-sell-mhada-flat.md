@@ -165,40 +165,28 @@ No. The Regulations state that the part dealing with transfer of tenements does 
 ## Common questions
 
 **Can I sell a MHADA flat after 5 years?**
-Five years from allotment is the earliest point at which the society may permit a transfer. The Board's written permission is still needed. The buyer must fall in the scheme's income group, and dues must be clear. Five years is a condition, not a release.
-
-**What are the MHADA transfer fees?**
-The Mumbai Board's published schedule is 45 rupees per square foot for LIG, capped at 15,000 rupees. It is 55 for MIG, capped at 25,000, and 60 for HIG, capped at 35,000. These were checked on 9 September 2026. The Board may also make its permission conditional on a share of the unearned increase, up to fifty percent. Confirm both before you price the flat.
-
-**What happens if a MHADA flat is sold without permission?**
-The Board may declare the transfer invalid and treat the buyer as an unauthorised occupant. It refunds the allottee's original payment without interest, less rent. The Board does not refund the buyer's purchase price.
-
-**Can a MHADA flat be gifted within the family?**
-Yes, with the Chief Officer's permission. The Regulations allow a tenement to move to another member of the allottee's family in these cases:
-
-- The allottee is transferred in service.
-- The allottee secures other accommodation.
-- The allottee leaves the area.
-- The allottee wishes to transfer to a family member.
-
-It is still an application, and the family member undertakes to abide by the Regulations.
-
-For the duty on a gift deed, see [stamp duty on a gift deed](/blog/gift-deed-stamp-duty-maharashtra).
-
-**Does the buyer need to be from the same income group?**
-Yes. For EWS, LIG and MIG schemes, the buyer must be in one of those groups. For HIG schemes, the buyer must be in the same group. The income affidavit and proof in the Board's document list establish this.
-
-**Can we sell a MHADA lottery flat?**
-Yes, a MHADA lottery flat can be sold under the same rules as any other MHADA tenement. Five years must pass from allotment, the Board and the society must give written permission, and the buyer must fit the scheme's income group.
+Yes, but only with two written permissions. Five years from allotment is the earliest point at which the society may consent, and the Board's written permission is needed on top. The buyer must also be in the scheme's income group and must have cleared all dues to the Board. Five years is a condition, not a release.
 
 **Can I sell my MHADA flat before 5 years?**
-No, not by sale. Under the 1981 Regulations the society may consent only after five years from allotment. A transfer within the family is a separate route, with the Chief Officer's permission.
+No, not by sale. Under the 1981 Regulations the society may consent only after five years from allotment, and the Board's permission is needed on top. A transfer within the family is a separate route with the Chief Officer's permission, for cases such as the allottee being transferred in service or leaving the area.
+
+**Can we sell a MHADA lottery flat?**
+Yes, a MHADA lottery flat can be sold under the same rules as any other MHADA tenement. Five years must pass from allotment, the Board and the society must give written permission, and the buyer must fit the scheme's income group. Check the allotment letter first, as some schemes set a longer period.
+
+**What happens if a MHADA flat is sold without permission?**
+The Board may declare the transfer invalid, and the buyer is then treated as an unauthorised occupant who may be asked to leave under Chapter VI of the Act. The Authority refunds the original allottee's payment without interest, less rent. The refund goes to the allottee, not the buyer, so the buyer's money is a matter between buyer and seller.
+
+**What papers does the MHADA Board want for a sale or transfer?**
+The Mumbai Board publishes a fourteen item list for transfer of tenancy rights, with an application in the prescribed format to the Estate Manager's office. It includes the reason for the transfer, the original tenement holder's NOC, the society's NOC or an affidavit that no society exists, an income affidavit, proof of income, photographs, the latest rent receipt showing no arrears and the receipted transfer charges.
+
+**Can the Board take a share of the profit when I sell a MHADA flat?**
+It can. The Regulations let the Board grant permission with conditions, and one named condition is a share of the unearned increase, the rise in the flat's value since allotment. The share cannot be more than fifty percent and is at the Authority's discretion, so ask before you agree a price.
 
 **How long does MHADA sale permission take?**
-MHADA's notified time limit for sale permission is 15 working days from a complete application, under the Right to Public Services Act. The transfer of tenement into the buyer's name has its own limit of 23 working days.
+MHADA's notified time limit for sale permission is 15 working days from a complete application, under the Right to Public Services Act. The transfer of tenement into the buyer's name, on Form 1, has its own limit of 23 working days. Both are counted from a complete file.
 
 **Can a MHADA flat be sold on a power of attorney?**
-A power of attorney does not replace the Board's written permission. Under the 1981 Regulations, any transfer made without that permission can be declared invalid. So the permissions come first, whatever the buyer and seller sign between themselves.
+No. A power of attorney does not replace the Board's written permission, and under the 1981 Regulations any transfer made without that permission can be declared invalid, with the buyer treated as an unauthorised occupant. The permissions come first, whatever the buyer and seller sign between themselves.
 
 ---
 

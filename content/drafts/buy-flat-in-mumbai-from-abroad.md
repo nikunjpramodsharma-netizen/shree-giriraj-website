@@ -218,38 +218,29 @@ Tax rules apply to NRI purchases and rents, so speak to a chartered accountant.
 
 ## Common questions
 
-**Can an NRI register a flat without coming to India?**
-Yes, an NRI can register a flat in Mumbai through an attorney, if the power of attorney gives that power. Section 33 of the Registration Act recognises a POA signed abroad before a notary, judge, magistrate or Indian consul. On request, we check with the Sub Registrar's office what it needs for your document.
+**Can an NRI register a flat in Mumbai without coming to India?**
+Yes, an NRI can register a flat in Mumbai through an attorney, if the power of attorney gives that power. Section 33 of the Registration Act recognises a power of attorney signed abroad before a notary, judge, magistrate or Indian consul. The attorney presents the document at the Sub Registrar's office, where registration puts the sale on the public record.
 
-**Is a power of attorney notarised in the US valid in India?**
-A US power of attorney signed before a notary public is recognised under section 33 of the Registration Act. The US is a Hague Convention country, so an apostille is the usual extra step. The MEA says an apostilled document needs no further attestation in India.
+**Is a power of attorney notarised abroad valid in India?**
+Yes, if a notary public, a court, a judge or magistrate, an Indian consul or a representative of the Central Government witnessed and authenticated it, under section 33(1)(c) of the Registration Act. India has been in the Hague Apostille Convention since 2005, so a document apostilled in another member country needs no further attestation, says the Ministry of External Affairs.
 
-**Does the power of attorney need to be registered in Maharashtra?**
-A power of attorney signed abroad must be stamped in Maharashtra within three months of first arriving there. That is section 18 of the Stamp Act. Whether it must also be registered depends on its powers, so ask your lawyer.
+**Does a power of attorney signed abroad need stamping in Maharashtra?**
+Yes. A paper signed only outside Maharashtra may be stamped within three months after it is first received in the State, under section 18 of the Maharashtra Stamp Act. If a private person cannot stamp it, it goes to the Collector within those three months. Whether it must also be registered depends on what it says, so ask your lawyer.
 
 **How much is stamp duty on a power of attorney in Maharashtra?**
-Stamp duty on a power of attorney in Maharashtra is 500 rupees under Article 48. That covers a POA to register documents, for one transaction, or for general use. A POA to sell property, given for money, pays the same duty as a sale deed on the market value.
+Stamp duty on a power of attorney in Maharashtra is 500 rupees under Article 48, for a POA to register documents, for one transaction or for general use, on the department's master copy dated 31 July 2026. A POA to sell property, given for money, pays the same duty as a sale deed on the market value, so keep a purchase POA to buying and registering.
 
 **How do I get a power of attorney attested at an Indian consulate?**
-An Indian consul or vice consul can attest a power of attorney for use in India, and section 33(1)(c) of the Registration Act recognises it. In a Hague Convention country, an apostille from that country's own authority is the usual route instead. Check the Indian mission's website for your country, as steps and fees differ.
+An Indian consul or vice consul can authenticate a power of attorney for use in India, and section 33(1)(c) of the Registration Act recognises it. If your country is not in the Hague Apostille Convention, the Indian embassy or consulate handles the attestation. Check the page for your country on the Indian mission's website, because the steps and fees differ.
 
 **Can the attorney sign the agreement and register the flat?**
-An attorney can sign the agreement for sale and present it for registration, if the POA names both powers. Your lawyer should list those powers in the POA itself.
-
-**How long does it take to buy a flat from abroad?**
-No rule fixes how long a purchase from abroad takes. The one legal clock is section 18 of the Maharashtra Stamp Act: three months from the POA's first arrival in the State to stamp it. So sign and courier the POA early.
+Yes, if the power of attorney gives those powers. A well drafted POA for one purchase names the flat by address, floor and area, the exact powers, such as signing the agreement, paying money, presenting the document for registration and taking possession, and where the powers end. Your own lawyer drafts it.
 
 **Which documents does an NRI need to buy a flat?**
-An NRI buyer usually needs a passport, an OCI card if held, overseas address proof, photographs and a PAN card if held. The attorney's identity papers are also needed. Your lawyer and the registration office confirm the final list.
-
-**Can I pay from a foreign account?**
-An NRI can pay by inward remittance from a foreign account through the bank, or from an NRE, FCNR(B) or NRO account. The RBI says travellers' cheques and foreign currency notes are not allowed. Always take a written receipt.
-
-**Can a family member act as my attorney?**
-A parent, sibling or other family member in Mumbai can act as your attorney under the POA. Many NRIs choose family for this. Choose someone you trust, because the POA gives them real powers.
+Keep scans ready of your passport, your OCI card if you hold one, overseas address proof, passport size photographs, your PAN card if you hold an Indian one, the bank details of your NRE or NRO account and the attorney's identity and address documents. Your lawyer and the registration office confirm the final list.
 
 **What is the safest way to see a flat from abroad?**
-The safest way to see a flat from abroad is a live video walk through, followed by scans of the papers. Family can join the call. Check the MahaRERA record and the occupancy certificate before paying a token.
+The safest way is a live video walk through on a WhatsApp video call at a time that suits your time zone, followed by a recorded walk through and photographs of each paper. Family in Mumbai can join the call or visit for you. Check the MahaRERA record and the occupancy certificate before paying a token.
 
 ---
 

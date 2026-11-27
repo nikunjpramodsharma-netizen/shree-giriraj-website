@@ -215,34 +215,28 @@ We are a MahaRERA registered agency, number A51800005726, in real estate since 1
 ## Common questions
 
 **How much money do I need to buy a flat in Mumbai?**
-On a 1.2 crore rupee flat in Mumbai you need about 37.5 lakh rupees of your own money. That is a 30 lakh down payment plus 7.5 lakh of stamp duty and registration. That assumes a bank lends 90 lakh, the RBI's 75 percent limit. A woman buying alone needs about 36.3 lakh.
+On a 1.2 crore rupee flat you need about 37.5 lakh rupees of your own money: a 30 lakh down payment plus 7.5 lakh of stamp duty and registration. That assumes the bank lends 90 lakh, the RBI's 75 percent limit above 75 lakh. A woman buying in her sole name needs about 36.3 lakh. Brokerage and fit out come on top.
 
-**How much down payment do I need for a home loan?**
-You need at least 20 percent down on a home loan of 30 to 75 lakh rupees, and 25 percent above that. The bands are in paragraph 111 of the RBI's credit facilities directions. Stamp duty and registration are not financed, so pay them in addition.
-
-**Which documents does a first time buyer need?**
-A first time buyer needs identity and address proof, income proof and bank statements for the loan. For the flat, check the past sale deeds, the encumbrance search, the occupancy certificate and the society papers. For a new project, check the MahaRERA registration.
-
-**Should my first flat be resale or new?**
-A resale flat suits most first buyers because you see the building and take the keys at registration. A new project often asks less per square foot and lets you pay in stages, but you wait for possession.
-
-**Is the token amount refundable?**
-A token is refundable only on the terms written on its receipt, so agree them before you pay. For a new project, RERA section 13 stops a promoter taking more than 10 percent of the price before a registered agreement for sale.
-
-**What is the first thing to do when buying a flat?**
-The first step in buying a flat is to get a home loan sanction letter, which tells you how much a bank will lend. Add your savings to it, then take off stamp duty, registration and brokerage. What is left is your price ceiling.
+**What is the first step in buying a first flat?**
+The first step is a home loan sanction letter, the bank's written promise of how much it will lend, before you choose a flat. Add your savings, then take off stamp duty, registration and brokerage, and what is left is your price ceiling. Most banks cap total EMIs at 50 to 55 percent of net monthly pay.
 
 **Can I buy a flat on a 70,000 rupee salary?**
-A take home pay of 70,000 rupees can support a home loan of about 43 lakh rupees. That assumes a bank allows half of it for the EMI. That is an EMI of 35,000 at SBI's starting rate of 7.50 percent over 20 years. Other EMIs reduce it.
+Yes, with a loan of about 43 lakh rupees. That assumes a bank allows half of 70,000 rupees for the EMI, which is 35,000, at SBI's starting rate of 7.50 percent over 20 years. Other EMIs reduce the figure, and you still pay the down payment, stamp duty and registration from your own money.
+
+**Should my first flat be resale or under construction?**
+A resale or ready flat suits most first buyers, because you see the building and the society on day one and take the keys at registration. An under construction flat often asks less per square foot and lets you pay in stages, but you wait for possession on a promised date.
+
+**Is the token amount refundable?**
+A token is refundable only on the terms written on its receipt, so agree them before you pay: the amount, the flat, the date and what happens if either side steps back. For a new project, RERA section 13 stops a promoter taking more than 10 percent of the price before a registered agreement for sale.
+
+**Which papers should I check before paying a token?**
+Check six papers: the chain of past sale deeds with Index 2, an encumbrance search, the occupancy certificate, the society share certificate and dues, the society no objection letter and, for a new project, the MahaRERA registration. Together they show the seller owns the flat, nothing is registered against it and the building is cleared for living.
 
 **Is there a stamp duty benefit for a first time home buyer in Mumbai?**
-Maharashtra has no separate stamp duty rate for a first time buyer. A woman buying in her sole name pays 5 percent instead of 6. That concession comes from the state's order of 31 March 2021. On a 1.2 crore flat it saves 1.2 lakh rupees.
+No, Maharashtra has no separate stamp duty rate for a first time buyer. A woman buying in her sole name pays 5 percent instead of 6 percent, under the state's order of 31 March 2021, which saves 1.2 lakh rupees on a 1.2 crore rupee flat.
 
-**Do I need a lawyer to buy a flat?**
-Every flat's papers should be read by someone who knows them before you pay a token. We read the title, the society papers and the registered record first. For a complex title, a property lawyer's opinion is worth having.
-
-**What is the difference between an agreement for sale and a sale deed?**
-An agreement for sale is the contract signed before a sale is complete, while a sale deed is the final document that transfers ownership. The agreement should state the payment dates and the possession date. Our sale deed guide shows what goes in the deed.
+**What should I do after I move into a new flat?**
+Apply for the share certificate in your name, move the BMC property tax bill to your name, and keep the agreement, receipts, Index 2 and society papers together in one file. These three steps complete the purchase after you take the keys, the possession letter and the society's receipt for dues.
 
 ---
 

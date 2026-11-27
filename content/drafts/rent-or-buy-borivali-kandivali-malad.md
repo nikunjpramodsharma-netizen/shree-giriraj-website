@@ -217,34 +217,28 @@ So the same monthly outgo could rent a 2 BHK with room to spare, or a 3 BHK near
 ## Common questions
 
 **Is it better to rent or buy in Mumbai?**
-Renting costs less every month, and buying builds a home you own. On a 1.22 crore rupee 1 BHK in Kandivali West, owning costs about 51,450 rupees a month more than renting. That uses SBI's 7.50 percent starting rate. Buying comes out ahead when you stay many years and the flat gains enough in value.
+Renting costs less each month, and buying builds a home you own. On a 1.22 crore rupee 1 BHK in Kandivali West, owning costs about 51,450 rupees a month more than renting, using SBI's 7.50 percent starting rate. Buying comes out ahead when you stay many years and the flat gains enough in value.
 
-**How long must I stay for buying to win?**
-There is no fixed number of years, because the break even depends on how much the flat gains. On our Kandivali example, the flat must gain about 26.5 lakh rupees in five years, or 39.9 lakh in ten. The longer you stay, the more the one time stamp duty is spread out.
+**How long must I stay for buying to beat renting?**
+There is no fixed number of years, because the break even depends on how much the flat gains. On our Kandivali West example, the flat must gain about 26.5 lakh rupees in five years, or 39.9 lakh in ten. If you may move within five years, renting keeps you flexible.
 
 **Why are Mumbai rents low against prices?**
-A 1 BHK costs about 30 to 38 years of rent in Borivali West, Kandivali West and Malad East. That is on 2026 asking figures from Square Yards and NoBroker. Rent reflects what a tenant pays for a home this month. The price reflects what a buyer pays to own it for good.
-
-**What price to rent ratio is good?**
-There is no official benchmark for the price to rent ratio. It is the price divided by a year's rent, and our example flats sit at 30 to 38. A lower number leans towards buying and a higher one towards renting, other things equal. Look at the monthly gap too.
+A 1 BHK costs about 30 to 38 years of rent in Borivali West, Kandivali West and Malad East, on 2026 asking figures from Square Yards and NoBroker. Rent reflects what a tenant pays for a home this month. The price reflects what a buyer pays to own it for good.
 
 **Is rent a waste of money?**
-No, rent pays for a home today with no loan, no stamp duty and no repairs. An EMI also goes mostly to interest in the early years. In year one of our example, about 6.8 lakh of the 8.9 lakh paid in EMIs is interest. Both are the cost of having a home.
+No, rent is not a waste of money, because it pays for a home today with no loan, no stamp duty and no repairs. An EMI also goes mostly to interest in the early years. In year one of our Kandivali West example, about 6.8 lakh of the 8.9 lakh paid in EMIs is interest.
 
-**Can I rent and invest the down payment instead?**
-Yes, and it is the fairest way to compare the two. The 38.2 lakh rupees you would put into the flat could stay invested while you rent. We do not quote returns, because they depend on where you invest. Set your adviser's answer beside the 51,450 rupees a month it costs to own.
+**How much cash do I need to buy a 1.22 crore flat?**
+About 38.24 lakh rupees on day one. A bank lends up to 75 percent on a loan above 75 lakh rupees, so you bring 30.6 lakh for your share. Stamp duty of 7,34,400 and registration of 30,000 come from your own money too, because the bank does not count them in what it lends against.
 
-**Should I rent first before buying a flat?**
-Renting in the suburb for a year shows you the society, the water timing and the commute before you commit. That helps if you are still choosing a pocket. If you already know it well, buying sooner can make sense. We arrange viewings for either.
+**Should I rent first before buying a flat in Mumbai?**
+Renting in the suburb for a year shows you the society, the water timing and the commute before you commit. That helps if you are still choosing a pocket. If you already know the pocket well, buying sooner can make sense.
 
-**Does the sum change for a 2 BHK?**
-The sum scales with the price, so a 2 BHK raises both sides. It costs more to buy and more to rent, and the monthly gap in rupees grows too. Our [rental yield guide](/blog/rental-yield-mumbai) compares the two sizes for a landlord.
+**Can I rent a bigger flat for the same money as an EMI?**
+Yes. Owning the 1.22 crore 1 BHK in Kandivali West costs about 77,950 rupees a month, while NoBroker's October 2026 asking rents there are 35,000 to 65,000 for a 2 BHK and 60,000 to 95,000 for a 3 BHK. The same outgo could rent a 2 BHK with room to spare.
 
-**Is a rent vs buy calculator accurate?**
-A rent vs buy calculator is only as accurate as its inputs: the rate, the rent, the price and the society charges. Check each one against the flat you are considering. Our [home loan EMI calculator](/tools/home-loan-emi-calculator) works out your EMI, and you can set the rent beside it.
-
-**What if I may move cities?**
-If you may move within a few years, renting keeps you flexible. Selling a flat takes time and has costs at both ends. If you buy and then move, the flat can be let out. Our [investment advisory service](/services/investment-advisory) can work through that with you.
+**What does a rent vs buy calculator leave out?**
+Most calculators leave out society charges and repairs, brokerage and furnishing paid once, and the cost of selling when you move on. One item worth knowing is property tax: homes up to 500 square feet carpet area pay no BMC property tax since 1 January 2022, so a 450 square foot 1 BHK pays none.
 
 ---
 

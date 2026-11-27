@@ -363,3 +363,103 @@ export const TEAM: TeamMember[] = [
 
 /** True once real names are in. Gates the team list so placeholders never ship. */
 export const TEAM_IS_REAL = TEAM.every((m) => !m.name.includes("["));
+
+/**
+ * The homepage FAQs, in all four languages, brand level only. Rewritten on
+ * 27 November 2026 to the FAQ bar: each answer opens with the direct answer,
+ * carries a checkable fact and runs 40 to 80 words. Questions owned by a
+ * deeper page (documents, stamp duty, deposit, selling, pricing) were
+ * dropped from the homepage so the two do not compete for the same search.
+ * The old Sanity FAQ documents are no longer read by the homepage.
+ */
+export type HomeFaqLocale = "en" | "hi" | "mr" | "gu";
+export type HomeFaq = {
+  id: string;
+  question: Record<HomeFaqLocale, string>;
+  answer: Record<HomeFaqLocale, string>;
+};
+
+/** The shared facts, passed in so this file does not import the site config. */
+export function homeFaqs(site: {
+  address: string;
+  rera: string;
+  officeSince: string;
+}): HomeFaq[] {
+  return [
+    {
+      id: "home-suburbs",
+      question: {
+        en: "Which suburbs does Shree Giriraj Real Estate cover?",
+        hi: "श्री गिरिराज रियल एस्टेट किन उपनगरों में काम करता है?",
+        mr: "श्री गिरिराज रिअल इस्टेट कोणत्या उपनगरांत काम करते?",
+        gu: "શ્રી ગિરિરાજ રિયલ એસ્ટેટ કયા ઉપનગરોમાં કામ કરે છે?",
+      },
+      answer: {
+        en: "Shree Giriraj Real Estate covers Borivali, Kandivali and Malad, on both the west and east sides of each, from its office in Chikoowadi, Borivali West. We buy, sell and let flats in those three suburbs. MHADA paperwork we handle for any Mumbai address, because every Mumbai Board file goes to the same Bandra East office.",
+        hi: "श्री गिरिराज रियल एस्टेट बोरिवली, कांदिवली और मलाड में काम करता है, हर उपनगर के पश्चिम और पूर्व दोनों तरफ़, चिकूवाड़ी, बोरिवली वेस्ट के अपने दफ़्तर से। हम इन तीनों उपनगरों में फ्लैट खरीदने, बेचने और किराये पर देने में मदद करते हैं। MHADA के कागज़ात हम मुंबई के किसी भी पते के लिए संभालते हैं, क्योंकि मुंबई बोर्ड की हर फ़ाइल बांद्रा ईस्ट के उसी दफ़्तर में जाती है।",
+        mr: "श्री गिरिराज रिअल इस्टेट बोरिवली, कांदिवली आणि मलाड येथे काम करते, प्रत्येक उपनगराच्या पश्चिम आणि पूर्व दोन्ही बाजूंना, चिकूवाडी, बोरिवली पश्चिम येथील आपल्या कार्यालयातून. या तिन्ही उपनगरांत आम्ही फ्लॅट विकत घेणे, विकणे आणि भाड्याने देणे यात मदत करतो. MHADA ची कागदपत्रे आम्ही मुंबईतील कोणत्याही पत्त्यासाठी सांभाळतो, कारण मुंबई मंडळाची प्रत्येक फाइल वांद्रे पूर्व येथील एकाच कार्यालयात जाते.",
+        gu: "શ્રી ગિરિરાજ રિયલ એસ્ટેટ બોરીવલી, કાંદિવલી અને મલાડમાં કામ કરે છે, દરેક ઉપનગરની પશ્ચિમ અને પૂર્વ બંને બાજુ, ચિકુવાડી, બોરીવલી વેસ્ટની પોતાની ઑફિસથી. આ ત્રણેય ઉપનગરોમાં અમે ફ્લેટ ખરીદવા, વેચવા અને ભાડે આપવામાં મદદ કરીએ છીએ. MHADA ના કાગળો અમે મુંબઈના કોઈ પણ સરનામા માટે સંભાળીએ છીએ, કારણ કે મુંબઈ બોર્ડની દરેક ફાઇલ બાંદ્રા ઈસ્ટની એક જ ઑફિસમાં જાય છે.",
+      },
+    },
+    {
+      id: "home-services",
+      question: {
+        en: "Does Shree Giriraj Real Estate only handle resale flats?",
+        hi: "क्या श्री गिरिराज रियल एस्टेट सिर्फ़ रीसेल फ्लैट संभालता है?",
+        mr: "श्री गिरिराज रिअल इस्टेट फक्त रीसेल फ्लॅट हाताळते का?",
+        gu: "શું શ્રી ગિરિરાજ રિયલ એસ્ટેટ માત્ર રીસેલ ફ્લેટ સંભાળે છે?",
+      },
+      answer: {
+        en: "No. Resale flats are the main business, but Shree Giriraj Real Estate also offers rentals, new project bookings, property investment advisory, commercial property and plots, MHADA paperwork, and interior and civil work. Five new projects are listed in Kandivali West and Borivali West, two of them registered with MahaRERA.",
+        hi: "नहीं। रीसेल फ्लैट मुख्य काम है, लेकिन श्री गिरिराज रियल एस्टेट किराये के फ्लैट, नए प्रोजेक्ट की बुकिंग, प्रॉपर्टी निवेश सलाह, कमर्शियल प्रॉपर्टी और प्लॉट, MHADA के कागज़ात, और इंटीरियर व सिविल काम भी करता है। कांदिवली वेस्ट और बोरिवली वेस्ट के पाँच नए प्रोजेक्ट सूचीबद्ध हैं, जिनमें से दो MahaRERA में पंजीकृत हैं।",
+        mr: "नाही. रीसेल फ्लॅट हा मुख्य व्यवसाय आहे, पण श्री गिरिराज रिअल इस्टेट भाड्याचे फ्लॅट, नवीन प्रकल्पांची बुकिंग, मालमत्ता गुंतवणूक सल्ला, व्यावसायिक मालमत्ता आणि भूखंड, MHADA ची कागदपत्रे, तसेच इंटिरियर आणि सिव्हिल काम देखील करते. कांदिवली पश्चिम आणि बोरिवली पश्चिममधील पाच नवीन प्रकल्प सूचीबद्ध आहेत, त्यापैकी दोन MahaRERA मध्ये नोंदणीकृत आहेत.",
+        gu: "ના. રીસેલ ફ્લેટ મુખ્ય ધંધો છે, પણ શ્રી ગિરિરાજ રિયલ એસ્ટેટ ભાડાના ફ્લેટ, નવા પ્રોજેક્ટનું બુકિંગ, પ્રોપર્ટી રોકાણ સલાહ, કમર્શિયલ પ્રોપર્ટી અને પ્લોટ, MHADA ના કાગળો, તેમજ ઇન્ટિરિયર અને સિવિલ કામ પણ કરે છે. કાંદિવલી વેસ્ટ અને બોરીવલી વેસ્ટના પાંચ નવા પ્રોજેક્ટ યાદીમાં છે, જેમાંથી બે MahaRERA માં નોંધાયેલા છે.",
+      },
+    },
+    {
+      id: "home-start",
+      question: {
+        en: "How do I start looking for a flat with Shree Giriraj Real Estate?",
+        hi: "श्री गिरिराज रियल एस्टेट के साथ फ्लैट की खोज कैसे शुरू करूँ?",
+        mr: "श्री गिरिराज रिअल इस्टेटसोबत फ्लॅटचा शोध कसा सुरू करू?",
+        gu: "શ્રી ગિરિરાજ રિયલ એસ્ટેટ સાથે ફ્લેટની શોધ કેવી રીતે શરૂ કરું?",
+      },
+      answer: {
+        en: "Start with a WhatsApp message to 93249 74133 saying your budget, the suburb and the number of bedrooms. We reply with flats that fit, usually the same day. You can also visit the office in Chikoowadi, Borivali West, any day between 9 am and 9 pm. The first conversation is free, with no obligation.",
+        hi: "WhatsApp पर 93249 74133 पर अपना बजट, उपनगर और बेडरूम की संख्या लिखकर संदेश भेजिए। हम आपके अनुकूल फ्लैट के साथ जवाब देते हैं, आमतौर पर उसी दिन। आप चिकूवाड़ी, बोरिवली वेस्ट के दफ़्तर में सुबह 9 से रात 9 बजे के बीच किसी भी दिन आ सकते हैं। पहली बातचीत मुफ़्त है, कोई बाध्यता नहीं।",
+        mr: "WhatsApp वर 93249 74133 या क्रमांकावर तुमचे बजेट, उपनगर आणि बेडरूमची संख्या लिहून मेसेज पाठवा. आम्ही तुम्हाला जुळणारे फ्लॅट कळवतो, बहुधा त्याच दिवशी. तुम्ही चिकूवाडी, बोरिवली पश्चिम येथील कार्यालयात सकाळी 9 ते रात्री 9 या वेळेत कोणत्याही दिवशी येऊ शकता. पहिली चर्चा मोफत आहे, कोणतीही बंधने नाहीत.",
+        gu: "WhatsApp પર 93249 74133 પર તમારું બજેટ, ઉપનગર અને બેડરૂમની સંખ્યા લખીને મેસેજ મોકલો. અમે તમને અનુકૂળ ફ્લેટ સાથે જવાબ આપીએ છીએ, સામાન્ય રીતે એ જ દિવસે. તમે ચિકુવાડી, બોરીવલી વેસ્ટની ઑફિસમાં સવારે 9 થી રાત્રે 9 વચ્ચે કોઈ પણ દિવસે આવી શકો છો. પહેલી વાતચીત મફત છે, કોઈ બંધન નથી.",
+      },
+    },
+    {
+      id: "home-sell-rent",
+      question: {
+        en: "Can I sell or rent out my flat through Shree Giriraj Real Estate?",
+        hi: "क्या मैं श्री गिरिराज रियल एस्टेट के ज़रिए अपना फ्लैट बेच या किराये पर दे सकता हूँ?",
+        mr: "श्री गिरिराज रिअल इस्टेटमार्फत मी माझा फ्लॅट विकू किंवा भाड्याने देऊ शकतो का?",
+        gu: "શું હું શ્રી ગિરિરાજ રિયલ એસ્ટેટ મારફતે મારો ફ્લેટ વેચી કે ભાડે આપી શકું?",
+      },
+      answer: {
+        en: "Yes. Shree Giriraj Real Estate sells and lets owners' flats in Borivali, Kandivali and Malad. For a sale, we give a free price opinion, prepare the papers buyers ask for and stay with the sale through registration. For a rental, we find a verified tenant and handle the registered agreement.",
+        hi: "हाँ। श्री गिरिराज रियल एस्टेट बोरिवली, कांदिवली और मलाड में मालिकों के फ्लैट बेचता और किराये पर देता है। बिक्री में हम कीमत की मुफ़्त राय देते हैं, खरीदारों के माँगे कागज़ तैयार करते हैं और रजिस्ट्रेशन तक सौदे के साथ रहते हैं। किराये में हम सत्यापित किरायेदार ढूँढते हैं और रजिस्टर्ड एग्रीमेंट संभालते हैं।",
+        mr: "होय. श्री गिरिराज रिअल इस्टेट बोरिवली, कांदिवली आणि मलाडमधील मालकांचे फ्लॅट विकते आणि भाड्याने देते. विक्रीसाठी आम्ही किमतीचे मोफत मत देतो, खरेदीदार मागतात ती कागदपत्रे तयार करतो आणि नोंदणीपर्यंत व्यवहारासोबत राहतो. भाड्यासाठी आम्ही पडताळलेला भाडेकरू शोधतो आणि नोंदणीकृत करार सांभाळतो.",
+        gu: "હા. શ્રી ગિરિરાજ રિયલ એસ્ટેટ બોરીવલી, કાંદિવલી અને મલાડમાં માલિકોના ફ્લેટ વેચે છે અને ભાડે આપે છે. વેચાણ માટે અમે કિંમતનો મફત અભિપ્રાય આપીએ છીએ, ખરીદનાર માગે તે કાગળો તૈયાર કરીએ છીએ અને રજિસ્ટ્રેશન સુધી સોદા સાથે રહીએ છીએ. ભાડા માટે અમે ચકાસાયેલો ભાડુઆત શોધીએ છીએ અને નોંધાયેલ કરાર સંભાળીએ છીએ.",
+      },
+    },
+    {
+      id: "home-office",
+      question: {
+        en: "Where is Shree Giriraj Real Estate's office in Borivali West?",
+        hi: "बोरिवली वेस्ट में श्री गिरिराज रियल एस्टेट का दफ़्तर कहाँ है?",
+        mr: "बोरिवली पश्चिममध्ये श्री गिरिराज रिअल इस्टेटचे कार्यालय कुठे आहे?",
+        gu: "બોરીવલી વેસ્ટમાં શ્રી ગિરિરાજ રિયલ એસ્ટેટની ઑફિસ ક્યાં છે?",
+      },
+      answer: {
+        en: `Shree Giriraj Real Estate is at ${site.address}, open 9 am to 9 pm, all seven days. The complex is also known locally as Garden Groove Shopping Centre. We are a MahaRERA registered agency, number ${site.rera}, and have worked from this office since ${site.officeSince}.`,
+        hi: `श्री गिरिराज रियल एस्टेट ${site.address} पर है, सुबह 9 से रात 9 बजे तक, हफ़्ते के सातों दिन खुला। इस कॉम्प्लेक्स को स्थानीय लोग गार्डन ग्रूव शॉपिंग सेंटर भी कहते हैं। हम MahaRERA पंजीकृत एजेंसी हैं, पंजीकरण संख्या ${site.rera}, और ${site.officeSince} से इसी दफ़्तर से काम कर रहे हैं।`,
+        mr: `श्री गिरिराज रिअल इस्टेट ${site.address} येथे आहे, सकाळी 9 ते रात्री 9, आठवड्याचे सातही दिवस उघडे. या संकुलाला स्थानिक लोक गार्डन ग्रूव्ह शॉपिंग सेंटर असेही म्हणतात. आम्ही MahaRERA नोंदणीकृत एजन्सी आहोत, नोंदणी क्रमांक ${site.rera}, आणि ${site.officeSince} पासून याच कार्यालयातून काम करतो.`,
+        gu: `શ્રી ગિરિરાજ રિયલ એસ્ટેટ ${site.address} પર છે, સવારે 9 થી રાત્રે 9, અઠવાડિયાના સાતેય દિવસ ખુલ્લી. આ કૉમ્પ્લેક્સને સ્થાનિક લોકો ગાર્ડન ગ્રૂવ શોપિંગ સેન્ટર પણ કહે છે. અમે MahaRERA નોંધાયેલ એજન્સી છીએ, નોંધણી નંબર ${site.rera}, અને ${site.officeSince} થી આ જ ઑફિસથી કામ કરીએ છીએ.`,
+      },
+    },
+  ];
+}

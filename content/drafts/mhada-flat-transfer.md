@@ -202,34 +202,28 @@ Some old cessed buildings come under the Mumbai Building Repair and Reconstructi
 ## Common questions
 
 **How much are MHADA transfer fees?**
-The Mumbai Board's schedule sets 45 rupees a square foot for LIG flats, up to 15,000 rupees. It is 55 for MIG, up to 25,000, and 60 for HIG, up to 35,000. A 400 sq ft LIG flat therefore pays the 15,000 rupee maximum. The society's own transfer fee is separate and set by its bye laws.
+MHADA transfer fees, called transfer charges in the Mumbai Board's schedule, are 45 rupees a square foot for LIG flats, 55 for MIG and 60 for HIG. They are capped at 15,000, 25,000 and 35,000 rupees. A 250 sq ft LIG flat pays 11,250 rupees, and a 400 sq ft LIG flat reaches the 15,000 rupee cap. The society's own transfer fee is separate and set by its bye laws.
 
 **What documents are required for a MHADA transfer?**
-The Mumbai Board's Form 1 checklist asks for the application and a registered gift deed. After a death, it asks for the registered will or court heirship certificate, with release deeds from the other heirs. It also needs a 200 rupee indemnity bond, the society's NOC and dues receipts. The allotment letter, earlier stamp duty receipts, two photographs and a self declaration complete the list.
+A MHADA transfer needs the nine items on the Mumbai Board's Form 1 checklist. They include the application, an indemnity bond on 200 rupee stamp paper, the society's NOC, receipts showing all arrears paid, and the allotment letter. A gift adds a registered gift deed, and a death adds the death certificate with the registered will or a court heirship certificate. Two photographs and a self declaration complete the list.
 
-**What are the MHADA name transfer fees and procedure?**
-A MHADA name transfer is the same service as a transfer: the Mumbai Board recording the flat in a new name. The fees are the same transfer charges. They are 45, 55 or 60 rupees a square foot by income group, with caps of 15,000, 25,000 and 35,000 rupees. The file goes to the Estate Manager, who has 23 office working days to decide.
+**What is the MHADA transfer procedure step by step?**
+The MHADA transfer procedure has five steps. Get the society's NOC, apply for sale permission first if it is a sale, and clear the Board's dues. Then file the completed form with the transfer charge receipt within 15 days of the form's issue. The Estate Manager has 23 office working days to decide, and the flat is then recorded in the new name.
 
 **How long does a MHADA transfer take?**
-The notified limit is 23 office working days under MHADA's notification of 13 July 2015. A sale adds the Mumbai Board's sale permission, with a limit of 15 working days, before the transfer. The completed file must also reach the Estate Manager within 15 days of the form being issued.
-
-**Can I apply for a MHADA transfer online?**
-MHADA's citizen portal says new E-MITRA registrations and services have moved to the state's Aaple Sarkar portal since 1 April 2019. Check there whether the transfer service is offered online. Read the Mumbai Board's Form 1 on its E-MITRA page first, because its checklist shows what the office looks for.
-
-**Will I get a MHADA transfer letter?**
-Yes. On approval, the Estate Manager's office records the flat in the new name. That decision is what people call the transfer letter or transfer order. The Mumbai Board's published forms do not show its format. Keep whatever the office issues with your allotment letter. Later sales, loans and transfers ask for the papers of every earlier change.
+A MHADA transfer takes up to 23 office working days, the limit notified under MHADA's notification of 13 July 2015. A sale needs the Mumbai Board's sale permission first, with a limit of 15 working days. The completed file must reach the Estate Manager within 15 days of the form being issued, so gather every paper before you collect it.
 
 **Who pays the MHADA transfer charges?**
-The Mumbai Board's forms have the applicant pay the charge and attach the receipt to the application. Buyer and seller can settle the cost between them in the agreement. Name the paying party for the transfer charge, and for any unearned increase on a sale, before the price is fixed.
+The applicant pays the MHADA transfer charge and attaches the receipt to the Mumbai Board application. In a sale, buyer and seller settle between them who bears it, so name the paying party in the agreement before the price is fixed. On a sale the Board can also make its permission conditional on a share of the unearned increase, up to fifty percent.
 
 **What is MHADA regularisation?**
-Regularisation is the Mumbai Board's service for putting a flat on its record in the occupier's name. It is for flats bought earlier by a registered purchase deed, without the Board's permission. You apply under Regulation 25 on the Board's regularisation form. A premium is charged, with 10 percent paid as a deposit with the application.
+MHADA regularisation is the Mumbai Board's service for putting a flat on its record in the occupier's name when it was bought earlier by a registered purchase deed, without the Board's permission. You apply under Regulation 25 on regularisation form 2, with a limit of 23 office working days. A premium is charged, and 10 percent of it is paid as a deposit with the application.
 
 **Is the MHADA transfer fee the same as stamp duty?**
 No, the MHADA transfer charge is a separate fee paid to the Mumbai Board. Stamp duty and registration on a sale deed or gift deed are paid to the state under the Maharashtra Stamp Act. Our [stamp duty calculator](/tools/stamp-duty-calculator-mumbai) works out the duty on a sale.
 
 **Can a MHADA flat be transferred to a family member?**
-Yes, to the family members the Mumbai Board's list names. They are the husband or wife, an unmarried son or daughter, and a married son and his family. A widowed daughter and her unmarried children, and the parents, are also on it. The application is on Form 1, under Regulation 24, with a registered gift deed from the original holder.
+Yes, to the family members the Mumbai Board's list names: the husband or wife, an unmarried son or daughter, a married son and his family, a widowed daughter and her unmarried children, and the parents. The application is on Form 1 under Regulation 24, with a registered gift deed from the original holder. The family member must undertake to abide by the Regulations.
 
 ---
 

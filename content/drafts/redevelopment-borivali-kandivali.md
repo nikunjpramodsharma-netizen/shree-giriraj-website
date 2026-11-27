@@ -219,34 +219,28 @@ That certificate, from a structural engineer registered with the BMC, is often w
 ## Common questions
 
 **What is a corpus fund in redevelopment?**
-It is a lump sum the developer pays the society, often kept as a deposit. The amount is agreed in the development agreement. The sources we read set no fixed figure.
+A corpus fund is a lump sum the developer pays the society, usually kept as a deposit whose interest can help meet the society's costs after the move back. Its size is negotiated and written into the development agreement, and the sources we read set no fixed figure. Ask who holds the money, what it may be spent on and when it is paid.
 
 **How much rent does a developer pay during redevelopment?**
-The rent is agreed with the society. A fair guide is the going rent for a similar flat nearby. Asking rents in 2026 were 35,000 to 65,000 rupees for a 2 BHK in Borivali and Kandivali West.
+The rent is agreed with the society, and no rupee figure is fixed. A fair benchmark is a similar flat nearby, which asked 35,000 to 65,000 rupees a month for a 2 BHK in Borivali and Kandivali West in 2026. At 50,000 rupees a month, 30 months away from the old flat adds up to 15,00,000 rupees.
 
-**How many members must agree to redevelopment?**
-At least 51 percent of all members, in writing, according to IndiaLaw's note of 4 November 2026 on the 30 September 2026 resolution. Read the resolution itself for the meeting rules.
+**How many members must approve a developer under the 2026 resolution?**
+At least 51 percent of all members must approve the developer in writing, according to IndiaLaw's note of 4 November 2026 on the Cooperation Department's resolution of 30 September 2026. Members present in person or by video count, and an absent member's vote does not. The quorum is two thirds of members, per the same note.
 
 **How long should redevelopment take?**
-Construction World reported on 8 October 2026 that a developer should finish within two years of the first plinth or foundation certificate. In exceptional cases it can stretch to three years.
+A developer should finish within two years of the first plinth or foundation certificate, and within three years at most in exceptional cases, Construction World reported on 8 October 2026. The clock matters to members because every extra month is a month of rent for the developer to pay.
 
-**Does the developer have to pay a deposit as well as rent?**
-Construction World's report says the developer first tries to give a flat in the same area. If not, it pays monthly rent plus a deposit acceptable to members, or provides transit housing. Agree the deposit amount in writing.
-
-**Is a society in a MHADA layout treated differently?**
-Yes. It also needs the Board's no objection and a clear lease position. Our guide to [MHADA redevelopment rules](/blog/mhada-redevelopment-rules) covers the order of steps.
-
-**Does a member who misses the meeting count toward the 51 percent?**
-No, as IndiaLaw's note describes it. Members present in person or by video count, and an absent member's vote is not counted.
+**Does the developer pay a deposit as well as rent?**
+Yes, where it cannot give a flat in the same area. Construction World's report of 8 October 2026 says the developer then pays monthly rent plus a deposit acceptable to members, or provides transit housing. Agree the deposit amount in writing. In the newer societies of this belt, a rental deposit is usually two to three months of rent.
 
 **Are the Section 79A redevelopment guidelines binding?**
-The Bombay High Court has called them directory, a road map, in a ruling SupremeToday reported on 1 June 2026. It looked for substantial compliance and a clear majority, so following them closely remains the safe course.
+Not strictly. The Bombay High Court has called the redevelopment guidelines directory, a road map rather than a rigid rule, in a Goregaon ruling SupremeToday reported on 1 June 2026. The court looked for substantial compliance and a clear, informed majority, so following the guidelines closely remains the safest route for a society.
 
 **After how many years can a building be redeveloped in Mumbai?**
-The sources we read set no minimum age. Section 353B of the Mumbai Municipal Corporation Act requires a structural stability certificate once a building turns 30, and every 10 years after.
+The redevelopment sources we read set no minimum age. The 30 year mark matters because of the structural audit: Section 353B of the Mumbai Municipal Corporation Act asks for a structural stability certificate within one year of the building turning 30, and every 10 years after. That certificate often starts a society's redevelopment conversation.
 
-**Where can a tenant of the old building find rental housing?**
-Start three to four months before the vacate date. Our [rentals service](/services/rentals) finds flats in Borivali, Kandivali and Malad and registers the agreement.
+**Where can residents live while the building is rebuilt?**
+Residents can live in a flat the developer provides in the same area, in transit housing, or in a rented flat nearby paid for with the developer's rent, as Construction World's report lists. Start looking three to four months before the vacate date, because many families search in the same weeks.
 
 ---
 

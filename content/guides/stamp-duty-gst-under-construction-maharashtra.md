@@ -145,22 +145,22 @@ For tax on the sale, please speak to your chartered accountant.
 ## Common questions
 
 **What is the GST rate on under construction property in Mumbai?**
-GST on an under construction flat in Mumbai is 5 percent of the price, with no input tax credit. An affordable flat, of up to 60 square metres carpet and up to 45 lakh rupees, pays 1 percent. These rates have applied since 1 April 2019.
+GST on an under construction flat in Mumbai is 5 percent of the price, with no input tax credit. An affordable flat, of up to 60 square metres carpet and up to 45 lakh rupees, pays 1 percent. These rates have applied since 1 April 2019, and GST is charged on each instalment you pay the builder.
 
 **What is the GST rate on a flat under 45 lakh?**
-A flat under 45 lakh rupees pays 1 percent GST only if its carpet area is also within 60 square metres in Mumbai. That is the CBIC's definition of an affordable flat for a metropolitan city. Otherwise the rate is 5 percent.
+A flat under 45 lakh rupees pays 1 percent GST only if its carpet area is also up to 60 square metres in Mumbai, which is about 646 square feet. That is the CBIC's definition of an affordable flat in a metropolitan city. Otherwise the rate is 5 percent, with no input tax credit.
 
 **Is GST charged on a ready to move flat?**
-No GST is charged on a ready to move flat when the whole price is paid after the completion certificate or first occupation. The GST Council's rate schedule excludes that case. Stamp duty and registration still apply.
+No, GST is not charged on a ready to move flat when the whole price is paid after the completion certificate or first occupation, whichever comes first. The GST Council's services rate schedule, heading 9954, excludes that case. Stamp duty and registration still apply, at 6 percent and 1 percent capped at 30,000 rupees.
 
-**When is stamp duty paid on an under construction flat?**
-Stamp duty on an under construction flat is paid at the agreement for sale, not at possession. RERA section 13 requires a registered agreement before a builder takes more than 10 percent of the price. So the duty usually falls due soon after booking.
+**When do I pay stamp duty on an under construction flat?**
+Stamp duty on an under construction flat is paid at the agreement for sale, not at possession, while GST is paid with each instalment. RERA section 13 requires a registered agreement before a builder takes more than 10 percent of the price, so the duty usually falls due within weeks of booking.
 
 **Is stamp duty refundable if the booking is cancelled?**
-Stamp duty can be refunded when a registered agreement is cancelled by a registered cancellation deed before possession, within five years of the agreement. Section 48(1) of the Maharashtra Stamp Act sets a one year window from the cancellation deed to apply.
+Yes, stamp duty can be refunded when a registered agreement is cancelled by a registered cancellation deed before possession, within five years of the agreement. Section 48(1) of the Maharashtra Stamp Act gives one year from registering the cancellation deed to apply for the refund.
 
 **Does the home loan cover GST and stamp duty?**
-A home loan does not cover stamp duty and registration, because RBI paragraph 113 keeps them out of the value a bank finances. How a bank treats GST is its own policy, so ask your bank before you count on it.
+No, a home loan does not cover stamp duty and registration, because paragraph 113 of the RBI's credit facilities directions keeps them out of the value a bank finances. The only exception is a home costing 10 lakh rupees or less. How a bank treats GST is its own policy, so ask your bank.
 
 **Do NRIs pay the same GST and stamp duty?**
 Yes, an NRI pays the same GST, stamp duty and registration as a resident on a Mumbai flat. Our guide to [buying a flat in Mumbai from abroad](/blog/buy-flat-in-mumbai-from-abroad) covers the power of attorney and payment from an NRE or NRO account.

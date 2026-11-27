@@ -173,28 +173,25 @@ For the visit itself, a complete file is what makes one visit enough.
 ## Common questions
 
 **What are the MHADA office timings in Bandra?**
-MHADA's contacts page lists working hours of 9:45 am to 6:15 pm at Griha Nirman Bhavan. Senior officers meet the public in separate afternoon slots. Check the page on the day, as meeting times change when an officer is on tour.
+The MHADA office at Griha Nirman Bhavan, Bandra East, works from 9:45 am to 6:15 pm, according to MHADA's contacts page. Senior officers meet the public in separate afternoon slots. Check the page on the day you go, as meeting times change when an officer is on tour.
 
-**What is the MHADA Bandra phone number?**
-The main number for MHADA's head office is 022 6640 5000. Each Mumbai Board Estate Manager has a direct line and an email address, listed on the Board's contacts page.
+**What is the MHADA Bandra office phone number?**
+The main number for MHADA's head office at Griha Nirman Bhavan, Bandra East, is 022 6640 5000. Each Mumbai Board Estate Manager also has a direct line and an email address, listed on the Mumbai Board's contacts page, so you can reach the officer who handles your flat.
 
-**Which office handles a MHADA flat transfer?**
-The Mumbai Board's Estate Manager for the area your flat is in, at Griha Nirman Bhavan, Kalanagar, Bandra East. The application goes to that Estate Manager with the Board's document list.
+**Which MHADA office handles a flat transfer?**
+A MHADA flat transfer goes to the Mumbai Board's Estate Manager for the area your flat is in, at Griha Nirman Bhavan, Kalanagar, Bandra East. The completed application goes to that Estate Manager with the documents on the Board's list, and the Estate Manager's office decides it.
 
-**Can I apply without visiting the office?**
-Many notified services, including the NOC for rent, are applied for online through Aaple Sarkar. Keep your originals ready in case the Estate Manager's office asks to see them.
-
-**Who is the head of MHADA's Mumbai Board?**
-As of 16 November 2026, MHADA's contacts page lists Shri Milind Borikar (IAS) as Vice Chairman and Chief Officer of the Mumbai Board. MHADA as a whole is headed by its Vice President and Chief Executive Officer, Shri Sanjeev Jaiswal (IAS).
-
-**What is the MHADA lottery helpline number?**
-MHADA's lottery helpline is 022 6946 8100, as printed on its website on 16 November 2026. The head office number, 022 6640 5000, is for the Authority and its boards generally.
+**Which forms and papers do I take to the MHADA office?**
+Take the Board's form for your job, from its E-MITRA page: Form 1 for a transfer, Form 2 for a commercial unit, Form 3 for a no dues certificate, Form 4 for a mortgage NOC and Form 5 for sale permission. Add the society's NOC, the latest rent receipt, the allotment letter and photographs. Carry originals and a set of self attested copies.
 
 **Which Estate Manager handles MHADA flats in Borivali or Malad?**
-The Mumbai Board lists a Borivali Estate Manager (022 6640 5109) and a Malad Estate Manager (022 6640 5147), both at Griha Nirman Bhavan, Bandra East. Your latest Board rent receipt names your flat's division.
+As of 16 November 2026, the Mumbai Board lists a Borivali Estate Manager on 022 6640 5109 and a Malad one on 022 6640 5147, both at Griha Nirman Bhavan, Bandra East. The page lists no separate Kandivali division, so check the division printed on your latest Board rent receipt.
+
+**Who is the head of MHADA's Mumbai Board?**
+As of 16 November 2026, MHADA's contacts page lists Shri Milind Borikar (IAS) as Vice Chairman and Chief Officer of the Mumbai Board. MHADA as a whole is headed by its Vice President and Chief Executive Officer, Shri Sanjeev Jaiswal (IAS). Names change with postings, so check the page on the day.
 
 **Is MHADA's Bandra office the same as the lottery office?**
-New allotments from the lottery sit with the Mumbai Board's marketing Estate Managers, listed on the same contacts page. Owners of existing flats deal with the Estate Manager for their area.
+No. New allotments from the lottery sit with the Mumbai Board's marketing Estate Managers, who are listed on the same contacts page. Owners of existing flats deal with the Estate Manager for their area, such as Borivali, Malad, Goregaon, Bandra East or Kurla, for a transfer, NOC or no dues certificate.
 
 ---
 

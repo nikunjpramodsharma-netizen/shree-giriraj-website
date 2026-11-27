@@ -142,29 +142,29 @@ We check the reckoner value for the specific building three times. First before 
 
 ## Common questions
 
-**What is the meaning of ready reckoner rate?**
-The ready reckoner rate is the government's minimum value for property in a zone, used to charge stamp duty. It is published each year as the Annual Statement of Rates and is also called the circle rate.
+**What is the ready reckoner rate in Mumbai?**
+The ready reckoner rate is the minimum value the Maharashtra government sets for property in each zone, used to charge stamp duty. It is also called the circle rate or the Annual Statement of Rates (ASR), and the Department of Registration and Stamps publishes it each year on its e-ASR site. It is a value for tax, not a price.
 
 **Has the ready reckoner rate changed for 2026 to 2027?**
-No. Maharashtra kept the 2026 to 2027 rates unchanged from 2025 to 2026, as the Free Press Journal reported on 31 March 2026. The next revision, if any, would take effect on 1 April 2027.
+No. Maharashtra kept every 2026 to 2027 rate at its 2025 to 2026 level, as the Free Press Journal reported on 31 March 2026. The 2025 to 2026 revision had been an average rise of 3.39 percent in the BMC area. The next revision, if any, would take effect on 1 April 2027.
 
-**Where do I check the reckoner rate?**
-On the e-ASR site of the Department of Registration and Stamps, linked from the IGR Maharashtra portal. e-ASR stands for electronic Annual Statement of Rates. It is free and needs no account.
+**Where do I check the ready reckoner rate online?**
+Open the e-ASR site of the Department of Registration and Stamps, linked from igrmaharashtra.gov.in. Choose Mumbai and the year, pick Mumbai Suburban for Borivali, Kandivali and Malad, then the village and your building's zone, and read the residential flat column. The rate is in rupees per square metre, and the site is free.
 
 **What is the ready reckoner rate in Borivali West?**
-For 2026 to 2027, the main residential zones in Borivali West range from 1,03,630 to 1,73,040 rupees per square metre. That is about 9,628 to 16,076 rupees per square foot. The rate depends on which zone the building is in.
+For 2026 to 2027, the main residential zones in Borivali West run from 1,03,630 to 1,73,040 rupees per square metre, about 9,628 to 16,076 rupees per square foot. Zone 83/361, between the railway and S.V. Road, is the lowest, and zone 83/375, between Devidas Road and L.T. Road, is the highest.
 
 **What is the ready reckoner rate in Kandivali West and Malad West?**
-For 2026 to 2027, the main residential zones in Kandivali West run from 1,48,170 to 1,59,010 rupees per square metre. In Malad West they run from 1,47,580 to 1,93,910. The exact rate depends on the zone your building is in.
+For 2026 to 2027, the main residential zones in Kandivali West run from 1,48,170 to 1,59,010 rupees per square metre. In Malad West they run from 1,47,580 to 1,93,910, the top rate being zone 63/301, west of Link Road in Malad South. The exact rate depends on the zone your building is in.
 
-**What if I buy below the reckoner rate?**
-Stamp duty is still charged on the reckoner value. A price well below it also has income tax effects, so speak to your chartered accountant.
+**What if I buy a flat below the reckoner rate?**
+Stamp duty is still charged on the reckoner value, because duty is worked out on the higher of the agreed price and the reckoner value. So budget the duty on that figure, whatever price you agree. Our [stamp duty calculator](/tools/stamp-duty-calculator-mumbai) applies the higher figure for you.
 
-**How often does it change?**
-Every year. A new statement takes effect on 1 April, so a rate you checked last year may not be the rate you pay this year.
+**How often does the ready reckoner rate change?**
+The ready reckoner rate is published every year, and a new statement takes effect on 1 April. A rate you checked last year may not be the rate you pay this year, so check that the year on e-ASR matches the year you will register in. This matters most if a deal crosses 1 April.
 
-**Is the reckoner rate the same as the market rate?**
-No. It is a government value for stamp duty. In most of these suburbs it sits well below what flats actually sell for, which is why it is checked building by building.
+**Is the ready reckoner rate the same as the market rate?**
+No, the ready reckoner rate is a government value for stamp duty, not a market price. Across Mumbai, resale asking prices in 2025 to 2026 sat a median 103 percent above the reckoner rate for the same locality. That uses asking prices, so treat it as the direction of the gap rather than its exact size.
 
 ---
 

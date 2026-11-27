@@ -233,31 +233,28 @@ List your rooms with the [interior scope builder](/tools/interior-scope-builder)
 ## Common questions
 
 **How much does a 2 BHK interior cost in Mumbai?**
-A 2 BHK interior in Mumbai costs about ₹5.5 to 7 lakh for basic work and ₹7 to 12 lakh for mid level. Premium work starts at ₹12 lakh. Design Cafe's September 2026 guide gives ₹8 to 12 lakh for Mumbai. GST at 18 percent is often extra.
+In 2026 a 2 BHK interior in Mumbai runs from about 5.5 lakh to 12 lakh rupees or more. Basic work lands near 5.5 to 7 lakh, mid level work near 7 to 12 lakh, and premium work starts at 12 lakh. Design Cafe's September 2026 guide gives 8 to 12 lakh for Mumbai, and 18 percent GST is often extra.
 
 **What is the cost of a 2 BHK interior per sq ft?**
-Design Cafe puts full interiors at ₹900 to ₹1,500 per sq ft of carpet area. For a 650 sq ft 2 BHK, that is about ₹5.85 lakh to ₹9.75 lakh. Kitchens and wardrobes are often quoted per running foot instead.
+Full 2 BHK interiors cost about 900 to 1,500 rupees per sq ft of carpet area on Design Cafe's September 2026 guide. For a 650 sq ft carpet 2 BHK that is about 5.85 lakh to 9.75 lakh rupees. Kitchens and wardrobes are often quoted per running foot instead.
 
 **How much do interior designers charge per room?**
-Design Cafe's September 2026 guide gives ₹1.5 to 4 lakh for a kitchen and ₹60,000 to ₹1.5 lakh for each wardrobe. Living and dining run ₹1 to 2 lakh. Both bedrooms together run ₹3 to 4 lakh and upwards.
+Design Cafe's September 2026 guide gives 1.5 lakh to 4 lakh rupees for a kitchen and 60,000 to 1.5 lakh rupees for each wardrobe. Living and dining run 1 lakh to 2 lakh rupees, and both bedrooms with beds, side tables and study units run 3 lakh to 4 lakh rupees and upwards.
+
+**What does a basic 2 BHK interior package include?**
+A basic 2 BHK package usually covers a modular kitchen, two wardrobes and a TV unit in laminate. The mid tier adds beds, dining, a living room false ceiling and better hardware, and premium adds premium shutters, marine plywood and profile lighting. Civil work, new electrical points, appliances and painting are usually quoted separately.
+
+**Is GST extra on 2 BHK interior work?**
+Often, yes. Livspace's prices leave out 18 percent GST, so its five room Essentials starting price of 5.35 lakh rupees becomes 6.31 lakh with GST, and its Premium 9.65 lakh becomes 11.39 lakh. Ask each designer whether the quote includes GST before you compare.
 
 **Can I do a 2 BHK interior on a low budget?**
-Yes, by building fewer items in laminate. HomeLane's April 2025 Mumbai guide started its Essential 2 BHK package at ₹3.4 lakh, and NoBroker's Essential band starts at ₹3.5 lakh. Both cover a kitchen and wardrobes rather than the whole flat.
-
-**Is GST extra on interior work?**
-Often, yes. Livspace states its prices leave out 18 percent GST. Design Cafe lists GST among the items to check before comparing quotes. Ask each designer whether their number includes it.
-
-**What does a basic 2 BHK package include?**
-A basic 2 BHK package usually includes a kitchen, two wardrobes, a TV unit and laminate finishes, on Design Cafe's tiers. Painting, flooring, civil work and new electrical points are usually quoted separately.
-
-**What does a false ceiling cost?**
-Design Cafe gives ₹75 to ₹180 a sq ft for gypsum and ₹60 to ₹120 for POP. Livspace says gypsum with lights starts at ₹125 a sq ft.
+Yes, by choosing a basic package. HomeLane's April 2025 Mumbai guide started its Essential 2 BHK package at 3.4 lakh rupees, covering a kitchen, two wardrobes and a TV unit, and NoBroker's Essential band starts at 3.5 lakh rupees. These cover the core items rather than the whole flat, and the HomeLane guide is older.
 
 **How long does a 2 BHK interior take?**
-Design Cafe gives 30 to 45 days for modular work after design sign off, plus 2 to 3 weeks of civil work. Your timeline depends on the scope, so ask for it in writing.
+Design Cafe gives 30 to 45 days for factory made modular work after design sign off, and civil work adds 2 to 3 weeks. NoBroker's Mumbai plans run 35 to 45 days for Essential and 45 to 55 days for Luxury. Living in the flat during the work, or changing the design midway, adds time.
 
-**Do I need society permission for interior work?**
-Yes, in writing from the committee before work starts, under bye law 46 of the model bye laws. Our [guide to choosing an interior designer](/blog/choosing-an-interior-designer-in-borivali) explains what the society asks for.
+**What does a false ceiling cost in a 2 BHK?**
+A gypsum false ceiling costs 75 to 180 rupees a sq ft and a POP one 60 to 120 rupees a sq ft on Design Cafe's guide, while Livspace says gypsum with lights starts at 125 rupees a sq ft. As an illustration, 150 sq ft of gypsum ceiling at 125 rupees is 18,750 rupees.
 
 ---
 

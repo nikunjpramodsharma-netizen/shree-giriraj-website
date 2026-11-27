@@ -183,31 +183,28 @@ Once the society has recorded you, the next step is your name in the municipal r
 ## Common questions
 
 **What is a share certificate in property?**
-It is the document a cooperative housing society issues to each flat owner, proving membership and the shares held. It carries a distinctive number, the member's name, the number of shares, the seal and three signatures.
+A share certificate in property is the document a cooperative housing society issues to each flat owner, proving membership and the shares held. Bye laws 9 and 10 require it to carry a distinctive number, the member's name, the number of shares, the value paid, the society's seal and three signatures: the Chairman, the Secretary and one committee member.
 
 **Is a share certificate proof of ownership of a flat?**
-No. It proves membership of the society. Ownership of the flat comes from the registered agreement for sale.
+No, a share certificate proves membership of the society, not ownership of the flat. Ownership comes from the registered agreement for sale, stamped and registered with the Department of Registration and Stamps. A clean purchase has both papers in the same name: the agreement says you bought the flat, and the certificate says the society accepted you as the member.
 
 **How many shares does a flat owner hold?**
-The model bye laws set shares at 50 rupees each and ask a new member to pay for at least ten. So a typical certificate shows ten shares worth 500 rupees.
+A typical flat owner holds ten shares worth 500 rupees in all. The 2014 model bye laws set shares at 50 rupees each and ask a new member to pay for at least ten, plus a 100 rupee entrance fee. That small sum is the price of your seat in the society, not the value of your flat.
 
-**How much notice does a society need for a transfer of shares?**
-Rule 24 requires a clear 15 days' notice in writing. It names the buyer and the value, with the buyer's consent and membership application.
-
-**What is the maximum transfer premium a housing society can charge in Mumbai?**
-It is 25,000 rupees in a municipal corporation area, plus a 500 rupee transfer fee. The Bombay High Court has held that societies must keep within the ceiling.
+**How is a share certificate transferred when a flat is sold?**
+The seller gives the society a clear 15 days' written notice and clears all dues, and the society enters the buyer in its books. Rule 24 of the Maharashtra Cooperative Societies Rules, 1961 makes a transfer ineffective without these steps. The notice names the buyer and carries the buyer's consent, membership application and the value to be paid.
 
 **How long does a society take to issue a share certificate?**
-The model bye laws say within six months of allotting the shares. On a transfer, agree a date with the secretary when you hand in the papers.
+A society must issue the share certificate within six months of allotting the shares, and the Secretary hands it over. On a transfer, agree a date for the endorsed or new certificate with the secretary when you submit the papers. If a name is misspelt, ask for the correction before you sell or take a loan.
 
 **Can two people hold one share certificate?**
-Yes, as joint members. Under Rule 20 the person named first votes, and all carry the liabilities together.
+Yes, two people can hold one share certificate as joint members, because Rule 20 lets a society admit joint members. The person named first on the certificate has the right to vote, and all of them carry the liabilities together. So decide who is named first before you apply.
 
 **Can I nominate someone for my flat?**
-Yes. Under Rule 25 you sign a nomination and deposit it with the society during your lifetime. A statement in the society's book needs one witness.
+Yes, you can nominate someone for your flat. Under Rule 25 the nomination is a signed document deposited with the society during your lifetime, and a statement in the society's own book also counts if you sign it and one witness attests it. You can change it later. With no nominee, the society invites claims by public notice.
 
 **What if my share certificate is lost?**
-Apply to the committee for a duplicate, with a copy of the police complaint and an affidavit. The duplicate is marked "So Marked".
+If a share certificate is lost, apply to the committee for a duplicate, which is marked So Marked. The model bye laws ask for a copy of the police complaint and an affidavit, and for a torn or soiled certificate an affidavit is enough. The bye laws list 10 rupees a page as the copying fee for a duplicate.
 
 ---
 

@@ -140,29 +140,29 @@ See [flats for sale in Borivali West](/areas/borivali-west/flats-for-sale) and [
 
 ## Common questions
 
-**Which new projects are launching in Borivali West?**
-In November 2026 we deal directly with The Landmark on S.V. Road and Veena Celestia on Chandavarkar Lane in Borivali West. Luxury Living in Punit Nagar is awaiting MahaRERA registration. Message us for the current builder sheet of any of them.
+**What are the new projects in Borivali West?**
+In November 2026 we deal directly with The Landmark on S.V. Road, three 40 storey towers with 2, 2.5 and 3 BHK homes, and Veena Celestia on Chandavarkar Lane in Borivali West. Luxury Living in Punit Nagar is awaiting MahaRERA registration. Message us for the current builder sheet of any of them.
 
 **What are the new projects in Kandivali West?**
-Jaswanti Jewel, off M.G. Road, is a G+37 storey tower with MahaRERA number P51800048817 and prices from about 2.92 crore rupees. Blissful Living on Ext. Mathuradas Road is awaiting MahaRERA registration. We share the sheets for other Kandivali West launches on request.
+Jaswanti Jewel, off M.G. Road, is the new project in Kandivali West that we deal with directly in November 2026. It is a G+37 storey single tower with 2, 3, 4 and 5 BHK homes and MahaRERA number P51800048817. Blissful Living on Ext. Mathuradas Road is awaiting MahaRERA registration.
 
-**Can I book a flat before the project has a MahaRERA number?**
-No, a builder may not advertise, book or sell flats in a project before it is registered with MahaRERA. That is section 3 of RERA. Small projects of up to 500 square metres or eight flats are exempt. Until the number is issued, register your interest.
+**Which under construction projects are in Kandivali West?**
+Jaswanti Jewel, off M.G. Road, is the under construction project in Kandivali West that we deal with directly. The developer's target for possession is March 2027, and the completion date on MahaRERA is December 2027. Square Yards put Kandivali West's under construction average at 27,700 rupees a square foot in October 2026.
 
-**How much do I pay at booking?**
-You pay a booking amount, and the total before a registered agreement for sale may not exceed 10 percent of the price. That limit is section 13 of RERA. The rest follows the construction stages in the agreement.
+**Are there ready to move flats in Borivali West?**
+Yes, ready to move flats are most of what is for sale in Borivali West and Kandivali West. Square Yards' September 2026 page for Borivali West lists far more ready homes than under construction ones, at an average of 27,350 rupees a square foot. A ready flat gives you the keys at registration and carries no GST.
 
-**Is GST charged on a new project?**
-Yes, GST is 5 percent on an under construction flat, or 1 percent on an affordable flat, with no input tax credit. A flat sold after its completion certificate carries no GST. Our [stamp duty and GST guide](/guides/stamp-duty-gst-under-construction-maharashtra) works it out on a 2 crore flat.
+**What do the new projects cost in Borivali West and Kandivali West?**
+The Landmark starts from about 2 crore rupees for a 2 BHK and 3 crore for a 3 BHK. Veena Celestia has a base rate of 41,000 rupees a square foot, plus the charges on the builder's sheet. Jaswanti Jewel starts from about 2.92 crore, as of October 2026. These are rough from about figures, not registered prices.
 
-**Can I sell before possession?**
-Yes, a booked unit can usually be transferred before possession, on the terms in the allotment letter and the agreement. Builders often charge a transfer fee. We read that clause with you before you book.
+**How much do I pay at booking a new project?**
+A builder may take no more than 10 percent of the price before the agreement for sale is registered, under section 13 of RERA. You pay the booking amount in your own name and receive an allotment letter. Stamp duty and registration are paid when the agreement is registered, and the rest follows the construction stages.
 
-**Where do I check a project's MahaRERA record?**
-Search the project name or its number at maharera.maharashtra.gov.in. The project page shows the promoter, the completion date, the approvals and the quarterly progress filed under section 11 of RERA. Our [RERA page guide](/guides/how-to-check-a-builder-rera-page) shows what each part means.
+**How does booking a new project work, step by step?**
+Booking runs in six steps: a shortlist of builder sheets, a check of the project's MahaRERA page, the booking and allotment letter, signing and registering the agreement for sale, instalments by construction stage, and possession once the building has its occupation certificate. Under section 4(2)(l)(D), 70 percent of buyers' money goes into a separate project account.
 
-**Is an under construction flat cheaper than a ready one here?**
-Not on average. Square Yards put Borivali West's under construction average at 32,650 rupees a square foot in September 2026, against 27,350 for ready homes. New launches are newer stock with newer amenities, so compare the same project at different stages instead.
+**Can I sell a booked flat before possession?**
+Yes, a booked unit can usually be transferred before possession, on the terms in the allotment letter and the agreement. Builders often charge a transfer fee, so read that clause before you book. Your buyer pays stamp duty on the transfer, with the duty already paid set against it when the transfer is within three years of the agreement.
 
 ---
 

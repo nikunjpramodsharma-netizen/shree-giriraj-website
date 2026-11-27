@@ -243,34 +243,28 @@ Leaning towards a flat? See what is for sale in [Borivali West](/areas/borivali-
 ## Common questions
 
 **What is fractional ownership in real estate?**
-Fractional ownership is shared ownership of one income producing property by many investors. In India, since SEBI's March 2024 framework, commercial fractional schemes must sit inside a registered SM REIT. Each investor holds units, receives a share of the rent and can sell on the stock exchange.
+Fractional ownership is shared ownership of one income producing property by many investors. In India, SEBI's March 2024 SM REIT framework put commercial schemes under rules: each investor holds listed units from 10 lakh rupees, receives a share of the rent and can sell on the stock exchange.
 
 **Is fractional ownership of property safe in India?**
-It is safer than it was. Inside the SM REIT framework there is a registered trust, a trustee and a manager with a minimum net worth. There is also independent valuation, disclosure and a listed exit. Income still depends on the tenant and value on the market.
+It is safer than before, but not guaranteed. An SM REIT has a registered trust, a trustee, a manager with a net worth of at least 20 crore rupees, independent valuation and a listed exit. Income still depends on the tenant, units move with the market so you can lose money, and the market is young and thinly traded.
 
 **What is an SM REIT?**
-An SM REIT is a small and medium real estate investment trust, regulated by SEBI since March 2024. A scheme holds 50 to 500 crore rupees of completed, rent producing commercial property. It sells units from ten lakh rupees and lists them on the exchange.
-
-**How many SM REITs are there in India?**
-SEBI's register listed seven SM REITs on 16 November 2026. They are Property Share, ImpactR, Emberstone, hBits, Amsa, Yield Foundry and TreBits. Property Share's three schemes are the listings we could verify.
-
-**How do I invest in a REIT in India?**
-You invest in a REIT through a demat account, the way you buy a share. Search the REIT's name on the NSE or BSE and buy from one unit. Distributions arrive in your bank account. Read the quarterly disclosures before and after.
-
-**What is the minimum investment in a REIT?**
-The minimum is one unit on the exchange, since SEBI's amendment of July 2021 cut the lot from a hundred units to one. In a new offer the minimum subscription is 10,000 to 15,000 rupees.
-
-**Is a REIT better than buying a flat?**
-A REIT is better at liquidity, small tickets, diversification and not being a landlord. A flat is better at leverage, control and adding value, and you can live in it. For many families here the answer is some of each.
+An SM REIT is a small and medium real estate investment trust, regulated by SEBI since March 2024. Each scheme holds 50 crore to 500 crore rupees of completed, rent producing commercial property, with at least 95 percent in revenue generating assets. It sells units from 10 lakh rupees and lists them on the exchange.
 
 **How is an SM REIT different from a normal REIT?**
-The differences are size, concentration and ticket. A REIT holds many buildings and sells from one unit. An SM REIT holds one or a few and asks for ten lakh. The REIT is liquid and diversified, and the SM REIT is specific and, so far, thinly traded.
+The differences are size, concentration and ticket. A REIT holds many buildings and sells from one unit, while an SM REIT holds one or a few commercial buildings and asks at least 10 lakh rupees. The REIT is liquid and diversified, and the SM REIT is more specific and, so far, thinly traded.
 
-**Can I buy a fraction of a flat?**
-Not under SM REIT rules, which cover commercial property. Residential fractional schemes sit outside them, so ask who holds the title, how you exit and who sets the valuation.
+**How do I invest in a REIT in India?**
+Open a demat and trading account, search the REIT's name on the NSE or BSE as you would a share, and buy from one unit, since SEBI's amendment in force from 30 July 2021 cut the trading lot from a hundred units to one. Distributions then arrive in your bank account, usually every quarter.
 
-**Can I lose money in a REIT?**
-Yes. Units trade on the stock exchange and move with it, and distributions depend on occupancy and rent. A REIT is regulated and transparent, not guaranteed.
+**Is a REIT better than buying a flat?**
+A REIT is better at liquidity, small tickets, diversification and not being a landlord, while a flat is better at leverage, control and adding value, and you can live in it. A bank lends most of a flat's price over twenty years, which is the main reason families here choose a flat.
+
+**Can I buy a fraction of a flat in India?**
+Not under the SM REIT rules, which cover commercial property only. Platforms selling shares in holiday homes or residential flats sit outside them, so ask who holds the title, how you exit and who decides the valuation. Co owning a flat with family needs a written agreement on the same three questions.
+
+**How many SM REITs are there in India?**
+Seven SM REITs were on SEBI's register on 16 November 2026: Property Share Investment Trust, ImpactR, Emberstone, hBits, Amsa, Yield Foundry and TreBits. Property Share has been on the register since August 2024 and TreBits since October 2026. Property Share has three listed schemes we could verify, PropShare Platina, Titania and Celestia.
 
 ---
 

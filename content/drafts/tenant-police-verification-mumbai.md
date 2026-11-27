@@ -1,7 +1,7 @@
 ---
 title: "Tenant police verification in Mumbai: the online form, the documents and who files it"
 metaTitle: "Tenant police verification Mumbai: 7 steps"
-metaDescription: "Tenant police verification in Mumbai is a free online form the landlord files. The 7 steps, the documents and the order in force to 29 Nov 2026."
+metaDescription: "Tenant police verification in Mumbai is a free online form the landlord files. The 7 steps, the documents and the order in force to 29 Jan 2027."
 slug: tenant-police-verification-mumbai
 category: Renting
 heroImage: /blog/tenant-police-verification-mumbai.jpg
@@ -23,11 +23,13 @@ note: >
   fields and its seven instructions were read again on the Mumbai Police
   Tenant Information page on 16 November 2026 ("Police NOC is not required",
   Brihanmumbai only, OTP to the owner, 4 MB image limit). The order in force
-  is Mumbai Police order XI(6)/163/(05)/2026 under section 163 BNSS, signed
-  24 September 2026 by the DCP (Operations), in force from 1 October to 29
-  November 2026, read again on 16 November 2026. Earlier orders ran 1 April
-  to 30 May and 1 August to 29 September 2026. REFRESH: the orders run 60
-  days and are renewed; check the press release page after 29 November 2026
+  is Mumbai Police order XI(6)/163/(06)/2026 under section 163 BNSS, signed
+  26 November 2026 by the DCP (Operations), in force from 1 December 2026 to
+  29 January 2027 (press release 4131, read 27 November 2026). It follows
+  order XI(6)/163/(05)/2026 of 24 September 2026 (1 October to 29 November
+  2026). Earlier orders ran 1 April to 30 May and 1 August to 29 September
+  2026. REFRESH: the orders run 60 days and are renewed; check the press
+  release page after 29 January 2027
   and update the dates in the answer, the first section and the first FAQ.
   The Competent Authority section is from the Mumbai Police press note of
   12 November 2026 (DCP Zone 1, in Marathi, read 16 November 2026) and
@@ -38,12 +40,14 @@ note: >
 answer: >
   Tenant police verification in Mumbai is an online Mumbai Police form the
   landlord files, with the tenant's photo, identity proof and agreement dates. The order requiring it runs
-  from 1 October to 29 November 2026, and orders are renewed every 60 days.
+  from 1 December 2026 to 29 January 2027, and orders are renewed every 60 days.
   No fee is listed and no police NOC is needed.
 sources:
   - label: "Mumbai Police, Tenant Information online form and its seven instructions, read 16 November 2026"
     url: https://www.mumbaipolice.gov.in/TenantForm?ps_id=0
-  - label: "Mumbai Police, order XI(6)/163/(05)/2026 under section 163 BNSS, dated 24 September 2026, in force 1 October to 29 November 2026"
+  - label: "Mumbai Police, order XI(6)/163/(06)/2026 under section 163 BNSS, dated 26 November 2026, in force 1 December 2026 to 29 January 2027"
+    url: https://www.mumbaipolice.gov.in/files/PressRelease/4131.pdf
+  - label: "Mumbai Police, previous order XI(6)/163/(05)/2026, dated 24 September 2026, in force 1 October to 29 November 2026"
     url: https://www.mumbaipolice.gov.in/files/PressRelease/3975.pdf
   - label: "Mumbai Police, press note of DCP Zone 1 as Competent Authority under the Maharashtra Rent Control Act, 12 November 2026 (in Marathi)"
     url: https://www.mumbaipolice.gov.in/files/PressRelease/4097.pdf
@@ -61,8 +65,8 @@ sources:
     url: https://sahakarayukta.maharashtra.gov.in/SITE/PDF/Rules_Acts_Bylaws/Model_Bye_Laws_of_Coop_Housing_Society_New_Flatowner_Type_(2-9-14)%20(1).pdf
   - label: "DataForSEO, Google search volume for tenant verification terms, measured 7 November 2026"
     url: https://dataforseo.com
-sourcesCheckedOn: "16 November 2026"
-updatedOn: "16 November 2026"
+sourcesCheckedOn: "27 November 2026"
+updatedOn: "27 November 2026"
 relatedFaqs:
   - Is tenant police verification compulsory in Mumbai?
   - Which documents are needed for tenant police verification in Mumbai?
@@ -76,7 +80,7 @@ readNext:
 
 ## The short answer
 
-Tenant police verification in Mumbai is an online Mumbai Police form the landlord files, with the tenant's photo, identity proof and agreement dates. The order requiring it runs from 1 October to 29 November 2026, and orders are renewed every 60 days. **No fee is listed and no police NOC is needed.**
+Tenant police verification in Mumbai is an online Mumbai Police form the landlord files, with the tenant's photo, identity proof and agreement dates. The order requiring it runs from 1 December 2026 to 29 January 2027, and orders are renewed every 60 days. **No fee is listed and no police NOC is needed.**
 
 ---
 
@@ -119,11 +123,11 @@ Letting a flat in Borivali, Kandivali or Malad? We file this form for every tena
 
 ## Is tenant police verification compulsory in Mumbai?
 
-**Yes, while a Mumbai Police order is in force, and Mumbai Police keeps renewing them.** The current order was signed on 24 September 2026 by the Deputy Commissioner of Police (Operations). It runs for 60 days, from 1 October to 29 November 2026.
+**Yes, while a Mumbai Police order is in force, and Mumbai Police keeps renewing them.** The current order was signed on 26 November 2026 by the Deputy Commissioner of Police (Operations). It runs for 60 days, from 1 December 2026 to 29 January 2027.
 
 The order tells every landlord, owner and person dealing in property to give the tenant's details online, straight away. It names the Tenant Information page on the Mumbai Police website. It covers flats, houses, hotels, lodges and guest houses.
 
-Earlier orders ran from 1 April to 30 May 2026 and from 1 August to 29 September 2026. Each new order appears on the Mumbai Police press release page. Filing the form for every new tenant keeps you covered under whichever order applies.
+Earlier orders ran from 1 April to 30 May, 1 August to 29 September, and 1 October to 29 November 2026. Each new order appears on the Mumbai Police press release page. Filing the form for every new tenant keeps you covered under whichever order applies.
 
 The order is a preventive order under section 163 of the Bharatiya Nagarik Suraksha Sanhita (BNSS), the new criminal procedure code. That section carries on the old section 144 of the CrPC.
 
@@ -193,31 +197,28 @@ Looking for a flat to rent yourself? See the [flats for rent in Borivali West](/
 ## Common questions
 
 **Is tenant police verification compulsory in Mumbai?**
-Yes, while a Mumbai Police order is in force. The current order runs from 1 October to 29 November 2026, and orders are renewed every 60 days. Filing the form for every new tenant keeps you covered.
+Yes, tenant police verification is compulsory in Mumbai while a Mumbai Police order is in force, and the orders are renewed every 60 days. The current order, signed on 26 November 2026, runs from 1 December 2026 to 29 January 2027. It tells every landlord and person dealing in property to give the tenant's details online, so filing for each new tenant keeps you covered.
 
 **Which documents are needed for tenant police verification in Mumbai?**
-The tenant's photo and one identity proof, such as Aadhaar, PAN, a voter ID or a driving licence. The form also asks for the owner's photo, the agreement dates, the tenant's workplace and one reference.
+The form needs a photo of the owner, a photo of the tenant and one identity proof for the tenant, such as Aadhaar, PAN, a voter ID, a ration card or a driving licence. It also asks for the agreement start and end dates, the tenant's workplace and one reference. The identity proof uploads as a JPEG or PNG up to 4 MB.
 
 **How do I do tenant verification online in Mumbai?**
-Open the Tenant Information form on mumbaipolice.gov.in, pick the police station and fill in the owner, flat and tenant details. Submit it with the OTP sent to the owner's phone.
+The landlord opens the Tenant Information form on mumbaipolice.gov.in, picks the police station, fills in the owner, flat and tenant details, uploads the photos and identity proof, and submits it with the OTP sent to the owner's phone. The same details can also be given at the local police station or by registered post to it.
 
 **Do I need a police NOC to rent a flat in Mumbai?**
-No. The Mumbai Police Tenant Information page says a police NOC is not required to rent a flat or house.
+No, you do not need a police NOC to rent a flat in Mumbai. The Mumbai Police Tenant Information page says a police no objection certificate is not required to rent a flat or house. What the current order asks for is the online intimation of the tenant's details, filed by the landlord.
 
 **What is the penalty for not informing the police about a tenant?**
-The order says a breach is punishable under section 223 of the BNS. The lower tier allows up to 6 months of simple jail, a fine up to 2,500 rupees, or both.
+The Mumbai Police order says a breach is punishable under section 223 of the Bharatiya Nyaya Sanhita, which replaced IPC 188. Clause 223(a) allows simple jail up to 6 months, a fine up to 2,500 rupees, or both. Clause 223(b) allows jail up to 1 year or a fine up to 5,000 rupees where life, health or safety is endangered.
 
 **Is there a fee for tenant verification in Mumbai?**
-The official form page lists no fee for filing the intimation. Check the Mumbai Police page for the current position before you file.
+No fee is listed on the official Mumbai Police Tenant Information page for filing the intimation. The page also gives no processing time and does not describe an acknowledgement, so save the confirmation screen or ask the police station for a stamped copy. Keep it with the registered agreement for the rest of the tenancy.
 
-**Can the tenant file it?**
-The form is filled in the owner's name, and the OTP goes to the owner's phone. The landlord files it, with the tenant's photo and documents.
+**Can the tenant file the police verification form?**
+No, the landlord files it, because the form is in the owner's name and the OTP goes to the owner's phone. The order also names persons dealing in property, so an agency that places a tenant is covered, and the form has a field for the agency's details. The tenant supplies the photo and the identity proof.
 
-**What extra details does a foreign tenant give?**
-Nationality, passport details and visa details. The current order also asks for the registration place and the reason for the stay.
-
-**Does the Mumbai form work for Thane, Navi Mumbai or Mira Bhayandar?**
-No. The page says it covers only the Brihanmumbai Police Commissionerate. A flat in Thane, Navi Mumbai or Mira Bhayandar Vasai Virar files with that city's own police.
+**Does a registered rent agreement inform the police?**
+Not on its own, as far as the official manual says. The online Leave and License 2.0 system asks for tenant information for police records and produces a downloadable Police Information Report, but the manual does not say the department sends it to the police. File the Mumbai Police form as well and keep both copies with the agreement.
 
 ---
 

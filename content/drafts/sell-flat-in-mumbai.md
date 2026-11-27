@@ -164,26 +164,26 @@ Any gain on the sale may be taxed, so speak to your chartered accountant before 
 
 ## Common questions
 
-**Who pays stamp duty when I sell my flat in Mumbai?**
-The buyer pays stamp duty and the registration fee. In Mumbai the duty is 6 percent for a man, or a man and a woman buying jointly. Where women are the only buyers it is 5 percent. Registration is 1 percent, capped at 30,000 rupees.
+**What documents do I need to sell a flat in Mumbai?**
+Start with your registered agreement for sale and the earlier agreements in the chain, each with its Index 2. Add the share certificate, the occupancy certificate, and the latest property tax and maintenance receipts. If the flat had a home loan, add the lender's closure letter and the returned originals. A buyer's bank reads these before it lends.
 
-**Do I need a society NOC to sell my flat in Mumbai?**
-No. The Maharashtra model bye laws say an NOC is not required to transfer a flat. You give the society 15 days' notice and pay the transfer fee. If you or a bank ask for an NOC, the committee considers it within one month.
+**How do I sell my flat in Mumbai, step by step?**
+Fix the asking price, gather the title file, and show the flat to buyers who can complete. Agree the terms in writing, let the buyer's bank check the title, then sign and register the agreement for sale at the sub registrar's office. Transfer the shares in the society after your 15 days' notice, and hand over the keys once the full price has reached you.
 
-**How much is the society transfer fee when I sell my flat?**
-At most 25,500 rupees from the seller in Mumbai: a 500 rupee transfer fee plus a premium capped at 25,000 rupees. The buyer pays a 100 rupee entrance fee. Buyer and seller can agree to share the cost and should write it into the agreement.
-
-**What documents are needed to sell a flat in Mumbai?**
-Start with the registered agreement for sale and the earlier agreements in the chain, each with its Index 2. Add the share certificate, the occupancy certificate, and the latest property tax and maintenance receipts. If the flat had a home loan, add the lender's closure letter.
+**How do I price my flat to sell?**
+Start from what flats in your pocket ask today, then check what they actually registered for. In November 2026, Borivali West resale flats asked a median of 36,228 rupees per sq ft of carpet (Mumbai Property Exchange, week ending 15 November), and Kandivali West apartments averaged 27,200 (Square Yards, October 2026). The registered price is usually lower.
 
 **How do I find out what flats in my building sold for?**
-Search the registered sales on the IGR Maharashtra portal. Each sale has an Index 2, which shows the parties, the property and the price. Send us the society name and we send recent registered sales near your building, free.
+Search the registered sales on the IGR Maharashtra portal, which is free. Each sale has an Index 2, the sub registrar's one page summary showing the parties, the property and the price. The registered price is usually lower than the asking price, and a price close to recent registrations in your building brings serious buyers quickly.
 
-**How do I calculate the value of my flat?**
-Multiply the carpet area by the current asking rate for your pocket, then compare with recent registered sales in the building. As of November 2026, Borivali West resale flats asked a median of 36,228 rupees per sq ft of carpet (Mumbai Property Exchange, week ending 15 November). The valuation calculator on this site does the first part for you.
+**Can I sell a flat that still has a home loan?**
+Yes. Your bank holds the original papers until the loan is paid off, so the sale is planned around clearing it. Once the loan is closed, the bank issues a closure letter and returns the originals, and both go into the buyer's file. Ask your bank for the outstanding amount in writing before you set the payment dates.
 
-**Can I sell my MHADA flat?**
-Yes, once five years have passed since allotment. You need the written permission of the Board and the society. The buyer must be in the scheme's income group, and the Board's dues must be paid. We prepare that file for MHADA flats anywhere in Mumbai.
+**Who pays stamp duty when I sell my flat in Mumbai?**
+The buyer pays the stamp duty and the registration fee, not the seller. In Mumbai the duty is 6 percent for a man, or a man and a woman buying jointly, and 5 percent where women are the only buyers. Registration is 1 percent, capped at 30,000 rupees.
+
+**How much is the society transfer fee when I sell my flat?**
+At most 25,500 rupees from the seller in Mumbai: a 500 rupee transfer fee plus a premium capped at 25,000 rupees. The buyer pays a 100 rupee entrance fee. The seller also gives the society 15 days' notice of the transfer. Buyer and seller can agree to share the cost and should write it into the agreement.
 
 ---
 

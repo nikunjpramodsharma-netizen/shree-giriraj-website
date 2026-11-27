@@ -173,29 +173,29 @@ A deed that is right on these five is a deed you can sign with confidence.
 
 ## Common questions
 
-**Does a sale deed need to be registered?**
-Yes, under section 17 of the Registration Act, 1908. Without registration no title passes, whatever the deed says and whatever has been paid.
+**Does a sale deed have to be registered in Maharashtra?**
+Yes. Section 17 of the Registration Act, 1908 requires registration for any transfer of immovable property worth 100 rupees or more, so it covers every flat sale. Without registration no title passes, whatever has been paid. At the sub registrar's office, each buyer and seller also gives a photograph and fingerprints under section 32A.
 
 **What is the difference between a sale deed and an agreement to sale?**
-The agreement is a promise to transfer on agreed terms. The deed is the transfer. In Maharashtra, an agreement that hands over possession is stamped as a conveyance.
+An agreement to sale is a promise to transfer a property later on agreed terms, while a sale deed is the transfer itself. Ownership passes only on a stamped and registered deed. In Maharashtra, Article 25 of the Stamp Act treats an agreement that hands over possession as a conveyance for stamp duty.
 
-**What is the difference between a sale deed and a registered sale deed?**
-Only the registered one transfers ownership. An unsigned or unregistered draft is a proposal, and it cannot be used to prove the transfer.
+**Is a Mumbai flat sold by sale deed or agreement for sale?**
+Most Mumbai resale flats are sold by a registered agreement for sale, which the law treats as the conveyance once possession passes. Full stamp duty is paid on it. If a separate deed follows later without changes, it pays only 100 rupees, and the society then records the buyer through the share certificate transfer.
 
-**Who executes a sale deed?**
-The seller executes it, transferring the flat, and the buyer signs to accept it. Both have their photograph and fingerprints taken at registration under section 32A.
+**Which clauses in a sale deed matter most?**
+The property description and the title covenant matter most. The description, with the survey or CTS number, area and floor, identifies the flat legally and should match your share certificate. The title covenant is the seller's promise that they can sell the flat free of any claims, and it is the clause you rely on later.
 
 **How can I tell if a sale deed is fake?**
-Look up its document number on IGR Maharashtra and download the Index 2. The names, flat and price must match the copy you were given.
+Look up the document number on IGR Maharashtra through the department's online search and download its Index 2. The names, the flat and the price on the Index 2 must match the copy you were given. For a resale flat, also run an encumbrance search for any loan or claim registered against it.
 
-**What if there is an error in the sale deed?**
-The fix is a rectification deed between the same parties, registered in the same way. It is easy while everyone is available and cooperative.
-
-**Is mutation enough to prove I own it?**
-No. Mutation updates the municipal records for tax. The deed is what gives you ownership. See [mutation of property](/blog/mutation-of-property).
+**How do I correct an error in a sale deed?**
+An error in a sale deed is corrected with a rectification deed between the same parties, registered the same way. Errors turn up most often in names, areas and boundaries. The fix is straightforward while both parties are available and cooperative, so the best time to read the property description is before signing.
 
 **What is the difference between a sale deed and a title deed?**
-Title deed is the general name for any document that proves ownership. A sale deed is one kind, created by a purchase. A gift deed or a partition deed can also be a title deed.
+Title deed is the general name for any document that proves ownership, and a sale deed is the kind created by a purchase. A gift deed or a partition deed can also be a title deed. Registering a sale deed produces your Index 2, the one page proof that the registration happened.
+
+**Is mutation enough to prove I own a flat?**
+No, mutation alone does not prove ownership. Mutation updates the municipal records so property tax is billed to you, while the registered deed is what gives you ownership. In Mumbai, since March 2019, the BMC usually updates its record automatically after registration, so check that it has followed.
 
 ---
 

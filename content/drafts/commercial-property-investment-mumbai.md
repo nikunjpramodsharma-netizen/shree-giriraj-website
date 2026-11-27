@@ -157,23 +157,26 @@ Work out the funding before you negotiate. A commercial purchase needs more of y
 
 ## Common questions
 
-**Is commercial property a better investment than residential?**
-It is a different one. Commercial usually offers a stronger income profile, with the tenant carrying outgoings and longer leases. It also means a smaller pool of tenants and buyers, tighter lending and sometimes longer vacancies. Which is better depends on whether you need income or the ability to sell easily.
+**Is commercial property better than residential for rental income?**
+Commercial usually offers a stronger income profile, because the tenant commonly carries society maintenance and property tax and stays on a longer lease. It also brings a narrower pool of tenants and buyers, tighter lending and sometimes longer vacancies. A flat is easier to sell, so the better choice depends on whether you need income or easy resale.
 
-**What is commercial property?**
-Commercial property is a unit approved for business use, such as a shop, office or showroom. What a unit may be used for is on record, so check the approved use before you buy.
-
-**What is the minimum deposit for a commercial property?**
-Maharashtra sets no minimum or maximum security deposit for a commercial let. It is negotiated, and it commonly runs higher than on a flat. When you buy, a bank lends a lower share of the value than on a home loan, so plan for a larger down payment.
+**What decides how a shop performs?**
+A shop's income is decided by footfall, frontage and a unit that suits a trade. A ground floor unit with real frontage is a different asset from a first floor unit in the same building, and a unit that suits many trades lets fastest, because the next tenant needs it to fit their business.
 
 **Is GST charged on commercial rent?**
-Where the landlord must register for GST, yes. Letting a home for living is treated differently. Confirm your position with an accountant, because it turns on the registration status of both sides.
+Yes, commercial rent attracts GST at 18 percent. A landlord whose yearly turnover passes 20 lakh rupees must register and charge it. Where the landlord is unregistered but the tenant is registered, the tenant pays it under reverse charge, a rule that began on 10 October 2024. Ask whether a quoted rent includes GST.
 
-**Do commercial leases have to be registered?**
-A leave and licence agreement must be in writing and registered, and the licensor, the owner, must do it. If it is not registered, a court goes by the licensee's account of the terms unless the licensor can prove otherwise.
+**Can I get a loan on a shop or office?**
+Yes, banks lend on shops and offices, but on tighter terms than a home loan: a lower share of the value is lent, the interest rate is higher and the tenure is shorter. An under construction unit is harder to fund than a finished one, so plan for more of your own money.
 
-**Are there shops and offices worth buying in Borivali, Kandivali and Malad?**
-Yes, and availability moves constantly. We tell you what genuinely exists when you ask instead of keeping a list that goes stale. Ground floor units with real frontage on an established trading street behave very differently from upper floor units in the same building.
+**What is the security deposit for a commercial let in Maharashtra?**
+Maharashtra has no cap on residential or commercial deposits, so a commercial deposit is negotiated and is commonly set on a different scale from a flat's. A tenant fitting out a business has put in capital of their own, so they also want a longer term, which makes lettings stickier and gaps between tenants fewer.
+
+**What should I check before buying a shop or office?**
+Check six things: the approved use, the society's position on commercial tenants, frontage and access, the parade around the unit, the title and outgoings, and what the unit lets for today. Buy a unit approved for the trade you expect to let to, and stand outside it at the hours that trade would run.
+
+**Which Borivali, Kandivali and Malad areas have footfall for shops and offices?**
+Places already on our area pages include the L.T. Road and Chandavarkar Road belt in Borivali West, Growel's 101 mall in Kandivali East, Raghuleela Mega Mall in Kandivali West and the Mindspace office district in Malad West. Treat them as places to study, not recommendations, and ask what a tenant pays this month in the exact parade.
 
 ---
 

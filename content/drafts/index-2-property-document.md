@@ -150,28 +150,25 @@ Neither pull replaces a lawyer's search report. It is the fastest way to see tha
 ## Common questions
 
 **What is Index 2 in property?**
-Index 2 is the one page record the sub registrar makes when a property document is registered. It shows the document type, the parties, the property, the price and the registration details.
+Index 2 is the sub registrar's one page record of a registered property document, called सूची क्रमांक 2 (Suchi Kramank 2) in Marathi. The Department of Registration and Stamps makes one for every registered deed in Maharashtra, whether a sale, gift, mortgage, lease or partition. It is the registrar's index entry for the deed, not the deed itself.
 
-**What is Index 2 called in Marathi?**
-Index 2 is called सूची क्रमांक 2 (Suchi Kramank 2) in Marathi. It is the same document under either name.
-
-**How do I get a copy of Index 2?**
-You can download Index 2 free through e-Search on the IGR Maharashtra portal. Search by property details or by document number, then click Index2 on the result.
+**How do I download Index 2 online for free?**
+Open the free search (विनाशुल्क सेवा) on igrmaharashtra.gov.in, choose search by property details, select the district (Mumbai Suburban for Borivali, Kandivali and Malad), type the first three letters of the area, enter the CTS, survey, plot or flat number, and click Index2 on the result. Allow pop ups so it opens.
 
 **Why is my Index 2 not showing in e-Search?**
-The most common reasons are a different spelling of the village, a sale registered before 2002, or the wrong sub registrar office or year. Powers of attorney and wills are not shown at all. For any of these, the sub registrar office can give a certified copy.
+The usual causes are a different spelling of the village, a document registered before 2002, or the wrong sub registrar office or year. e-Search covers computer registrations since 2002 and never shows powers of attorney or wills. Search by document number if you have it, or ask the sub registrar office for a certified copy.
 
-**Is Index 2 the same as a sale deed?**
-No. The sale deed transfers ownership, and Index 2 is the registrar's summary confirming the deed was registered. You keep both.
+**Is Index 2 the same as a sale deed or proof of ownership?**
+No. The sale deed transfers ownership and is where your rights come from. Index 2 is the registrar's summary confirming that a deed was registered, so it proves a transaction was registered, not who owns the flat today. Ownership rests on the registered deed and the chain of deeds behind it.
 
-**Is Index 2 proof of ownership?**
-No. It proves a transaction was registered. Ownership rests on the registered deed and the chain of deeds behind it.
+**Is the free Index 2 download a certified copy?**
+No, the free download from e-Search is for information only. A bank or a court wants a certified copy, which you get from the sub registrar office. The department's citizen charter sets 3 days for a document registered on computer and 15 days for an older one.
 
-**Is the free download a certified copy?**
-No, the free download is for information only. A certified copy comes from the sub registrar office, and that is what an institution will usually want.
+**What details does an Index 2 show?**
+An Index 2 shows the type of document, the buyer and seller, the document number and year of registration, and the survey, CTS or plot number. It also gives the property's address and boundaries, the price paid with the value used for stamp duty, and the sub registrar office where it was registered.
 
-**Does every registered document have an Index 2?**
-Yes. A sale, gift, mortgage, lease or partition each gets one.
+**Why do banks and societies ask for Index 2?**
+Index 2 is quick proof that a property document was registered. Banks ask for it before a home loan, societies before a share transfer, and buyers before paying a token. A sale deed runs to many pages, while the Index 2 confirms the essentials on one.
 
 ---
 

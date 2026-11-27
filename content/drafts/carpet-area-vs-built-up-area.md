@@ -220,29 +220,23 @@ Tell us the number you can actually spend. We will tell you which of these belts
 
 ## Common questions
 
-**Is carpet area the same as usable area?**
-Carpet area is close to usable area but slightly larger, because RERA counts the internal partition walls in it. "Usable area" has no legal definition, so ask what somebody means by it.
+**What is carpet area under RERA?**
+Under section 2(k) of RERA, carpet area is the net usable floor area of an apartment. It includes the area under internal partition walls, so the bedrooms, living room, kitchen and bathrooms count together with the walls between them. It excludes external walls, areas under service shafts, the exclusive balcony or verandah and the exclusive open terrace.
 
-**Are balconies included in carpet area?**
-Balconies are not included in carpet area. Under section 2(k) of RERA, an exclusive balcony, verandah or open terrace is excluded, and so are external walls and service shafts.
+**Is the balcony included in carpet area?**
+No, a balcony is not included in carpet area. Under section 2(k) of RERA, an exclusive balcony or verandah and an exclusive open terrace are excluded, along with external walls and areas under service shafts. Built up area usually adds the balcony, which is one reason it runs about 10 to 20 percent above carpet.
 
-**How do you calculate carpet area from built up area?**
-Divide the built up area by 1.10 to 1.20 for a rough carpet figure, since built up usually runs 10 to 20 percent above carpet. From super built up, divide by one plus the loading: 1,000 sq ft at 40 percent loading is about 714 sq ft of carpet. Our [carpet area calculator](/tools/carpet-area-calculator) does the sum.
+**What is the difference between carpet, built up and super built up area?**
+Carpet area is the usable floor inside the flat. Built up area adds the thickness of the external walls and usually the balcony, so it is typically 10 to 20 percent larger. Super built up area then adds your share of the lobby, lift shaft, staircase and club house, and it is the figure most quoted prices are based on.
 
-**Should I pay for built up area or carpet area?**
-Compare flats on the price per carpet square foot, because carpet is the floor you actually live on. A new project must state the carpet area in the agreement for sale, so ask for it on a resale flat too.
+**Should I compare flats on carpet area or built up area?**
+Compare flats on the price per carpet square foot, because carpet is the floor you actually live on. In our example, Flat A at 25,000 rupees a sq ft with 25 percent loading works out to 31,250 per carpet sq ft. Flat B at 24,000 with 40 percent loading is 33,600, so the lower headline rate is the dearer flat.
 
-**What is a good loading percentage?**
-A loading of 20 to 30 percent is described as optimal for residential projects, on Kalpataru's figures. Mumbai commonly runs 40 to 50 percent, averaging 43 percent in early 2025, so judge a Mumbai flat against Mumbai.
+**What loading is normal in Mumbai?**
+Mumbai's loading commonly runs 40 to 50 percent, averaging 43 percent in the first quarter of 2025 on Kalpataru's figures. The same source describes 20 to 30 percent as the optimal range for residential projects, so a figure that looks high nationally can be ordinary here. Judge a Mumbai flat against Mumbai.
 
 **Do builders have to quote carpet area?**
-A builder must declare the carpet area for a RERA registered project and state it in the agreement for sale. A price can still be advertised against super built up, so ask for the carpet figure in writing.
-
-**What is the difference between carpet area and built up area?**
-Carpet area is the floor inside the flat, including internal partition walls but not external walls, balconies or shafts. Built up area adds the external walls and usually the balcony, so it is typically 10 to 20 percent larger. Super built up then adds your share of the lobby, lifts and stairs.
-
-**What does a new 2 BHK cost in Borivali, Kandivali and Malad?**
-A new 2 BHK most often asks about 1.95 to 2.6 crore rupees in Borivali West and 1.61 to 2.44 crore in Kandivali West. In Malad West the band is 1.55 to 2.07 crore. These are Mumbai Property Exchange figures for the week ending 15 November 2026.
+Yes, a promoter must declare the carpet area for a RERA registered project and state it in the agreement for sale, and you are entitled to see it before you commit. Prices are still often advertised on super built up. A resale flat is bought from an individual, so the rule is looser: ask to see the original agreement.
 
 ---
 

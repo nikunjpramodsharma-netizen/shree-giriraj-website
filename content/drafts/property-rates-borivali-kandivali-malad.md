@@ -200,26 +200,23 @@ Selling? The [flat valuation calculator](/tools/property-valuation-calculator-mu
 
 ## Common questions
 
-**What is the property rate in Borivali West per sq ft?**
-Resale flats offered in Borivali West asked a median of 36,228 rupees per sq ft of carpet. That is Mumbai Property Exchange, week ending 15 November 2026. Square Yards' September 2026 average across all listings was 30,750. By pocket, NoBroker's May 2026 figures run from 10,900 on the Gorai stretch to 33,800 in Yogi Nagar.
+**How often is this report updated?**
+Monthly. Each edition re reads every source and moves the edition date. This edition uses Mumbai Property Exchange figures for the week ending 15 November 2026, and the next edition is due in mid December 2026. All the rates are asking rates, so a flat's registered price usually runs lower.
 
-**What is the property rate in Kandivali West per sq ft?**
-Resale flats in Kandivali West asked a median of 29,201 rupees per sq ft of carpet in the week ending 15 November 2026. New projects asked 29,721, on Mumbai Property Exchange figures. Square Yards put apartments at 27,200 in October 2026, with Mahavir Nagar near 36,450 and Charkop Sectors 2 and 4 near 26,050.
+**Where do the rates in this report come from?**
+The main source is Mumbai Property Exchange, which publishes new project and resale asking rates each week, and this edition uses the week ending 15 November 2026. Square Yards supplies the portal averages, and NoBroker, Dwello and Broker Network supply pocket figures, each dated in the report. Mumbai Property Exchange notes that new project prices can move by 5 to 10 percent.
 
-**What is the property rate in Malad West per sq ft?**
-Resale flats in Malad West asked a median of 32,546 rupees per sq ft of carpet. That is Mumbai Property Exchange, week ending 15 November 2026. Square Yards' averages for Malad West run from 28,250 to 30,800. Evershine Nagar asks about 32,000 on Dwello's figures.
+**Do resale flats cost more than new launches here?**
+In Borivali West and Malad West, yes, per carpet foot. In the week ending 15 November 2026, resale asked 36,228 rupees against 34,157 for new projects in Borivali West, and 32,546 against 29,691 in Malad West. In Kandivali West the two sat within about 2 percent, at 29,201 for resale and 29,721 for new projects.
 
-**Which is cheaper, Kandivali West or Borivali West?**
-Kandivali West, on every source we track. In the week ending 15 November 2026, resale in Kandivali West asked a median of 29,201 rupees per sq ft of carpet. Borivali West asked 36,228. Pockets overlap, so a Chikoowadi flat can ask less than one in Mahavir Nagar.
+**Which locality asks the most in this report?**
+Borivali West asks the most of the six localities in this report, for both resale and new projects. In the week ending 15 November 2026 its resale median was 36,228 rupees per sq ft of carpet and its new project median 34,157, against 29,201 and 29,721 in Kandivali West. The range inside one locality is wider than the gap between localities.
 
-**Are property rates going up in Borivali, Kandivali and Malad?**
-We publish no forecast. This report gives the dated asking rates each month, so the change is visible from one edition to the next. For a single flat, recent registered sales in the same building say more than any suburb trend.
+**Are these asking rates or registered prices?**
+These are asking rates, not registered prices, and registered prices usually run lower. Each registered sale has an Index 2 showing the price, searchable free on the IGR Maharashtra portal. Also check the area basis, because a rate on carpet area runs well above the same flat's rate on super built up area.
 
 **Why do different websites show different rates for the same area?**
-They measure different things. Some quote carpet area and some built up or super built up area. Some average every listing and some only resale or only new projects. Compare like with like, and always note the month.
-
-**How often is this report updated?**
-Monthly. We re read every source and move the edition date each time. The next edition is due in mid December 2026.
+They measure different things. Some quote carpet area and some built up or super built up area, and some average every listing while others use only resale or only new projects. For Borivali West, Mumbai Property Exchange's carpet median was 36,228 rupees per sq ft, while Square Yards' September 2026 average across all listings was 30,750.
 
 ---
 

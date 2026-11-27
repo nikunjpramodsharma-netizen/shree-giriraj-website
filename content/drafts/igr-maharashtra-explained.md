@@ -154,32 +154,29 @@ Three habits make your own searches more reliable:
 
 ## Common questions
 
-**What is the full form of IGR?**
-IGR stands for Inspector General of Registration. In Maharashtra the officer is the Inspector General of Registration and Controller of Stamps, who heads the Department of Registration and Stamps. That is why the department and its website are known as IGR.
+**What is the full form of IGR in Maharashtra?**
+IGR in Maharashtra is short for Inspector General of Registration, the officer whose full title is Inspector General of Registration and Controller of Stamps. That officer heads the Department of Registration and Stamps, so the department and its website are both called IGR. People also search for it as igrmaharashtra or IGRMah, and all mean the same department.
 
 **What is the official IGR Maharashtra website?**
-The official website is igrmaharashtra.gov.in. The free e-Search, e-ASR, token booking, e-Praman and the online rent agreement service all open from its home page.
+The official IGR Maharashtra website is igrmaharashtra.gov.in, run by the state's Department of Registration and Stamps. The free e-Search with Index 2, e-ASR, e-Appointment token booking, e-Praman certified copies and the online rent agreement service all open from its home page. We opened each service link on 16 November 2026.
 
-**What are the main IGR Maharashtra services?**
-The main services are the free e-Search with Index 2, e-ASR for the ready reckoner rate and e-Appointment for the registration token. The others are e-Registration, e-Leave and License for rent agreements, e-Praman for certified copies, and the stamp duty refund.
+**What are the main IGR Maharashtra online services?**
+The main services are the free e-Search with Index 2, e-ASR for the ready reckoner rate, and e-Appointment for the registration token. The others are e-Registration for certain documents, e-Leave and License for rent agreements, e-Praman for certified copies, GRAS for paying stamp duty, and the stamp duty refund service.
 
-**How do I find Index 2 on IGR Maharashtra?**
-Open the free search, choose search by property details, pick Mumbai Suburban or your district, and enter the village and property number. Click Index2 on the result. Our [Index 2 guide](/blog/index-2-property-document) has every step.
+**What does IGR Maharashtra do?**
+IGR Maharashtra does two jobs: it collects stamp duty, the state tax on a property transfer, and it registers documents, which puts your transaction on the public record. A sale is complete only when both are done. Every sub registrar office belongs to the department, and Borivali, Kandivali and Malad fall in the Mumbai Suburban district.
 
-**Can I get an encumbrance certificate from IGR Maharashtra?**
-Maharashtra does not issue a one click encumbrance certificate online. You search the registered record instead: e-Search online for documents since 2002, and the sub registrar office for older years. Our [encumbrance certificate guide](/blog/encumbrance-certificate) explains the search.
+**What does IGR e-Search cover?**
+IGR e-Search covers documents registered on computer since 2002, and it shows each one's Index 2. Powers of attorney and wills do not appear. For an older year, ask the sub registrar office for the record. Search by the property number rather than the seller's name, because the spelling on a deed often differs from the one you type.
 
 **What is the IGR Maharashtra helpline number?**
-The department's Sarathi helpline is 8888007777, listed on its home page as available on all days, including holidays. We read it there on 16 November 2026.
+The IGR Maharashtra helpline is the department's Sarathi number, 8888007777. It is printed on the home page of the official site, igrmaharashtra.gov.in, which lists it as available on all days, including holidays. We read the number there on 16 November 2026.
 
 **Is IGR Maharashtra the same as the sub registrar office?**
-No. IGR is the department. The sub registrar office is the local office where registration happens, and every one of them belongs to the department.
+No. IGR is the state department, and the sub registrar office is its local office where a document is registered. Every sub registrar office belongs to the department, so the Borivali, Kandivali and Malad offices all come under IGR Maharashtra.
 
-**Can I register a property entirely online?**
-Partly. e-Registration covers certain document types, and a leave and licence agreement can be registered online from start to finish. A flat sale generally still needs a visit to the sub registrar office, with the token booked online.
-
-**What does e-ASR do?**
-e-ASR gives the government's own value for each zone, the ready reckoner rate. Stamp duty is charged on that value or the agreed price, whichever is higher.
+**Can I register a property entirely online in Maharashtra?**
+No, not a flat sale. A sale generally still needs a visit to the sub registrar office, with the token booked online through e-Appointment. Only certain document types go through e-Registration 2.0, and a leave and licence agreement can be registered online from start to finish through e-Leave and License 2.0.
 
 ---
 

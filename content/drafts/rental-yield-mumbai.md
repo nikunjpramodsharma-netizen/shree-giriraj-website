@@ -218,28 +218,28 @@ Near the Malad offices, the 1 BHK's speed often wins. In Borivali and Thakur Vil
 ## Common questions
 
 **What is a good rental yield in Mumbai?**
-There is no official benchmark. Square Yards reported gross yields of 2.97 percent for Borivali West in September 2026 and 3.81 percent for Kandivali West in October 2026. Anarock put the Mumbai region average at 4.3 percent in mid 2026. Judge a flat on its net yield and its resale, not on gross alone.
+There is no official benchmark for a good rental yield in Mumbai. Square Yards reported gross yields of 2.97 percent for Borivali West in September 2026 and 3.81 percent for Kandivali West in October 2026, and Anarock put the Mumbai region average at 4.3 percent in mid 2026. Judge a flat on net yield and resale, not gross alone.
 
 **How do you calculate rental yield?**
-Gross yield is a year's rent divided by the price, times a hundred. On a 2 crore rupee flat let at 49,600 a month, that is about 2.98 percent. Net yield takes costs off the rent and adds stamp duty and registration to the price, which gave 2.35 percent in our Borivali example.
+Gross rental yield is a year's rent divided by the price, times a hundred. A 650 sq ft 2 BHK in Borivali West priced at 1,99,87,500 rupees and let at 49,600 a month grosses about 2.98 percent. Net yield takes costs off the rent and adds stamp duty and registration to the price, which gave 2.35 percent in the same example.
 
 **How much rent can I expect in Borivali, Kandivali or Malad?**
-On 2026 NoBroker bands, a 1 BHK asks about 18,000 to 50,000 rupees a month and a 2 BHK 35,000 to 82,000. A 3 BHK asks 55,000 to a lakh. Malad East sits at the top of the ranges. We quote the achieved rent for your building, not the range.
+On 2026 NoBroker asking bands, a 1 BHK rents for about 18,000 to 50,000 rupees a month across the three suburbs, a 2 BHK for 35,000 to 82,000 and a 3 BHK for 55,000 to 1 lakh. Malad East sits at the top of the ranges. The pocket and the building's age decide where a flat lands.
 
 **Where in Mumbai can I find the highest rental yield?**
-Of the suburbs we cover, Kandivali West showed the higher portal figure in autumn 2026. Square Yards reported 3.81 percent there against 2.97 percent for Borivali West. The pocket, floor and price you pay move a flat's own yield more than the suburb average does.
+Of the suburbs we cover, Kandivali West showed the higher portal yield in autumn 2026. Square Yards reported 3.81 percent there against 2.97 percent for Borivali West, and no portal yield was found for Malad East. The pocket, floor and price you pay move a flat's own yield more than the suburb average does.
 
 **What is the ideal price to rent ratio?**
 The price to rent ratio is the price divided by a year's rent, and it is the inverse of gross yield. At Borivali West's reported 2.97 percent, a flat costs about 34 years of rent. At Kandivali West's 3.81 percent, it costs about 26 years. A lower ratio means a higher yield.
 
 **What is the difference between gross and net rental yield?**
-Gross divides a year of rent by the purchase price with nothing taken off. Net takes off maintenance, property tax, repairs and expected vacancy. It also adds stamp duty, registration, brokerage and fit out to the capital. Net is what the flat actually pays you.
+Gross yield divides a year of rent by the purchase price with nothing taken off. Net yield takes off maintenance, property tax, repairs and vacancy, and adds stamp duty, registration, brokerage and fit out to the capital. In our Borivali West example gross is 2.98 percent and net is 2.35 percent. Net is what the flat actually pays you.
 
-**Is rental yield calculated on carpet or built up area?**
-Rental yield is calculated on money, not area. Rent and price are often quoted per square foot on different area bases, so work in total rupees. Area helps you compare two flats, not work out yield.
+**What costs come off the rent before I count my yield?**
+Society maintenance, property tax, repairs and empty months come off the rent. A residential flat of up to 500 square feet carpet has paid no BMC property tax since January 2022. Four weeks between tenants takes about a month of rent out of the year, and maintenance continues while the flat is empty.
 
-**Should the security deposit be counted in the yield?**
-The security deposit is not income. It is money you hold and give back at the end of the tenancy, so it stays out of the rent line.
+**What goes into the capital when calculating net yield?**
+Stamp duty, registration, brokerage and fit out all belong in the capital, not only the price. Stamp duty is 6 percent for a man or a joint purchase and 5 percent for a woman in sole name, both including the 1 percent metro cess. Registration is 1 percent, capped at 30,000 rupees.
 
 ---
 

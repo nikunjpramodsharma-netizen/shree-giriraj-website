@@ -190,34 +190,28 @@ In Borivali, Kandivali and Malad we share MHADA and other resale flats that fit 
 ## Common questions
 
 **Where can I see the MHADA lottery result 2026 for Mumbai?**
-On mhada.gov.in, under the Mumbai Board's March 2026 lottery results. It has four lists: under construction, DCPR 33(5), DCPR 33(7) and scattered tenements. The IHLMS 2.0 app also shows your own result.
+The MHADA Mumbai lottery result is on mhada.gov.in, under the Mumbai Board's March 2026 lottery results. It is published as four lists dated 6 August 2026: under construction tenements, tenements under DCPR 33(5), tenements under DCPR 33(7), and scattered tenements. Winners are also told by SMS, email and the Application Menu of the IHLMS 2.0 app.
 
 **How many flats were in the Mumbai Board's 2026 lottery?**
-MHADA's announcement says 2,640 flats. Online applications opened on 30 March 2026, and MHADA's release before the 6 August draw reported 75,127 applications.
+The Mumbai Board's 2026 lottery had 2,640 flats: 145 for the Economically Weaker Section, 856 for LIG, 798 for MIG and 841 for HIG. Applications opened online on 30 March 2026 and the draw took place on 6 August 2026 at Rang Sharda Auditorium, Bandra West. MHADA's release before the draw reported 75,127 applications.
 
 **What happens after I win a MHADA lottery flat?**
-You download the Conditional POL, have your documents verified and receive the Final POL. You then pay the first 10 percent within the period in the POL.
+After you win, you download the Conditional Provisional Offer Letter (POL) from your IHLMS 2.0 profile. System verification takes 1 to 2 working days, and you then take the original documents the letter lists for verification. MHADA issues the Final POL once its officials have verified them. You then pay the first 10 percent within the period the POL states.
 
-**How long do I have to pay after winning a MHADA flat?**
-The FAQ says the first 10 percent is due within 30 to 45 days, as stated in the POL. Late payment carries interest as the POL states. A winner who does not pay is marked ineligible.
+**How much is the first payment on a MHADA lottery flat?**
+The first payment is 10 percent of the flat's price, due within 30 to 45 days as your POL states. You pay it online to the virtual account number printed in the POL. For example, it would be 5,00,000 rupees on a 50,00,000 rupee flat. Late payment carries interest as the POL states, and a winner who does not pay is marked ineligible.
 
-**Which documents do I need for verification?**
-The list is printed in your Conditional POL. Take the originals. Our team can read the list with you.
+**Do I get my MHADA lottery deposit back if I give the flat up?**
+Yes, most of it. Applicants who are not selected get the full earnest money deposit back, and so do winners who surrender before the Final POL. After the POL, 10 percent of the deposit is deducted and the rest refunded. The application fee is not refunded. To surrender, tap Surrender Tenement in the app and submit the signed Surrender Letter.
 
-**Can I get a home loan on a lottery flat?**
-Yes, with MHADA's no objection certificate. You apply in the IHLMS 2.0 app. See our [home loan guide](/blog/home-loan-on-mhada-flat).
+**Where do I register for the MHADA lottery?**
+Register on MHADA's official lottery website, housing.mhada.gov.in, or in the MHADA Housing Lottery System app from the Google Play Store or Apple App Store. The Mumbai Board's applications run on the IHLMS 2.0 portal and app. The whole application is online, and MHADA's FAQ says no hard copy needs to be submitted.
 
-**Do I get my deposit back if I give the flat up?**
-Before the Final POL, the full EMD is refunded. After the POL, 10 percent of the EMD is deducted and the rest refunded. The application fee is not refunded.
-
-**Who do I call about the lottery?**
-MHADA's lottery helpline is 022 6946 8100, as listed on mhada.gov.in on 16 November 2026.
+**What is the MHADA lottery helpline number?**
+MHADA's lottery helpline is 022 6946 8100, as listed on mhada.gov.in on 16 November 2026. For dates, lists and instructions, use mhada.gov.in and housing.mhada.gov.in, which are the official pages. The head office number, 022 6640 5000, is for the Authority and its boards generally.
 
 **When is the next MHADA lottery in Mumbai?**
-As of 16 November 2026, MHADA's lottery page had announced no Mumbai Board lottery after the 2026 draw of 6 August. Watch mhada.gov.in and housing.mhada.gov.in, which publish the advertisement and the booklet when one opens.
-
-**Can I buy a MHADA flat if I did not win?**
-Yes, you can buy a MHADA flat in resale from an existing allottee once five years have passed from allotment. You must fit the scheme's income group, and the Board and the society must give written permission.
+As of 16 November 2026, MHADA's lottery page lists no Mumbai Board lottery after the draw of 6 August 2026. Its latest entries are the Chhatrapati Sambhajinagar Board results of 3 November 2026 and the Nashik Board results of 22 September 2026. Watch mhada.gov.in and housing.mhada.gov.in for the next advertisement and booklet.
 
 ---
 

@@ -189,39 +189,25 @@ A bank or buyer decides for itself whether to accept a certified copy in place o
 ## Common questions
 
 **What is a MHADA allotment letter?**
-It is the letter recording that MHADA has allotted a particular flat to you. The Mumbai Board's Marathi forms call it the वितरण पत्र (vitaran patra). The Board's transfer, regularisation, mortgage NOC and sale permission checklists all list it. If the flat has changed hands, they also ask for the stamp duty receipts for every change.
+A MHADA allotment letter is the letter recording that MHADA has allotted a particular flat to you. In Mumbai, the Mumbai Board makes the allotment, and its Marathi forms call the letter the वितरण पत्र (vitaran patra). The Board's transfer, regularisation, mortgage NOC and sale permission checklists all list it, with the stamp duty receipts for every change of hands.
 
 **How do I download my MHADA allotment letter?**
-MHADA's published download is for the Provisional Offer Letter, the first letter a lottery winner receives. Its sources do not say the allotment letter itself can be downloaded. Winners download the POL from the MHADA IHLMS 2.0 app or from MHADA's email. The Conditional POL comes once results are announced. The Final POL follows after MHADA verifies your documents. For the original copy, visit the MHADA office with your original documents.
+MHADA lets lottery winners download the Provisional Offer Letter (POL), and its sources do not say the allotment letter itself can be downloaded. You download the Conditional POL from the IHLMS 2.0 app or MHADA's email once results are announced. The Final POL follows after MHADA verifies your documents, and you collect the original at the MHADA office with your original documents.
 
 **Is the Provisional Offer Letter the same as the allotment letter?**
-MHADA's sources do not say so. The lottery FAQ calls the winner's letter the Provisional Offer Letter. The Mumbai Board's later forms ask for the allotment letter. Keep the original POL and every later letter, with your payment receipts, so whichever paper a form asks for is on hand.
+MHADA's sources do not say the Provisional Offer Letter is the same as the allotment letter. The lottery FAQ calls the winner's letter the Provisional Offer Letter, while the Mumbai Board's later forms ask for the allotment letter. Keep the original POL and every later letter, with your payment receipts, so whichever paper a form asks for is on hand.
 
 **How do I get a duplicate allotment letter from MHADA?**
-None of the Mumbai Board's nine published forms is a duplicate service. Its route for lost papers is Form 9, an application for certified copies of the papers in your flat's file, stating the papers are lost. The checklist asks for your dues receipts and a list of the documents you want. It is a notified service with a limit of 8 office working days.
+None of the Mumbai Board's nine published forms is a duplicate service. Its route for lost papers is Form 9, an application for certified copies of the papers in your flat's file, stating that the papers are lost. The checklist asks for your dues receipts and a list of the documents you want. It is a notified service with a limit of 8 office working days.
 
-**What is the MHADA allotment letter called in Marathi?**
-The Mumbai Board's Marathi forms call it the वितरण पत्र (vitaran patra). Its checklists ask for a certified copy of the allotment letter. If the flat has changed hands, they also ask for the stamp duty receipts for every change.
+**What does a MHADA offer letter say?**
+A MHADA offer letter gives the flat number, the area and the cost, with the time limit to deposit the amount. It also gives the virtual account for payment. The first 10 percent is due within 30 to 45 days, and you pay only to that account and keep the receipts. Check the area against the flat you are shown.
 
-**Is the MHADA lottery deposit refundable?**
-Yes, in most cases. MHADA's lottery FAQ says applicants who are not selected get the full earnest money deposit back. So do winners who surrender before the Final POL is issued. A winner who surrenders after the Final POL has 10 percent of the deposit deducted, and the rest is refunded.
+**Which MHADA papers ask for the allotment letter?**
+The Mumbai Board's checklists for a transfer to a family member or an heir (Form 1), a regularisation, a mortgage NOC (Form 4) and a sale permission (Form 5) all ask for a certified copy of the allotment letter. If the flat has been transferred, they also ask for certified copies of the stamp duty receipts for every change.
 
-**Where do I register for the MHADA lottery?**
-On MHADA's official lottery website, housing.mhada.gov.in, or in the MHADA Housing Lottery System app on the Google Play Store or Apple App Store. The application is fully online. MHADA's lottery FAQ says no hard copy of the form needs to be submitted.
-
-**Is it safe to buy a MHADA flat?**
-It can be, when the Board's papers are in order. The Board's own forms point to these papers:
-
-- The allotment letter
-- The stamp duty receipts for every change, if the flat has changed hands
-- Receipts for all arrears and the current month
-- The society's NOC
-- The seller's declaration of no loan and no court case
-
-Our guide to [buying a MHADA flat in resale](/blog/how-to-buy-mhada-flat-in-resale) lists the checks before a token.
-
-**Can I sell a MHADA lottery flat?**
-Yes, with the written permission of the Mumbai Board and the society. Five years must have passed from allotment under the 1981 Regulations. The buyer's income group must fit, the Board's dues must be paid, and any premium the Board sets applies. The seller's sale permission form lists the allotment letter. Our guide on [whether you can sell a MHADA flat](/blog/can-we-sell-mhada-flat) has the full rules.
+**When is possession of a MHADA flat handed over?**
+MHADA's published allotment procedure says possession is handed over only after full payment. A lottery winner first receives the Conditional POL, then the Final POL once MHADA verifies the documents. The first 10 percent is due within 30 to 45 days of the offer, and the rest follows the payment stages in the offer letter.
 
 ---
 

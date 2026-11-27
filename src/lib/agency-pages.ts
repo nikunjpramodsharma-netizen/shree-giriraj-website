@@ -46,7 +46,6 @@ export type AgencyPage = {
   faqs: { q: string; a: string }[];
 };
 
-const REG = "Yes. Shree Giriraj Real Estate holds MahaRERA registration A51800005726, which you can check free on the MahaRERA portal. The firm has worked in real estate since 1996 and from this office since 2005.";
 
 export const AGENCY_PAGES: AgencyPage[] = [
   {
@@ -99,22 +98,29 @@ export const AGENCY_PAGES: AgencyPage[] = [
     waMessage:
       "Hi Shree Giriraj, I am looking to buy or rent a ___ BHK in Borivali West. My budget is about ___. Can you send me what fits?",
     faqs: [
-      { q: "Is Shree Giriraj a registered real estate agency in Borivali West?", a: REG },
       {
-        q: "Do you charge for a first conversation?",
-        a: "No. The first conversation is free, whether on WhatsApp, by phone or at the office. It usually happens the same day, and there is no obligation.",
+        q: "Is Borivali West a posh area?",
+        a: "In parts, yes. Borivali West has premium pockets, with Yogi Nagar asking up to 33,800 rupees per sq ft and luxury towers at the top of the 3 BHK band, up to ₹4.04 crore, on NoBroker's May 2026 figures. It is mainly a settled family suburb, though, with older cooperative societies beside newer towers and the Gorai stretch starting near 10,900.",
       },
       {
-        q: "Where is your office, and when are you open?",
-        a: "Shop No 11, Clover Grove CHS, Chikoowadi, Borivali West, Mumbai 400092. The commercial complex is known locally as Garden Groove Shopping Centre. We are open 9 am to 9 pm, all seven days.",
+        q: "Which is better, Borivali East or West?",
+        a: "Neither wins for everyone. Borivali West is denser, with the shopping, the older societies and Metro Line 2A, at about 30,750 rupees per sq ft in September 2026. Borivali East is greener and quieter, with the national park, the highway, most of the large new projects and Metro Line 7, at about 35,200. Inside each side, the pocket matters more than the side.",
       },
       {
-        q: "How quickly will I get a shortlist?",
-        a: "Usually the same day. Send the size, the budget and the pocket on WhatsApp. We reply with the flats that fit, each with its asking price and a word on the society, and line up the viewings for one visit.",
+        q: "How do I choose a real estate agency in Borivali West?",
+        a: "Choose one that works your pocket every week, and check that its MahaRERA registration shows on the MahaRERA portal. Shree Giriraj has worked in real estate since 1996 and from its Chikoowadi office since 2005, so Borivali West is where it knows buildings by name. Ask who will handle your file: here, the person who answers is the person handling it.",
       },
       {
-        q: "Can you help with MHADA paperwork for a flat in Borivali West?",
-        a: "Yes. MHADA paperwork we handle anywhere in Mumbai, because every Mumbai Board file goes to the same office in Bandra East.",
+        q: "Which Borivali West pockets does Shree Giriraj cover?",
+        a: "The pockets Shree Giriraj walks every week are Chikoowadi, where the office stands, and Yogi Nagar near the metro, I.C. Colony, the station belt of L.T. Road and Chandavarkar Road, and Eksar Road and the Gorai stretch towards the creek. Each pocket suits a different budget and school run, so the shortlist starts with the one you prefer.",
+      },
+      {
+        q: "Is there a MHADA colony in Borivali West?",
+        a: "Yes. A colony built by MHADA, the state housing board, stands by the Borivali West metro on the station belt. Every Mumbai Board file goes to the same office in Bandra East, so transfers and no objection certificates for a MHADA flat are handled the same way here as anywhere in Mumbai.",
+      },
+      {
+        q: "How does an agency help me rent in Borivali West?",
+        a: "A local agency shortlists around your commute, tells you the society's rules for tenants before you visit, and arranges a registered leave and licence agreement with police verification. That matters in Borivali West, where societies are particular about registering tenants. Shree Giriraj has let flats here since 1996.",
       },
     ],
   },
@@ -167,22 +173,29 @@ export const AGENCY_PAGES: AgencyPage[] = [
     waMessage:
       "Hi Shree Giriraj, I am looking to buy or rent a ___ BHK in Kandivali West. My budget is about ___. Can you send me what fits?",
     faqs: [
-      { q: "Is Shree Giriraj a registered real estate agency for Kandivali West?", a: REG },
       {
-        q: "Is there a cost to work with you?",
-        a: "Nothing to start. The first conversation and the price opinion are free, and brokerage is agreed in writing before we begin. On a rental, there is nothing to pay until the tenancy completes.",
+        q: "Is Kandivali West a good area to live in?",
+        a: "Yes, particularly for families. Kandivali West has Mahavir Nagar's schools and food lanes about 450 metres from the metro, the settled MHADA sectors of Charkop, Dahanukarwadi, and the newer Link Road towers. It averaged 26,800 rupees per sq ft in October 2026, below Borivali West. Families who settle in Kandivali tend to stay.",
       },
       {
-        q: "Where do I find you, if I live in Kandivali West?",
-        a: "Our office is at Shop No 11, Clover Grove CHS, Chikoowadi, Borivali West, Mumbai 400092, open 9 am to 9 pm, all seven days. Most of what we do runs on WhatsApp, so you can start without a visit.",
+        q: "Which is better, Kandivali East or West?",
+        a: "It depends on the lifestyle. The West is older and busier, with the station lanes, Mahavir Nagar's food and a Gujarati or Maharashtrian neighbourhood at a lower rate, 26,800 rupees per sq ft in October 2026. The East is planned, greener and pricier, at about 31,750 in September 2026, with Thakur Village, Lokhandwala and the Akurli Road towers against the national park. Both have a metro line.",
       },
       {
-        q: "How quickly will I get a shortlist?",
-        a: "Usually the same day. Send the size, the budget and the pocket on WhatsApp. We reply with the flats that fit, each with its asking price and a word on the society, and line up the viewings for one visit.",
+        q: "How do I choose a real estate agency for Kandivali West?",
+        a: "Choose one that knows the buildings, not just the pocket names, and check that its MahaRERA registration shows on the MahaRERA portal. Shree Giriraj has worked in real estate since 1996, and Kandivali West is the next suburb south of its Chikoowadi office, linked by Metro Line 2A. For Charkop, ask whether the agency handles the Board's permissions.",
       },
       {
-        q: "Can I buy a MHADA flat in Charkop?",
-        a: "Yes, with the Board's permissions in order. We check the transfer history and the society's position before a token is paid, and handle the MHADA paperwork as part of the purchase.",
+        q: "Which Kandivali West pockets does Shree Giriraj cover?",
+        a: "Mahavir Nagar, the Gujarati heart of the West, Dahanukarwadi, which gives more space for the money, the MHADA sectors of Charkop, laid out since 1986, and the newer Link Road towers. Each is known by building, not just by name, and each suits a different budget.",
+      },
+      {
+        q: "Does a Borivali West agency cover Kandivali West?",
+        a: "Yes. Kandivali West is part of Shree Giriraj's everyday patch, one suburb south of its Chikoowadi office in Borivali West and linked to it by Metro Line 2A. Most of the work runs on WhatsApp, so you can start without a visit.",
+      },
+      {
+        q: "How does an agency help me rent in Kandivali West?",
+        a: "A local agency shortlists around your commute, so every visit is worth the trip. In Kandivali West that means Mahavir Nagar's family societies, the Link Road towers or Charkop's quieter sectors. The agency also tells you the society's rules for tenants before you visit, and arranges a registered leave and licence agreement.",
       },
     ],
   },
@@ -235,22 +248,29 @@ export const AGENCY_PAGES: AgencyPage[] = [
     waMessage:
       "Hi Shree Giriraj, I am looking to buy or rent a ___ BHK in Malad West. My budget is about ___. Can you send me what fits?",
     faqs: [
-      { q: "Is Shree Giriraj a registered real estate agency in Malad West?", a: REG },
       {
-        q: "Is there a cost to list my flat for sale or rent?",
-        a: "Nothing to start. The first conversation and the price opinion are free, and brokerage is agreed in writing before we begin. On a rental, there is nothing to pay until the tenancy completes.",
+        q: "Is Malad West expensive?",
+        a: "It depends on the pocket. Malad West asks 28,250 to 30,800 rupees per sq ft on Square Yards' figures, and Evershine Nagar near 32,000 on Dwello's, while resale flats alone ask about 27,000 per sq ft of carpet. Jankalyan Nagar asks the least, at 10,666 to 23,846 on NoBroker's figures. So Malad West has a premium end and a budget end.",
       },
       {
-        q: "When are you open?",
-        a: "We are open 9 am to 9 pm, all seven days, at our office in Chikoowadi, Borivali West. WhatsApp is the quickest way to reach us from Malad West.",
+        q: "Which is better, Malad East or West?",
+        a: "Neither wins for everyone. The West has the Mindspace offices, the malls, the beaches, Orlem and Metro Line 2A. The East is smaller and a little cheaper, denser near the station and newer along the highway, with Rani Sati Marg as its spine, Metro Line 7 at Kurar and Dindoshi, and a more Marwari character.",
       },
       {
-        q: "How quickly will I get a shortlist?",
-        a: "Usually the same day. Send the size, the budget and the pocket on WhatsApp. We reply with the flats that fit, each with its asking price and a word on the society, and line up the viewings for one visit.",
+        q: "How do I choose a real estate agency in Malad West?",
+        a: "Choose one that understands who rents in Malad West, because it is the most investor driven of the three suburbs we work in, and check that its MahaRERA registration shows on the MahaRERA portal. Shree Giriraj has worked in real estate since 1996, and every building it sends comes with the rent it realistically earns.",
       },
       {
-        q: "Can you sell a flat that has a tenant in it?",
-        a: "Yes. For a flat with a tenant in it, we show it to investors who value the rent. Send us the building's name and we will tell you what it would ask this month, free.",
+        q: "Which Malad West pockets does Shree Giriraj cover?",
+        a: "Mindspace and the Link Road belt, the office district with its steady renters, Evershine Nagar, the premium pocket near the metro, Orlem and Marve Road, a settled community with more space for the money, and Jankalyan Nagar, where asking rates run lowest. Each sells and rents differently.",
+      },
+      {
+        q: "Can I sell a Malad West flat with a tenant in it?",
+        a: "Yes. A flat with a tenant in it goes to investors who value the rent, so we show it to them rather than to owner occupiers. We price it against what similar flats have really registered for, with the rent in mind. Send the building's name and we will say what it would ask this month.",
+      },
+      {
+        q: "Can an agency find a tenant for my Malad West flat?",
+        a: "Yes. Tenants are the part of the Malad West market an agency can know best: Mindspace professionals, families and company leases. We find and check the tenant, handle the agreement and the police verification, keep you updated, and tell you what the flat would realistically rent for before you decide.",
       },
     ],
   },

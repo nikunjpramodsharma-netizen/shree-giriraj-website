@@ -163,29 +163,29 @@ A MHADA flat can also be gifted within the family. The Mumbai Board wants a regi
 
 ## Common questions
 
-**Is stamp duty only 200 rupees on a gift deed in Maharashtra?**
-For a home gifted to a husband, wife, son, daughter, grandson, granddaughter or the wife of a deceased son, yes. Article 34 sets 200 rupees. Other family members pay 3 percent, and anyone else pays the sale rate.
+**What is the stamp duty on a gift deed in Maharashtra?**
+Stamp duty on a gift deed in Maharashtra depends on who receives the gift. A home or farmland gifted to a husband, wife, son, daughter, grandson, granddaughter or the wife of a deceased son pays a flat 200 rupees under Article 34. Other family members pay 3 percent of market value, and anyone else pays the sale rate.
 
 **What is the stamp duty on a gift deed from husband to wife?**
-A home gifted between husband and wife pays 200 rupees stamp duty and 200 rupees registration in Maharashtra. A shop or office between spouses pays 3 percent.
+A home gifted between husband and wife pays 200 rupees stamp duty and 200 rupees registration in Maharashtra. A shop or office gifted between spouses pays 3 percent of market value, because the 200 rupee rate is only for residential and agricultural property.
 
 **How much is stamp duty on a gift deed to a brother or sister?**
-It is 3 percent of the flat's market value. On a flat worth 80 lakh, that is 2,40,000 rupees. In Mumbai the 1 percent metro cess is added. A parent or grandparent falls in the same band.
+Stamp duty on a gift to a brother or sister is 3 percent of the flat's market value, which is 2,40,000 rupees on a flat worth 80 lakh. In Mumbai the 1 percent metro cess is added, so 80,000 rupees more. A parent or grandparent falls in the same band.
 
 **How much is the registration fee on a gift deed?**
-It is 200 rupees for a home gifted to a spouse, child, grandchild or a deceased son's wife. Other gifts pay about 1 percent of market value, with a ceiling of 30,000 rupees.
+The registration fee is 200 rupees for a home gifted to a spouse, child, grandchild or a deceased son's wife. Every other gift pays about 1 percent of market value, up to 30,000 rupees, a cap reached at a market value of 30 lakh.
 
 **Does the metro cess apply to a gift deed in Mumbai?**
-Yes. The Mumbai Municipal Corporation Act adds 1 percent on instruments of sale or gift. For a 200 rupee family gift, confirm with the Sub Registrar's office whether it is added.
+Yes, in Mumbai the Mumbai Municipal Corporation Act adds a 1 percent surcharge on instruments of sale or gift, applying to gift documents executed from 1 April 2022. For a 200 rupee family gift the sources we read do not say whether it is added, so ask the Sub Registrar's office when booking.
 
 **Does a gift of a shop to my son pay 200 rupees?**
-No. The 200 rupee rate is only for residential and agricultural property. A shop or office gifted to a family member pays 3 percent.
+No. The 200 rupee rate is only for residential and agricultural property, so a shop or office gifted to your son pays 3 percent of market value. A flat in Borivali, Kandivali or Malad is residential, so a flat gifted to your son does qualify for the 200 rupee rate.
 
 **Is a gift deed valid without registration?**
-No. A gift of immovable property must be made by a registered instrument under section 123 of the Transfer of Property Act. Register it at the Sub Registrar's office.
+No. Under section 123 of the Transfer of Property Act, a gift of a flat must be made by a registered document, signed by the donor and attested by at least two witnesses. The deed passes the flat once the Sub Registrar has registered it.
 
 **Does the society charge a premium on a gift to family?**
-The Housing Manual says no transfer premium is needed for a transfer among family members. The society may still ask for its transfer fee and its own forms.
+No transfer premium is needed on a transfer among family members, according to the Commissioner for Cooperation's Housing Manual. The premium is the society's own charge when a flat changes hands. The society may still ask for its own forms, so ask for them early when you apply to move the share certificate.
 
 ---
 

@@ -76,6 +76,8 @@ export type FlatListing = {
   pockets?: EstimatorPocket[];
   checks: string[];
   faqs: { q: string; a: string }[];
+  /** Sale pages only: the cost of each size, which the size pages own and the sale page does not show. */
+  bhkCostFaqs?: { size: "1 BHK" | "2 BHK" | "3 BHK"; q: string; a: string }[];
   waMessage: string;
   sources: { label: string; url: string }[];
 };
@@ -100,31 +102,6 @@ export function bhkBudget(rateLow: number, rateHigh: number, sizeLow: number, si
 }
 
 const UPDATED = "16 November 2026";
-
-const RENT_FAQ_DEPOSIT = {
-  q: "How much deposit will I pay on a flat here?",
-  a: "Two to three months' rent in most newer societies, and that is what we negotiate towards. The amount, the refund date and what can be deducted are written into the registered agreement. Both sides then know where they stand at the end of the licence.",
-};
-const RENT_FAQ_AGREEMENT = {
-  q: "Does the rent agreement have to be registered?",
-  a: "Yes. In Maharashtra a leave and licence agreement has to be registered under section 55 of the Maharashtra Rent Control Act 1999. We arrange the registration, online with biometrics, so the tenant and the owner sign once and leave with a registered copy.",
-};
-const RENT_FAQ_POLICE = {
-  q: "Is tenant police verification needed?",
-  a: "Yes, it is compulsory in Maharashtra, and most societies ask for it before the keys change hands. We tell you the society's own requirements before the visit, and we file the verification alongside the agreement.",
-};
-const SALE_FAQ_DUTY = {
-  q: "What will stamp duty and registration add to the price?",
-  a: "In Mumbai, stamp duty is 6 percent for a man buying alone or a couple buying jointly. That includes the 1 percent metro cess. It is 5 percent where the only buyers are women. Registration is 1 percent, capped at 30,000 rupees. Duty is charged on the agreement value or the ready reckoner value, whichever is higher. The ready reckoner is the government's rate list for property. The stamp duty calculator on this site works out the exact figure.",
-};
-const SALE_FAQ_ASKING = {
-  q: "Are the rates on this page what flats actually sell for?",
-  a: "They are asking rates published by the portals, with the month and the source named. The price a flat registers at is usually lower, and it moves with the building's age, the floor and how the society is run. Tell us the building and we will tell you what similar flats in it have really gone for.",
-};
-const SALE_FAQ_SHORTLIST = {
-  q: "How quickly will I get a shortlist?",
-  a: "Usually the same day. Send the size, the budget and the pocket on WhatsApp. We reply with the flats that fit, each with its asking price and a word on the society, and line up the viewings for one visit.",
-};
 
 const BORIVALI_SOURCES = [
   { label: "Square Yards, Borivali West property rates: average asking rate 30,750 rupees per sq ft and average rents by size, September 2026 (read 16 November 2026)", url: "https://www.squareyards.com/property-rates/borivali-west-mumbai" },
@@ -205,38 +182,48 @@ export const FLAT_LISTINGS: FlatListing[] = [
       "Where any redevelopment has really reached",
       "The occupancy certificate, for anything built in the last twenty years",
     ],
-    faqs: [
+    bhkCostFaqs: [
       {
-        q: "How much does a 3 BHK flat cost in Borivali West?",
-        a: "A 3 BHK of about 950 sq ft in Borivali West asks about ₹2.92 crore at Square Yards' September 2026 average of 30,750 rupees per sq ft. NoBroker's May 2026 bands run from ₹2.29 crore in Gorai and Eksar Road to ₹4.04 crore in luxury towers. Stamp duty and registration come on top.",
-      },
-      {
-        q: "How much does a 2 BHK flat cost in Borivali West?",
-        a: "A 2 BHK of about 700 sq ft in Borivali West asks about ₹2.15 crore at the September 2026 average of 30,750 rupees per sq ft. In Chikoowadi, at 25,000 to 26,000 per sq ft, the same flat asks about ₹1.75 to ₹1.82 crore. NoBroker's May 2026 bands run from ₹1.50 crore to ₹2.72 crore.",
-      },
-      {
+        size: "1 BHK",
         q: "How much does a 1 BHK flat cost in Borivali West?",
         a: "A 1 BHK of 400 to 450 sq ft in Borivali West asks about ₹1.23 to ₹1.38 crore at the September 2026 average. NoBroker's May 2026 band starts at ₹74.6 lakh in Gorai 1 and 2. Our 1 BHK price guide adds the down payment, the EMI and the income a bank looks for.",
       },
       {
-        q: "Which pocket of Borivali West asks the least, and which the most?",
-        a: "On NoBroker's May 2026 figures, Yogi Nagar asks the most of the main pockets, at 27,000 to 33,800 rupees per square foot. Chikoowadi asks 25,000 to 26,000. Eksar Road (13,000 to 26,000) and the Gorai stretch (10,900 to 23,200) ask less.",
-      },
-      SALE_FAQ_ASKING,
-      SALE_FAQ_DUTY,
-      {
-        q: "Which pocket of Borivali West is best for a family?",
-        a: "Shimpoli and Yogi Nagar suit families who want newer towers near the metro. Chikoowadi suits a quieter established society, and I.C. Colony larger flats and a strong community. The right one depends on the school run and the commute, which is the first thing we ask.",
+        size: "2 BHK",
+        q: "How much does a 2 BHK flat cost in Borivali West?",
+        a: "A 2 BHK of about 700 sq ft in Borivali West asks about ₹2.15 crore at the September 2026 average of 30,750 rupees per sq ft. In Chikoowadi, at 25,000 to 26,000 per sq ft, the same flat asks about ₹1.75 to ₹1.82 crore. NoBroker's May 2026 bands run from ₹1.50 crore to ₹2.72 crore.",
       },
       {
-        q: "Can I buy a resale flat in an older society safely?",
-        a: "Yes, and many of the best value flats in Borivali West are exactly that. What makes it safe is reading the title chain, the society's records and the redevelopment position before any money moves. That is the work we do before a token is paid.",
+        size: "3 BHK",
+        q: "How much does a 3 BHK flat cost in Borivali West?",
+        a: "A 3 BHK of about 950 sq ft in Borivali West asks about ₹2.92 crore at Square Yards' September 2026 average of 30,750 rupees per sq ft. NoBroker's May 2026 bands run from ₹2.29 crore in Gorai and Eksar Road to ₹4.04 crore in luxury towers. Stamp duty and registration come on top.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Where can I find resale flats in Borivali West?",
+        a: "Resale flats in Borivali West sit in its established societies. Chikoowadi and I.C. Colony have the older ones, asking 25,000 to 26,000 and 19,000 to 31,500 rupees per sq ft on NoBroker's May 2026 figures, while Shimpoli and Yogi Nagar have the newer towers near the metro. The station belt of L.T. Road and Chandavarkar Road suits buyers who commute by train.",
       },
       {
-        q: "Do you also help me sell my flat here?",
-        a: "Yes. We price it against what similar flats have really registered for. We prepare the papers a careful buyer will ask for, and we show it only to buyers who can complete. Send us the building's name and we will tell you what it would ask this month, free.",
+        q: "Can I buy a resale flat in an older Borivali West society safely?",
+        a: "Yes, and many good value flats in Borivali West are older society resales. What makes it safe is reading the title chain and the Index 2 of every earlier sale, the society's no objection and its dues, carpet area as RERA defines it, and where any redevelopment has really reached. For anything built in the last twenty years, add the occupancy certificate.",
       },
-      SALE_FAQ_SHORTLIST,
+      {
+        q: "Do older buildings cost less than new towers in Borivali West?",
+        a: "Yes, older ready buildings in Borivali West generally ask below Square Yards' average of 30,750 rupees per sq ft (September 2026), and new towers ask above it. I.C. Colony shows the swing, from 19,000 to 31,500 on NoBroker's May 2026 figures, depending on the age of the building. So the price is set for the building, not the suburb.",
+      },
+      {
+        q: "Is Chikoowadi a good pocket to buy a flat in?",
+        a: "Yes, for buyers who want a quiet, established society. Chikoowadi has older cooperative societies beside newer towers, near the Shimpoli metro and a little further from the station. It asks 25,000 to 26,000 rupees per sq ft on NoBroker's May 2026 figures, so a 2 BHK of about 700 sq ft asks about ₹1.75 to ₹1.82 crore. It is our own pocket, and the one we know best.",
+      },
+      {
+        q: "Should I buy near the metro or near the station in Borivali West?",
+        a: "Choose the station belt of L.T. Road and Chandavarkar Road if you commute by train and want the market and the shopping lanes close. Choose Shimpoli or Yogi Nagar, near the metro, if you want newer towers. They ask the most in the West, at 27,500 to 30,500 and 27,000 to 33,800 rupees per sq ft on NoBroker's May 2026 figures.",
+      },
+      {
+        q: "How quickly will I get a shortlist of Borivali West flats?",
+        a: "Usually the same day. Send the size, the budget and the pocket, whether Chikoowadi, Shimpoli, Yogi Nagar or I.C. Colony, on WhatsApp. We reply with the Borivali West flats that fit, each with its asking price and a word on the society, and line up the viewings for one visit.",
+      },
     ],
     waMessage: "Hi Shree Giriraj, I am looking to buy a ___ BHK in Borivali West. My budget is about ___. Can you send me what fits?",
     sources: BORIVALI_SOURCES,
@@ -298,30 +285,27 @@ export const FLAT_LISTINGS: FlatListing[] = [
     faqs: [
       {
         q: "What is the rent of a 1 BHK in Borivali West?",
-        a: "A 1 BHK in Borivali West rents for about ₹32,800 a month on average, on Square Yards' September 2026 figures. NoBroker's 2026 asking range is ₹22,000 to ₹40,000. The deposit in newer societies is two to three months' rent. Near the station or the metro costs more.",
+        a: "A 1 BHK in Borivali West rents for about ₹32,800 a month on average, on Square Yards' September 2026 figures. NoBroker's 2026 asking range for Borivali is ₹22,000 to ₹40,000. Flats near the station or the metro cost more, and they suit working professionals and couples who want either within a walk.",
       },
       {
         q: "What is the rent of a 2 BHK in Borivali West?",
-        a: "A 2 BHK in Borivali West rents for about ₹49,600 a month on average, on Square Yards' September 2026 figures. NoBroker's 2026 asking range is ₹35,000 to ₹65,000. Newer towers sit at the top of the range.",
+        a: "A 2 BHK in Borivali West rents for about ₹49,600 a month on average, on Square Yards' September 2026 figures. NoBroker's 2026 asking range is ₹35,000 to ₹65,000, with newer towers at the top. Families often rent a 2 BHK for the schools, so ask about the society's move in rules and charges and the parking that comes with the flat.",
       },
       {
         q: "What is the rent of a 3 BHK in Borivali West?",
-        a: "A 3 BHK in Borivali West rents for about ₹73,850 a month on average, on Square Yards' September 2026 figures. NoBroker's 2026 asking range is ₹55,000 to ₹1 lakh. What is included in the rent is written into the agreement.",
+        a: "A 3 BHK in Borivali West rents for about ₹73,850 a month on average, on Square Yards' September 2026 figures. NoBroker's 2026 asking range is ₹55,000 to ₹1 lakh. A 3 BHK suits larger families and company leases, often in the newer buildings on the Link Road side, and what is included in the rent, from the furniture to the club house, is written into the agreement.",
       },
-      RENT_FAQ_DEPOSIT,
-      RENT_FAQ_AGREEMENT,
-      RENT_FAQ_POLICE,
       {
         q: "Which part of Borivali West is best for renting?",
-        a: "Choose near the station and Chandavarkar Road if you commute by train. Choose Shimpoli and the Link Road side if you use the metro or drive. Choose Chikoowadi or I.C. Colony for a quieter lane. Tell us where you work and we will narrow it down.",
+        a: "It depends on how you travel. Near the station and Chandavarkar Road suits train commuters, and Shimpoli and the Link Road side suit those who use the metro or drive. Chikoowadi or I.C. Colony suit a quieter lane. Tell us where you work and we will narrow it down.",
       },
       {
-        q: "Do you help owners let their flats too?",
-        a: "Yes. We find the tenant, check them, and handle the agreement and the police verification. We keep the owner updated on WhatsApp throughout, which is how many of our owners who live abroad work with us.",
+        q: "Are Borivali West societies strict about tenants?",
+        a: "Many are particular about registering tenants, so the society's answer matters more than the listing. Borivali is a family rental market where the rent is steady rather than spectacular and the tenant usually stays. We settle the society's rules before your first visit, so you only see buildings that will register you.",
       },
       {
-        q: "How soon can I move in?",
-        a: "Often within a week of choosing the flat, once the agreement is registered and the society has the paperwork it needs. We line these up in parallel so nothing waits on anything else.",
+        q: "How soon can I move into a rented flat in Borivali West?",
+        a: "Often within a week of choosing the flat, once the leave and licence agreement is registered and the society has the paperwork it needs. The agreement, the police verification and the society's move in rules are lined up in parallel, so nothing waits on anything else.",
       },
     ],
     waMessage: "Hi Shree Giriraj, I am looking to rent a ___ BHK in Borivali West. My budget is about ___ a month and I work near ___. Can you help?",
@@ -388,40 +372,47 @@ export const FLAT_LISTINGS: FlatListing[] = [
       "The occupancy certificate on newer towers",
       "Where any cluster redevelopment in Charkop has really reached",
     ],
-    faqs: [
+    bhkCostFaqs: [
       {
+        size: "1 BHK",
         q: "How much does a 1 BHK flat cost in Kandivali West?",
         a: "A 1 BHK of 400 to 450 sq ft in Kandivali West asks about ₹1.09 to ₹1.22 crore. That is Square Yards' October 2026 apartment average of 27,200 rupees per sq ft. In Charkop Sectors 2 and 4, at 25,950 to 26,150, it asks about ₹1.04 to ₹1.18 crore. A Charkop MHADA flat needs the Board's permissions, which we handle.",
       },
       {
+        size: "2 BHK",
         q: "How much does a 2 BHK flat cost in Kandivali West?",
         a: "A 2 BHK of about 700 sq ft in Kandivali West asks about ₹1.90 crore at the October 2026 average of 27,200 rupees per sq ft. In Mahavir Nagar, near 36,450 per sq ft, it asks about ₹2.55 crore. In Charkop Sectors 2 and 4 it asks about ₹1.82 to ₹1.83 crore.",
       },
       {
+        size: "3 BHK",
         q: "How much does a 3 BHK flat cost in Kandivali West?",
         a: "A 3 BHK of about 950 sq ft in Kandivali West asks about ₹2.58 crore at the October 2026 average of 27,200 rupees per sq ft. Mahavir Nagar takes the same flat to about ₹3.46 crore. Stamp duty and registration come on top.",
       },
+    ],
+    faqs: [
       {
-        q: "Which pocket of Kandivali West asks the least, and which the most?",
-        a: "On Square Yards' figures, Mahavir Nagar asks the most, near 36,450 rupees per square foot (read September 2026). Charkop Sector 2 asks the least of the main pockets, at 25,950 in October 2026. Dahanukarwadi and Charkop Sector 3 sit near 27,700.",
-      },
-      {
-        q: "Which new projects are there in Kandivali West?",
-        a: "Jaswanti Jewel off M. G. Road is registered on MahaRERA, with 2 to 5 BHK homes from ₹2.92 crore as of October 2026 and possession from March 2027. Blissful Living on Ext. Mathuradas Road is awaiting MahaRERA registration. Our projects page compares them side by side.",
-      },
-      SALE_FAQ_ASKING,
-      SALE_FAQ_DUTY,
-      {
-        q: "Is Mahavir Nagar worth the higher price?",
-        a: "For many families, yes: it is about 450 metres from the Kandivali West metro, with good schools and the food lanes on the doorstep. If the budget is tighter, Dahanukarwadi and Charkop give more space for the money a short ride away.",
+        q: "Where can I find resale flats in Kandivali West?",
+        a: "Kandivali West's resale flats sit in its settled family pockets. Mahavir Nagar asks near 36,450 rupees per sq ft, Dahanukarwadi about 27,750, and Charkop's MHADA sectors 25,950 to 27,700, on Square Yards' 2026 figures. The Link Road towers are the newer buildings, where the occupancy certificate and the maintenance are checked first.",
       },
       {
         q: "Can I buy a MHADA flat in Charkop?",
-        a: "Yes, with the Board's permissions in order. We check the transfer history and the society's position before a token is paid, and handle the MHADA paperwork as part of the purchase.",
+        a: "Yes, with the Board's permissions in order. Charkop is a MHADA layout dating from 1986, and a 1 BHK of 400 to 450 sq ft in Sectors 2 and 4 asks about ₹1.04 to ₹1.18 crore. We check the transfer history and the society's position before a token is paid, and handle the MHADA paperwork as part of the purchase.",
       },
       {
-        q: "Do you also help me sell my flat here?",
-        a: "Yes. We price it against what similar flats have really registered for. We prepare the papers a careful buyer will ask for, and we show it only to buyers who can complete. Send us the building's name and we will tell you what it would ask this month, free.",
+        q: "Which Kandivali West pocket gives more space for the money?",
+        a: "Dahanukarwadi and Charkop give more space for the money, a short ride from Mahavir Nagar. On Square Yards' rates a 2 BHK of about 700 sq ft asks about ₹1.82 to ₹1.83 crore in Charkop Sectors 2 and 4, against about ₹2.55 crore in Mahavir Nagar, where the rate is near 36,450 rupees per sq ft.",
+      },
+      {
+        q: "Does the floor change the price of a flat in Kandivali West?",
+        a: "Yes. In a tall Kandivali West tower the floor band moves the price more than the carpet area does, so two flats of the same size can ask quite different amounts. Look at the view from your own floor, not the sample flat's, and check carpet area as RERA defines it against the area on the listing.",
+      },
+      {
+        q: "What do I check before buying a Link Road tower in Kandivali West?",
+        a: "Start with the occupancy certificate and the society's maintenance, before the price is agreed. Then check carpet area as RERA defines it, and the title chain and the Index 2 of every earlier sale. The Link Road towers are the newer buildings, where many upgrading families buy a 3 BHK.",
+      },
+      {
+        q: "How quickly will I get a shortlist of Kandivali West flats?",
+        a: "Usually the same day. Send the size, the budget and the pocket, whether Mahavir Nagar, Dahanukarwadi, Charkop or the Link Road towers, on WhatsApp. We reply with the Kandivali West flats that fit, each with its asking price and a word on the society, and line up the viewings for one visit.",
       },
     ],
     waMessage: "Hi Shree Giriraj, I am looking to buy a ___ BHK in Kandivali West. My budget is about ___. Can you send me what fits?",
@@ -484,30 +475,23 @@ export const FLAT_LISTINGS: FlatListing[] = [
     faqs: [
       {
         q: "What is the rent of a 1 BHK in Kandivali West?",
-        a: "A 1 BHK in Kandivali West rents for about ₹35,200 a month on average, on Square Yards' October 2026 figures. NoBroker's 2026 asking range is ₹18,000 to ₹35,000. Flats near the Kandivali West and Dahanukarwadi metro stations ask more.",
+        a: "A 1 BHK in Kandivali West rents for about ₹35,200 a month on average, on Square Yards' October 2026 figures. NoBroker's 2026 asking range is ₹18,000 to ₹35,000. Flats near the Kandivali West and Dahanukarwadi metro stations ask more, and they suit professionals and couples who want a short walk to the metro.",
       },
       {
         q: "What is the rent of a 2 BHK in Kandivali West?",
-        a: "A 2 BHK in Kandivali West rents for about ₹52,850 a month on average, on Square Yards' October 2026 figures. NoBroker's 2026 asking range for Kandivali is ₹35,000 to ₹65,000. Move in charges and parking are worth asking about.",
+        a: "A 2 BHK in Kandivali West rents for about ₹52,850 a month on average, on Square Yards' October 2026 figures. NoBroker's 2026 asking range for Kandivali is ₹35,000 to ₹65,000. Families often rent a 2 BHK for the schools around Mahavir Nagar and Charkop, so move in charges and parking are worth asking about.",
       },
       {
         q: "What is the rent of a 3 BHK in Kandivali West?",
-        a: "A 3 BHK in Kandivali West rents for about ₹82,200 a month on average, on Square Yards' October 2026 figures. NoBroker's 2026 asking range for Kandivali is ₹60,000 to ₹95,000. What is included in the rent is written into the agreement.",
+        a: "A 3 BHK in Kandivali West rents for about ₹82,200 a month on average, on Square Yards' October 2026 figures. NoBroker's 2026 asking range for Kandivali is ₹60,000 to ₹95,000. A 3 BHK suits larger families and company leases in the newer Link Road towers, and what is included in the rent is written into the agreement.",
       },
-      RENT_FAQ_DEPOSIT,
-      RENT_FAQ_AGREEMENT,
-      RENT_FAQ_POLICE,
       {
         q: "Which part of Kandivali West is best for renting?",
-        a: "Choose Mahavir Nagar for schools and food within a walk. Choose the Link Road towers for newer buildings and parking. Choose Charkop for quieter lanes and more space for the rent. Tell us where you work and we will narrow it down.",
+        a: "Mahavir Nagar is best for schools and food within a walk. The Link Road towers are best for newer buildings and parking, and Charkop for quieter lanes and more space for the rent. Tell us where you work and we will narrow it down.",
       },
       {
-        q: "Do you help owners let their flats too?",
-        a: "Yes. We find and check the tenant, handle the agreement and the police verification, and keep the owner updated on WhatsApp from start to finish.",
-      },
-      {
-        q: "How soon can I move in?",
-        a: "Often within a week of choosing the flat, once the agreement is registered and the society has its paperwork. We run these in parallel so nothing waits.",
+        q: "Where in Kandivali West can I rent near the metro?",
+        a: "Mahavir Nagar is about 450 metres from the Kandivali West metro, and Dahanukarwadi has its own station on Metro Line 2A. Kandivali West rents to families and to professionals working along the metro, and flats near these two stations ask more than the ₹18,000 to ₹35,000 range for a 1 BHK on NoBroker's 2026 figures.",
       },
     ],
     waMessage: "Hi Shree Giriraj, I am looking to rent a ___ BHK in Kandivali West. My budget is about ___ a month and I work near ___. Can you help?",
@@ -575,40 +559,43 @@ export const FLAT_LISTINGS: FlatListing[] = [
       "Carpet area as RERA defines it",
       "The occupancy certificate on newer towers",
     ],
-    faqs: [
+    bhkCostFaqs: [
       {
+        size: "1 BHK",
         q: "How much does a 1 BHK flat cost in Malad West?",
         a: "A 1 BHK of 400 to 450 sq ft in Malad West asks about ₹1.13 to ₹1.39 crore, at Square Yards' 28,250 to 30,800 rupees per sq ft. Resale buildings ask less: Broker Network's July 2026 resale range of 14,000 to 24,000 per sq ft puts a 1 BHK at about ₹56 lakh to ₹1.08 crore.",
       },
       {
+        size: "2 BHK",
         q: "How much does a 2 BHK flat cost in Malad West?",
         a: "A 2 BHK of about 700 sq ft in Malad West asks about ₹1.98 to ₹2.16 crore at Square Yards' 28,250 to 30,800 rupees per sq ft. In Evershine Nagar, near 32,000 per sq ft on Dwello's figures, it asks about ₹2.24 crore. It is an asking figure, not a price paid.",
       },
       {
+        size: "3 BHK",
         q: "How much does a 3 BHK flat cost in Malad West?",
-        a: "A 3 BHK of about 950 sq ft in Malad West asks about ₹2.68 to ₹2.93 crore at Square Yards' rates. Evershine Nagar takes it to about ₹3.04 crore. Stamp duty and registration come on top.",
+        a: "A 3 BHK of about 950 sq ft in Malad West asks about ₹2.68 to ₹2.93 crore at Square Yards' 28,250 to 30,800 rupees per sq ft. Evershine Nagar takes it to about ₹3.04 crore, and a resale building at 14,000 per sq ft asks about ₹1.33 crore. Stamp duty and registration come on top.",
       },
-      {
-        q: "Are there new projects in Malad West?",
-        a: "Yes. Square Yards listed 10 newly launched and 17 under construction projects in Malad West when read on 16 November 2026. Our projects page covers Kandivali West and Borivali West. For Malad West, send us your budget and we share the launches that fit, each with its MahaRERA registration checked.",
-      },
+    ],
+    faqs: [
       {
         q: "Are new or resale flats cheaper in Malad West?",
-        a: "Resale. Broker Network's July 2026 guide puts resale flats at 14,000 to 24,000 rupees per square foot and new flats at 18,000 to 30,000. Resale buying needs the usual title and society checks, which we do for you.",
-      },
-      SALE_FAQ_ASKING,
-      SALE_FAQ_DUTY,
-      {
-        q: "Is Malad West a good place to buy a flat to rent out?",
-        a: "It is one of the strongest in the western suburbs for it. The Mindspace office district keeps a large, steady population of renters close by. Yields are reported at 3 to 4 percent gross. We work out the net figure on the actual flat before you commit.",
+        a: "Resale flats are cheaper in Malad West. Broker Network's July 2026 guide puts resale flats at 14,000 to 24,000 rupees per square foot and new flats at 18,000 to 30,000. A resale flat is ready to move into, and buying one needs the usual title and society checks, which we do for you.",
       },
       {
-        q: "Evershine Nagar or Orlem?",
-        a: "Evershine Nagar suits buyers who want newer premium buildings near New Link Road and the metro. Orlem suits buyers who want a settled community with its own character, and often more space for the money.",
+        q: "Is Evershine Nagar or Orlem better to buy in?",
+        a: "Evershine Nagar suits buyers who want newer premium buildings near New Link Road and the Malad West metro, at around 32,000 rupees per sq ft on Dwello's figures. Orlem suits buyers who want a settled community with its own character, and often more space for the money. The right one depends on the building you want.",
       },
       {
-        q: "Do you also help me sell my flat here?",
-        a: "Yes. We price it against what similar flats have really registered for. For a flat with a tenant in it, we show it to investors who value the rent. Send us the building's name and we will tell you what it would ask this month, free.",
+        q: "What do I check before buying a Malad West flat to let out?",
+        a: "Check who the realistic tenant is and what they will pay, then work out the net rent after society charges, property tax and a month of vacancy at tenant changes. Check the society's rules on letting, and what a tenant asks about: water timing, parking and the walk to the office or the metro.",
+      },
+      {
+        q: "Is the Link Road belt a good place to buy in Malad West?",
+        a: "Yes, especially for upgrading families and buyers who plan to let. The Link Road belt carries Malad West's large newer complexes, and the Mindspace office district keeps a large, steady population of renters close by. Check the occupancy certificate and the maintenance, which rises with the amenities.",
+      },
+      {
+        q: "How quickly will I get a shortlist of Malad West flats?",
+        a: "Usually the same day. Send the size, the budget and the pocket, and whether you will live in the flat or let it, on WhatsApp. We reply with the Malad West flats that fit, each with its asking price and a word on the society, and line up the viewings for one visit.",
       },
     ],
     waMessage: "Hi Shree Giriraj, I am looking to buy a ___ BHK in Malad West, to live in / to let. My budget is about ___. Can you send me what fits?",
@@ -671,30 +658,23 @@ export const FLAT_LISTINGS: FlatListing[] = [
     faqs: [
       {
         q: "What is the rent of a 1 BHK in Malad West?",
-        a: "A 1 BHK of 400 to 450 sq ft in Malad West works out near ₹37,000 to ₹42,000 a month. That uses Square Yards' average rent of ₹93 per sq ft, read 16 November 2026. Malad East asks ₹25,000 to ₹50,000 on NoBroker's April 2026 figures. The deposit in newer societies is two to three months' rent.",
+        a: "A 1 BHK of 400 to 450 sq ft in Malad West works out near ₹37,000 to ₹42,000 a month. That uses Square Yards' average rent of ₹93 per sq ft, read 16 November 2026. Malad East asks ₹25,000 to ₹50,000 on NoBroker's April 2026 figures. A 1 BHK suits Mindspace professionals and couples.",
       },
       {
         q: "What is the rent of a 2 BHK in Malad West?",
-        a: "A 2 BHK in Malad West asks about ₹42,000 to ₹65,000 a month on Broker Network's July 2026 figures. The deposit in newer societies is two to three months' rent. Flats within a short ride of Mindspace let fastest.",
+        a: "A 2 BHK in Malad West asks about ₹42,000 to ₹65,000 a month on Broker Network's July 2026 figures. Flats within a short ride of Mindspace let fastest. A 2 BHK suits families and sharing professionals in Evershine Nagar, Orlem and along Link Road, so move in charges, parking and what the maintenance covers are worth asking about.",
       },
       {
         q: "What is the rent of a 3 BHK in Malad West?",
-        a: "A 3 BHK in Malad West asks about ₹60,000 to ₹1 lakh a month on Broker Network's July 2026 figures. The deposit in newer societies is two to three months' rent. What is included in the rent is written into the agreement.",
+        a: "A 3 BHK in Malad West asks about ₹60,000 to ₹1 lakh a month on Broker Network's July 2026 figures. A 3 BHK suits larger families and company leases in the Link Road complexes, and what is included in the rent is written into the agreement.",
       },
-      RENT_FAQ_DEPOSIT,
-      RENT_FAQ_AGREEMENT,
-      RENT_FAQ_POLICE,
       {
         q: "How close to Mindspace can I rent?",
-        a: "Evershine Nagar and the Link Road belt are the closest residential pockets, a short auto ride away. Orlem and Marve Road are a little further and often give more space for the rent.",
+        a: "Evershine Nagar and the Link Road belt are the closest residential pockets to Mindspace, a short auto ride away. Orlem and Marve Road are a little further and often give more space for the rent. Check the society's rules for tenants and the walk to the office or the metro before you visit.",
       },
       {
-        q: "Do you arrange company leases?",
-        a: "Yes. We work with the company's requirements on the agreement, the deposit and the documents. We work with the owner on the terms. The lease is then registered in the right name.",
-      },
-      {
-        q: "How soon can I move in?",
-        a: "Often within a week of choosing the flat, once the agreement is registered and the society has its paperwork. We run these in parallel so nothing waits.",
+        q: "Can a company lease a flat in Malad West?",
+        a: "Yes. Company leases are a regular part of the Malad West rental market, and 3 BHK flats in the Link Road complexes suit them best. We work with the company's requirements on the agreement, the deposit and the documents, and with the owner on the terms. The lease is then registered in the right name.",
       },
     ],
     waMessage: "Hi Shree Giriraj, I am looking to rent a ___ BHK in Malad West. My budget is about ___ a month and I work near ___. Can you help?",

@@ -193,13 +193,13 @@ export const JJ = {
   ], // BROCHURE (SITE says 17 lakh sq ft; to confirm)
 
   faqs: [
-    { q: "When is possession at Jaswanti Jewel?", a: "Possession is from March 2027, which is the developer's handover target, with every amenity ready at handover. The MahaRERA possession date is December 2027." },
-    { q: "What is the price of Jaswanti Jewel?", a: "2 BHK homes start from ₹2.92 Cr all inclusive on the 1st floor and 3 BHK homes from ₹3.80 Cr, as of October 2026. Base rates are ₹32,400 per sq ft on lower floors and ₹36,000 above the 20th. A floor rise of ₹108 per sq ft per floor applies from the 2nd." },
-    { q: "Will the amenities be ready at possession?", a: "Yes. The developer has confirmed that all amenities will be ready by March 2027, at handover." },
-    { q: "What is the MahaRERA number?", a: "P51800048817. You can check the record on the MahaRERA website." },
-    { q: "What configurations are available?", a: "2, 3, 4 and 5 BHK homes, with Jodi options that combine adjoining flats. 2 BHK carpet areas start at 728 sq ft and 3 BHK homes are 1,006 sq ft." },
-    { q: "Is a payment plan available?", a: "Yes, the developer offers a flexible payment plan. Tell us what suits you and we will share the options." },
-    { q: "How far is the metro?", a: "Dahanukarwadi Metro Station is about five minutes away, and Kandivali station about twelve." },
-    { q: "Can I visit the sample flat?", a: "Yes. Message us on WhatsApp and we will arrange the visit and come with you." },
+    { q: "When is possession at Jaswanti Jewel?", a: "Possession at Jaswanti Jewel, Kandivali West, is from March 2027, which is the developer's handover target, with every amenity ready at handover. The MahaRERA possession date is December 2027, the planned completion in the project's June 2026 environmental compliance report." },
+    { q: "What is the price of Jaswanti Jewel?", a: "2 BHK homes at Jaswanti Jewel start from ₹2.92 Cr all inclusive on the 1st floor and 3 BHK homes from ₹3.80 Cr, as of October 2026. Base rates are ₹32,400 per sq ft on lower floors and ₹36,000 above the 20th. A floor rise of ₹108 per sq ft per floor applies from the 2nd." },
+    { q: "Will the amenities at Jaswanti Jewel be ready at possession?", a: "Yes. The developer has confirmed that all amenities will be ready by March 2027, at handover. That includes the club on the 37th floor with its gym, yoga studio, spa and games arena, and the rooftop infinity pool with its jacuzzi." },
+    { q: "What is the MahaRERA number of Jaswanti Jewel?", a: "The MahaRERA number of Jaswanti Jewel is P51800048817. You can check the record on the MahaRERA website, maharera.maharashtra.gov.in, which shows the project's registration details. The MahaRERA possession date for the project is December 2027, while the developer's handover target is March 2027." },
+    { q: "Which BHK configurations does Jaswanti Jewel offer?", a: "Jaswanti Jewel offers 2, 3, 4 and 5 BHK homes, with Jodi options that combine adjoining flats. Carpet areas start at 728 sq ft for a 2 BHK, and a 3 BHK is 1,006 sq ft. The 4 BHK homes are 1,785 and 1,801.89 sq ft." },
+    { q: "Is a payment plan available at Jaswanti Jewel?", a: "Yes, the developer offers a flexible payment plan at Jaswanti Jewel. The base rate is ₹32,400 per sq ft on lower floors and ₹36,000 above the 20th floor, with a floor rise of ₹108 per sq ft from the 2nd floor, as of October 2026." },
+    { q: "How far is the metro from Jaswanti Jewel?", a: "Dahanukarwadi Metro Station is about five minutes from Jaswanti Jewel, which stands off M. G. Road in Kandivali West, and Kandivali station is about twelve minutes away. The Western Express Highway is about 15 minutes and Mumbai airport about 25 minutes, in the developer's estimate." },
+    { q: "Can I visit the sample flat at Jaswanti Jewel?", a: "Yes. Message us on WhatsApp and we arrange the visit and come with you. A sample flat shows the finish and the layout, not your floor or your carpet area, so we also check the carpet area on the MahaRERA record with you." },
   ],
 };

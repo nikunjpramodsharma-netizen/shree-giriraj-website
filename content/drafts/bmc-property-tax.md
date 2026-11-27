@@ -197,28 +197,25 @@ Own a MHADA flat? Read about [paying tax on a MHADA flat](/blog/mhada-dues-lease
 ## Common questions
 
 **Is my flat exempt from BMC property tax?**
-Yes, if it is a home with a carpet area of 500 sq ft or less. That has been the rule since 1 January 2022. Check the carpet area in your agreement, not the area on the listing.
+Yes, a home with a carpet area of 500 sq ft or less pays no BMC property tax, and that has been the rule since 1 January 2022. Carpet area is the usable floor inside the walls, so check the figure in your agreement, not the super built up area on the listing. A 700 sq ft listing with 40 percent loading is exactly 500 sq ft carpet.
 
-**What is the BMC property tax rate for a residential flat?**
-0.775 percent of capital value a year, made up of ten parts. The largest are water tax at 0.253 percent, sewerage tax at 0.163 percent and general tax at 0.110 percent. This is MCGM's rate table in force since 1 April 2015.
+**What is the BMC property tax rate for a flat?**
+For a home, BMC property tax is 0.775 percent of capital value a year, made up of ten parts in MCGM's rate table in force since 1 April 2015. The largest parts are water tax at 0.253 percent, sewerage tax at 0.163 percent and general tax at 0.110 percent.
 
 **How is BMC property tax calculated?**
-Take the ready reckoner rate and multiply by 0.50 for a home. Then multiply by the weights for building type, age and floor, and by the carpet area in square metres. That gives the capital value. The tax is 0.775 percent of it.
+BMC property tax is the capital value of the flat multiplied by 0.775 percent. Capital value is the ready reckoner rate for your zone, multiplied by the weights for home use (0.50), building type, age and floor, and then by the carpet area in square metres. One square foot is 0.0929 square metres.
 
 **How much is property tax in Borivali West?**
-On our worked example, a 650 sq ft carpet flat in an 18 year old building in zone 83/361 pays about 20,600 rupees a year. A flat of 500 sq ft carpet or less pays nothing. Zone, age and floor change the figure, so run your own flat through the [calculator](/tools/bmc-property-tax-calculator).
+A 650 sq ft carpet flat on the 3rd floor of an 18 year old RCC building in Borivali West zone 83/361 pays about 20,600 rupees a year in our worked example, on a capital value of about 26.6 lakh. A home of 500 sq ft carpet or less pays nothing. Zone, age and floor change the figure.
 
 **Has BMC property tax gone up in 2026?**
-The tax rates have not changed since 1 April 2015. Bills rose from 2025 to 2026 because capital values were revised on the newer ready reckoner, by an average of 15.89 percent according to the BMC. The ready reckoner itself was kept unchanged for 2026 to 2027.
+The tax rates have not changed since 1 April 2015, but bills rose for 2025 to 2026 because capital values were revised on the newer ready reckoner, by an average of 15.89 percent according to the BMC. The state then kept the ready reckoner rates unchanged for 2026 to 2027, so that is the base your current bill uses.
 
-**How do I find my property account number?**
-It is printed near the top of any earlier property tax bill or receipt. If you have none, search the MCGM portal by ward, building name and address instead.
+**How do I pay BMC property tax online, and by when?**
+Pay on the MCGM property tax portal, ptaxportal.mcgm.gov.in. Choose Online Payment, enter the property account number printed near the top of any earlier bill, confirm the details and pay by net banking or card. The due date is 30 June, and late payment carries a penalty of 2 percent a month on the amount due.
 
-**What happens if it is unpaid when I sell?**
-The dues stay with the flat, so a buyer will want them cleared before registration. Arrears also carry a 2 percent monthly penalty until they are paid.
-
-**How do I check my property tax in Mumbai online?**
-On the MCGM property tax portal, using the property account number from any earlier bill. It shows the current bill, any arrears, and the area the bill is worked out on.
+**What happens if property tax is unpaid when I sell a flat?**
+Unpaid property tax stays with the flat, not the person, because under the Mumbai Municipal Corporation Act it is a first charge on the flat. A buyer checks it before paying a token, and the seller produces a paid bill before registration, with the deed putting any dues on the seller.
 
 ---
 

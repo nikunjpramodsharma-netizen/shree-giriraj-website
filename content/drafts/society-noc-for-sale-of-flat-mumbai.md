@@ -216,31 +216,28 @@ A seller who has these ready can sign the agreement the week a buyer says yes.
 ## Common questions
 
 **Is a society NOC mandatory to sell a flat in Mumbai?**
-No, under the Maharashtra model bye laws. The seller still gives 15 days' notice and follows the transfer steps. A buyer or bank may ask for an NOC, and the committee considers it within one month.
+No, a society NOC is not mandatory to sell a flat in Mumbai. Bye law 37 of the Maharashtra model bye laws says the society's NOC is not required to transfer a flat's shares to the buyer. The seller still gives 15 days' written notice under rule 24 of the Cooperative Societies Rules, 1961, and pays the transfer fee.
 
-**Why is a society NOC required if the law does not demand it?**
-Buyers and their banks ask for it as comfort that the society knows of the sale and has no dues against the flat. The bye laws let the committee issue one on request, within one month.
+**Why do buyers and banks still ask for a society NOC?**
+One page shows that the society knows of the sale and has no dues outstanding against the flat. A buyer's lender often wants that comfort before it pays out a home loan. The bye laws let the committee consider an NOC request on merit within one month, so most Borivali, Kandivali and Malad sales end up with a society letter.
 
-**What is the format of a society NOC application for sale of a flat?**
-A letter to the secretary giving 15 days' notice of the transfer, naming the buyer and the price. Enclose the buyer's consent and membership application, and ask for the NOC.
+**How do I apply for a society NOC to sell a flat?**
+Write to the society secretary giving 15 days' notice of the transfer, naming the buyer and the price, and ask for the NOC in the same letter. Enclose the buyer's written consent and membership application, the share certificate copy and the latest maintenance receipt. Keep a copy stamped received, because its date starts the 15 days.
 
 **What is the maximum transfer premium a society can charge in Mumbai?**
-It is 25,000 rupees in a municipal corporation area, under the order of 9 August 2001. The society's general body fixes the actual figure, which can be lower.
+The premium is capped at 25,000 rupees in a municipal corporation area, under the Cooperation Department's order of 9 August 2001. The society's general body fixes the actual figure, which can be lower. With the 500 rupee transfer fee the seller pays at most 25,500 rupees. The bye laws set no fee for the NOC letter itself.
 
 **Who pays the society transfer charges, the buyer or the seller?**
-The seller pays the transfer fee and the premium. The buyer pays the 100 rupee entrance fee. You can agree to share the cost, and should write it down.
+The seller pays the 500 rupee transfer fee and the premium, and the buyer pays the 100 rupee entrance fee. That is how the model bye laws split it. A buyer and seller can still agree to share the cost, and if they do they should write it into the agreement so both sides know who pays what.
 
-**How long does the society take to approve a sale?**
-The committee decides within 30 days, as the Housing Manual says. If it does not respond within three months, the transfer is deemed accepted.
+**How long does a society take to approve a sale?**
+The committee decides within 30 days and tells the member within 8 days of deciding, as the Housing Manual says. If the society does not decide within three months, the buyer is deemed a member under section 22(2) of the Maharashtra Cooperative Societies Act.
 
-**What happens if the society does not give an NOC?**
-The sale can still proceed, because the bye laws say no NOC is required for the transfer. If the society refuses the transfer itself, you can appeal to the Registrar.
+**What happens if the society does not give the NOC?**
+The sale can still go ahead, because the bye laws say no NOC is required for the transfer. The committee may refuse a transfer itself only for non compliance with the Act, the Rules, the bye laws or another law, and the member can then appeal to the Registrar under section 23(2) of the Act.
 
-**Does a gift to a family member pay the premium?**
-No. The premium is not payable on a transfer to a family member, a nominee or an heir.
-
-**Is the NOC fee fixed by law?**
-No. The model bye laws set the transfer fee and entrance fee, and the Government caps the premium. They set no fee for the NOC letter.
+**Is the transfer premium payable on a gift to a family member?**
+No. The premium is not payable on a transfer within the family, to a nominee or to an heir, or on a swap of flats between members. The bye laws define family to include the husband, wife, father, mother, sister, brother, son and daughter, and also the son in law, daughter in law and grandchildren.
 
 ---
 

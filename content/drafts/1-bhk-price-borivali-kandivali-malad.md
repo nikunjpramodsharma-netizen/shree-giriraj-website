@@ -178,35 +178,29 @@ For the full path from budget to keys, read [buying your first flat in Mumbai, s
 
 ## Common questions
 
-**What does a 1 BHK cost in Borivali West?**
-A 1 BHK of 400 to 450 square feet carpet asks about 1.23 to 1.38 crore rupees in Borivali West. That is the average asking rate of 30,750 rupees per square foot, from Square Yards for September 2026. Chikoowadi asks less, about 1.00 to 1.17 crore on NoBroker's May 2026 rates.
+**How much does a 1 BHK cost in Borivali, Kandivali and Malad?**
+A 1 BHK of 400 to 450 sq ft asks about 1.09 to 1.43 crore rupees across these suburbs, on Square Yards average asking rates for September and October 2026. Kandivali West is lowest at 1.09 to 1.22 crore, Borivali West asks 1.23 to 1.38 crore, Malad West 1.23 to 1.39 crore and Kandivali East 1.27 to 1.43 crore. Asking is not the registered price.
 
-**What does a 1 BHK cost in Kandivali?**
-A 1 BHK of 400 to 450 square feet asks about 1.09 to 1.22 crore rupees in Kandivali West. In Kandivali East it asks 1.27 to 1.43 crore. The average rates are 27,200 rupees per square foot for the West (October 2026) and 31,750 for the East (September 2026), both from Square Yards.
+**Where is the cheapest 1 BHK in these suburbs?**
+The lower priced pockets are Chikoowadi in Borivali West at about 1.00 to 1.17 crore rupees (NoBroker, May 2026), Charkop Sectors 2 and 4 in Kandivali West at about 1.04 to 1.18 crore (Square Yards, October 2026), and Jankalyan Nagar in Malad West at about 58 to 65 lakh on an undated NoBroker average.
 
-**What does a 1 BHK cost in Malad?**
-A 1 BHK of 400 to 450 square feet asks about 1.23 to 1.39 crore rupees in Malad West. That uses Square Yards' average asking rate of 30,800 rupees per square foot, as reported in September 2026. Asking is not the registered price.
+**Can I get a 1 BHK under 80 lakh rupees in Borivali, Kandivali or Malad?**
+Possibly, in the lowest priced pockets only, on portal asking rates. NoBroker's undated average of 14,543 rupees per sq ft for Jankalyan Nagar in Malad West works out to roughly 58 to 65 lakh for 400 to 450 sq ft, so treat it as a starting point rather than a quote. Chikoowadi and Charkop ask about 1 crore and above.
+
+**How much down payment does a 1 BHK need?**
+On a 1.2 crore rupee flat the down payment is 30 lakh, because the RBI allows a loan of up to 75 percent above 75 lakh. Stamp duty and registration add 7.5 lakh for a man or a joint purchase and 6.3 lakh for a woman buying alone, and banks do not finance those charges, so you pay them from your own money.
+
+**What is the EMI on a 1 BHK loan?**
+On a 90 lakh rupee loan for a 1.2 crore flat, the EMI is 72,503 rupees a month at 7.50 percent over 20 years and 79,821 at 8.80 percent. SBI published its home loan rate as starting from 7.50 percent from 15 October 2026. A longer tenure lowers the EMI and raises the total interest you pay.
 
 **What salary do I need to buy a 1 BHK in Mumbai?**
-For a 1.2 crore rupee flat you need about 1.45 lakh rupees of net monthly income. That assumes a 90 lakh loan at 7.50 percent over 20 years, which is an EMI of 72,503. It also assumes the bank allows 50 percent of income for EMIs. Banks differ, so check yours.
-
-**How much down payment do I need for a 1 BHK?**
-On a 1.2 crore rupee flat you need 30 lakh as down payment under the RBI's 75 percent loan to value band. Stamp duty and registration add 7.5 lakh for a man or 6.3 lakh for a woman buying alone. Banks do not finance those charges.
-
-**Is there a 1 BHK under 80 lakh rupees here?**
-A 1 BHK under 80 lakh rupees is possible in the lowest priced pockets only, on portal asking rates. NoBroker's undated average for Jankalyan Nagar in Malad West is 14,543 rupees per square foot. That works out to roughly 58 to 65 lakh for 400 to 450 square feet. Tell us your budget and we shortlist what is actually for sale.
-
-**Where can I find 1 BHK flats for sale in Borivali West, Kandivali or Malad?**
-Our flats for sale pages for [Borivali West](/areas/borivali-west/flats-for-sale), [Kandivali West](/areas/kandivali/flats-for-sale) and [Malad West](/areas/malad/flats-for-sale) show the 1 BHK asking rates by pocket. Send us your budget and pocket on WhatsApp and we share the 1 BHKs actually for sale that fit, usually the same day.
-
-**Is a ready 1 BHK cheaper than an under construction one?**
-A ready 1 BHK is not always cheaper, so compare the same project and floor. An under construction flat usually costs less per square foot and lets you pay in stages, but you wait for possession. Our guide on [under construction or ready to move](/blog/under-construction-vs-ready-to-move-flat) sets out the trade.
+For a 1.2 crore rupee flat you need about 1.45 lakh rupees of net monthly income. That assumes a 90 lakh loan at 7.50 percent over 20 years, an EMI of 72,503, and a bank that allows 50 percent of income for EMIs. Banks differ, and most cap it at 50 to 55 percent.
 
 **Is a MHADA 1 BHK cheaper?**
-A MHADA 1 BHK can cost a little less, though not always. Charkop's sectors are MHADA colonies. In October 2026 Sectors 2 and 4 asked 25,950 to 26,150 rupees per square foot on Square Yards, against 27,200 for Kandivali West apartments. A MHADA flat needs the Board's permissions, which we handle anywhere in Mumbai.
+A MHADA 1 BHK can cost a little less, though not always. Charkop's sectors are MHADA colonies, and in October 2026 Sectors 2 and 4 asked 25,950 to 26,150 rupees per sq ft on Square Yards, against 27,200 for Kandivali West apartments. A MHADA flat comes with the Board's own permissions.
 
-**How long should the loan be?**
-A 20 year loan is a common choice, and it is the tenure our tables use. A shorter tenure raises the EMI and lowers the total interest. A longer one does the reverse. Try both on our [EMI calculator](/tools/home-loan-emi-calculator) before you decide.
+**Is a 1 BHK the right first flat to live in?**
+A 1 BHK suits a single buyer, a couple or a small family starting out, because it costs less to buy and its EMI is lower. A 2 BHK gives a growing family room to settle in. Ask where you will be in five years, since some buyers start with a 1 BHK and step up later.
 
 ---
 

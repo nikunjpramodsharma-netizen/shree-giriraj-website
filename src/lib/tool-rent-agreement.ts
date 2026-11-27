@@ -39,8 +39,8 @@ export const rentAgreementTool: Tool = {
   ],
   faqs: [
     {
-      q: "How is stamp duty on a leave and licence agreement calculated?",
-      a: "Under Article 36A of the Maharashtra Stamp Act, it is 0.25 percent of the total rent for the term, plus any non refundable deposit or premium, plus interest at 10 percent a year on the refundable deposit. The department's calculator applies a minimum of 100 rupees.",
+      q: "How does the calculator work out stamp duty on a rent agreement?",
+      a: "Under Article 36A of the Maharashtra Stamp Act, stamp duty on a leave and licence agreement is 0.25 percent of the total rent for the term, plus any non refundable deposit or premium, plus interest at 10 percent a year on the refundable deposit. The department's calculator applies a minimum of 100 rupees.",
     },
     {
       q: "How is the security deposit counted for stamp duty?",
@@ -48,11 +48,19 @@ export const rentAgreementTool: Tool = {
     },
     {
       q: "What are rent agreement registration charges in Mumbai?",
-      a: "The Department of Registration and Stamps calculator shows a registration fee of 1,000 rupees for property in an urban area such as Mumbai, and 500 rupees in a rural one. A document handling charge of 300 rupees is added on top.",
+      a: "The registration fee for a rent agreement is 1,000 rupees for property in an urban area such as Mumbai, and 500 rupees in a rural one, as shown by the Department of Registration and Stamps calculator. A document handling charge of 300 rupees is added on top.",
     },
     {
       q: "What if the agreement is longer than 60 months?",
-      a: "Article 36A covers terms of up to 60 months. A longer leave and licence agreement pays the same duty as a lease under Article 36, which is worked out on the market value of the property instead.",
+      a: "Article 36A covers terms of up to 60 months. A longer leave and licence agreement pays the same duty as a lease under Article 36, which is worked out on the market value of the property instead. The calculator does not compute that, so for a longer term rely on the figure on the IGR portal.",
+    },
+    {
+      q: "Does the rent agreement calculator include a drafting fee?",
+      a: "No. It shows government charges only: stamp duty, the registration fee and the document handling charge. A drafting or doorstep service fee is separate. The figure on the IGR portal when you register is the one you pay, so treat the calculator as an estimate for planning.",
+    },
+    {
+      q: "Does a yearly rent increase change the stamp duty?",
+      a: "Yes. A yearly increase is applied at the start of each new year of the term, rounded to the rupee, so the rent for the whole term is higher and the duty rises with it. Duty is 0.25 percent of the total rent for the term, plus any non refundable amount and interest on the deposit.",
     },
   ],
   readNext: [

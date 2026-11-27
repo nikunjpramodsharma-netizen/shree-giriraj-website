@@ -157,33 +157,25 @@ A complete file is the surest way to stay inside the limit. That is where we spe
 ## Common questions
 
 **Can I apply for a MHADA NOC online?**
-Yes. Since 1 April 2019, new applications for MHADA's notified services go through the state's Aaple Sarkar portal. That includes the NOC for rent for Mumbai Board flats. Lottery winners apply for a home loan NOC in MHADA's IHLMS 2.0 app.
+Yes. Since 1 April 2019, new applications for MHADA's notified services go through the state's Aaple Sarkar portal, including the NOC for rent for Mumbai Board flats. Lottery winners apply for a home loan NOC in MHADA's IHLMS 2.0 app instead. The Mumbai Board's paper forms, Form 1 to Form 5, are still published on its E-MITRA page and show what each service expects.
+
+**Which MHADA NOC do I need for rent, sale or a loan?**
+Each job has its own MHADA service and form. Letting the flat needs the NOC for rent, a bank loan needs the NOC for a mortgage on Form 4, and a sale needs sale permission on Form 5. Proof that nothing is owed needs a no dues certificate on Form 3, and moving the tenancy to a buyer or an heir needs the transfer of tenement on Form 1.
 
 **How long does a MHADA NOC take?**
-MHADA's notified limits, counted from a complete application, are:
+The notified limits, counted from a complete application, are 8 days for the NOC for rent and 12 working days for the NOC for a mortgage. Sale permission takes 15 working days, a no dues certificate 19 working days, and a transfer of tenement or regularisation 23 working days. MHADA set these under the Right to Public Services Act.
 
-- NOC for rent: 8 days
-- NOC for a mortgage: 12 working days
-- Sale permission: 15 working days
-- Transfer of tenement: 23 working days
-
-**Is the NOC for sale the same as the transfer?**
-No. Sale permission is the Board's consent to the sale. The transfer of tenement then moves the tenancy into the buyer's name. Most sales need both, and the society's NOC as well.
+**Is the MHADA NOC for sale the same as the transfer?**
+No. A seller needs the Board's sale permission on Form 5, with a limit of 15 working days, plus the society's NOC. The buyer then needs the transfer of tenement on Form 1, which moves the tenancy into their name within 23 working days. Most sales need all of these, because there is no single NOC for sale.
 
 **What if MHADA does not decide in time?**
-You can appeal against a designated officer who misses the time limit. The first appeal goes to the Executive Engineer. For Mumbai Board residential services, the second goes to the Joint Chief Officer.
-
-**Do I still need to visit the Bandra office?**
-Often not to apply. If the Board needs anything more, the Estate Manager's office will tell you. Our guide to the [MHADA office in Bandra](/blog/mhada-office-bandra) lists which Estate Manager handles each area.
-
-**What is the MHADA NOC for sale?**
-The MHADA NOC for sale is the Mumbai Board's sale permission, applied for on Form 5 with a notified limit of 15 working days. The seller also needs the society's NOC, and the buyer then needs the transfer of tenement on Form 1.
-
-**What is the MHADA NOC for a mortgage loan?**
-The MHADA NOC for a mortgage is the Board's consent to a bank loan secured on the flat, applied for on Form 4. Its notified limit is 12 working days. New lottery allottees apply for it in the IHLMS 2.0 app instead.
+You can appeal against a designated officer who refuses a service or misses its time limit. The first appeal goes to the Executive Engineer. For Mumbai Board residential services, the second goes to the Joint Chief Officer, as MHADA's notification of 13 July 2015 sets out. A complete file is the surest way to stay inside the limit.
 
 **How do I track my MHADA NOC application?**
-You track a MHADA NOC applied for on Aaple Sarkar with the application number the portal gives you when you submit. Keep that number and the fee receipt together, because the Estate Manager's office asks for both if you follow up.
+Track a MHADA NOC on Aaple Sarkar with the application number the portal gives you when you submit. The steps are to register with a mobile number and email, choose the Housing Department's MHADA service, upload the documents it lists, pay any fee online and note the number. Use it to follow the application until the certificate is issued.
+
+**What is a MHADA NOC and why do I need one?**
+A MHADA NOC is the Mumbai Board's written consent for something you want to do with your flat. A MHADA flat is held under an allotment, and the 1981 Estate Management Regulations keep the Board involved while the tenancy runs, so selling, letting or mortgaging needs its consent. With the NOC in hand, the sale, tenancy or loan goes ahead on a clear record.
 
 ---
 

@@ -209,38 +209,26 @@ Hold your first flat through a full year before you plan a second. Our [investme
 
 ## Common questions
 
-**Can I invest in property with 20 lakhs?**
-Yes, 20 lakh rupees of your own money can buy a flat of about 76 lakh on a loan. It could also go into a REIT or an SM REIT. On a 60.6 lakh loan at 7.50 percent over 20 years, the EMI is about 48,800 rupees. In Kandivali, that budget points to compact flats in older buildings, such as in Charkop.
+**Can I invest in property with 20 lakh rupees?**
+Yes, 20 lakh rupees of your own money can buy a flat of about 76 lakh on a loan of about 60.6 lakh, which is 80 percent of the value. At 7.50 percent over 20 years the EMI is about 48,800 rupees. In Kandivali that budget points to compact flats in older buildings, such as in Charkop. It could also go into a REIT or an SM REIT.
 
 **What salary do I need for an investment flat?**
-Most banks cap your total EMIs at 50 to 55 percent of net monthly income, Square Yards reported in June 2026. On that guide, the Kandivali EMI of 73,953 alone needs about 1.34 to 1.48 lakh rupees of net monthly income. Net means what reaches your account after deductions. Each bank sets its own limit.
+For the Kandivali West 1 BHK in our example, you need about 1.34 to 1.48 lakh rupees of net monthly income. Most banks cap total EMIs at 50 to 55 percent of net monthly income, Square Yards reported in June 2026, and that flat's EMI alone is 73,953 rupees. Each bank sets its own limit.
 
-**Is a 1 BHK a good first investment?**
-A 1 BHK costs less to buy than a bigger flat, so it needs less of your own money. Our [rental yield guide](/blog/rental-yield-mumbai) compares it with a 2 BHK. Judge the one you are looking at by its tenant, its society and its outgoings.
+**How much does an investment flat cost me each month on a loan?**
+On a 1.22 crore rupee 1 BHK in Kandivali West, rent of 26,500 rupees meets only part of the 73,953 rupee EMI and 4,000 rupees of society charges, so your top up is about 51,453 rupees a month. In Malad East the top up is about 49,154. Your salary carries the rest, and about 2.1 to 2.3 lakh of year one EMIs repays the loan.
 
-**How much rent does a 1 BHK earn in Malad?**
-Portals asked 25,000 to 50,000 rupees a month for a 1 BHK in Malad East in April 2026, a midpoint of 37,500 (NoBroker). The pocket, the floor and the building's age decide where a flat lands in that band. We can tell you what flats in a specific society actually let for.
+**Can I buy a flat on a loan and rent it out?**
+Yes, you can let a flat bought on a home loan once it is yours. The RBI allows a bank to lend up to 75 percent of the value on a loan above 75 lakh rupees, and up to 80 percent on 30 to 75 lakh. Banks set their own terms, so ask your bank, and ask a chartered accountant about the tax side.
 
-**Cash flow or appreciation, which should I plan on?**
-Plan on the cash flow, and treat any price gain as a bonus. On a loan, rent covers part of the monthly cost and your salary covers the rest. Nobody can promise a price gain, and we do not. Our [rent or buy guide](/blog/rent-or-buy-borivali-kandivali-malad) shows the rupee gain a flat needs to break even.
+**Is a REIT or a flat better for a small budget?**
+A listed REIT needs one unit and an SM REIT 10 lakh rupees, while our 1.22 crore rupee Kandivali flat needs about 38.2 lakh of cash on day one. A REIT is easier to sell, and a flat gives you a home you control, bought with a home loan. Neither REIT type needs a tenant, a society or a registration.
 
-**How long should I hold a first investment flat?**
-Hold it long enough to spread the one time costs. On the Kandivali flat, stamp duty and registration come to about 7.6 lakh rupees, paid once. Selling takes time and has its own costs. Plan to hold for many years, with a cushion for the monthly top up.
-
-**REIT or a flat for a small budget?**
-A listed REIT needs one unit and an SM REIT 10 lakh rupees, while our 1.22 crore flat needs about 38.2 lakh of cash. A REIT is easier to sell. A flat gives you a home you control, bought with a home loan. Our [REIT, SM REIT or flat guide](/blog/fractional-ownership-real-estate-india) compares them.
-
-**What if the flat stays empty?**
-An empty month costs you that month's rent, 26,500 rupees on the Kandivali flat. The EMI and society charges continue. Our year one table allows one empty month, and a cushion for a second keeps the year comfortable. We find tenants for owners too, which keeps gaps short.
-
-**Can I buy on a loan and rent it out?**
-Yes, you can let a flat bought on a home loan once it is yours. Under RBI's limits, a bank may lend up to 75 percent of the value on a loan above 75 lakh rupees. Speak to your bank about its terms, and to a chartered accountant about the tax side.
+**What happens if my investment flat stays empty?**
+An empty month costs you that month's rent, 26,500 rupees on the Kandivali flat, while the EMI and society charges continue. Our year one table allows one empty month, and a cushion for a second keeps the year comfortable. Naming the tenant before possession keeps the gaps short.
 
 **Which suburb suits a first investment flat?**
-Kandivali West suits a 1 BHK on a smaller budget, and Charkop suits the smallest. Kandivali West apartments asked about 27,200 rupees a square foot in October 2026 (Square Yards), with two metro lines for tenants. Malad East asks more, and its tenants include people working in the Malad office belt, from Dindoshi to Mindspace. Borivali West suits a 2 BHK let to a family. Our [best area article](/blog/best-area-to-invest-in-mumbai) compares twelve pockets.
-
-**How many flats should I own at first?**
-Start with one, and see a full year of it before you add another. Then ask how much of your savings is tied to property.
+Kandivali West suits a 1 BHK on a smaller budget, with apartments asking about 27,200 rupees per sq ft in October 2026 (Square Yards) and two metro lines for tenants. Charkop suits the smallest budget, at about 25,950 to 26,150. Malad East asks more, at 30,400, and its tenants include people working in the Malad office belt.
 
 ---
 

@@ -23,12 +23,8 @@ import { FLAT_LISTINGS, listingPath } from "@/lib/flats";
  */
 const FAQS = [
   {
-    q: "What is the property rate in Borivali West per sq ft?",
-    a: "As of September 2026, Square Yards puts the Borivali West average asking rate at 30,750 rupees per sq ft. By pocket, NoBroker's May 2026 figures run from 25,000 to 26,000 in Chikoowadi to 27,000 to 33,800 in Yogi Nagar. These are asking rates, not prices paid.",
-  },
-  {
-    q: "What is the property rate in Kandivali West per sq ft?",
-    a: "As of October 2026, Square Yards puts Kandivali West at 26,800 rupees per sq ft, or 27,200 for apartments. Mahavir Nagar asks near 36,450 and Charkop Sectors 2 and 4 ask 25,950 to 26,150.",
+    q: "Which suburb is dearest per sq ft: Borivali, Kandivali or Malad?",
+    a: "Borivali West and Malad West are level at the top, at about 30,750 and 30,800 rupees per sq ft on Square Yards' September 2026 tables, and Kandivali West is lower at 26,800, or 27,200 for apartments, in October 2026. Malad West's overview page shows 28,250. The pocket matters more than the suburb, and each area guide gives it pocket by pocket.",
   },
   {
     q: "Which area is cheaper, Kandivali or Malad?",
@@ -39,20 +35,16 @@ const FAQS = [
     a: "Borivali West suits families who want settled societies, the station belt and the national park nearby, at about 30,750 rupees per sq ft in September 2026. Kandivali West costs less, at 27,200 for apartments in October 2026, and has more of the new launches. Inside each, the pocket matters more than the suburb.",
   },
   {
-    q: "Is Malad a good area to buy a flat?",
+    q: "Is Malad West a good area to buy a flat?",
     a: "Malad West suits buyers who want to live or let near the Mindspace office district, which was 100 percent committed at 30 September 2026 on Mindspace Business Parks REIT's figures. That keeps renters close by. A 1 BHK of 400 to 450 sq ft asks about ₹1.13 to ₹1.39 crore there.",
   },
   {
-    q: "How much does a 1 BHK cost in Borivali, Kandivali and Malad?",
-    a: "A 1 BHK of 400 to 450 sq ft asks about ₹1.23 to ₹1.38 crore in Borivali West, ₹1.09 to ₹1.22 crore in Kandivali West and ₹1.13 to ₹1.39 crore in Malad West. These use Square Yards' September to November 2026 rates, and are asking figures, not prices paid.",
-  },
-  {
-    q: "What is the rent of a 2 BHK in these suburbs?",
+    q: "What does a 2 BHK rent for in Borivali, Kandivali and Malad?",
     a: "A 2 BHK rents for about ₹49,600 a month on average in Borivali West (Square Yards, September 2026) and ₹52,850 in Kandivali West (October 2026). Malad West asks ₹42,000 to ₹65,000 on Broker Network's July 2026 figures. Deposits in newer societies run two to three months.",
   },
   {
-    q: "Can you help me buy or sell a flat in these suburbs?",
-    a: "Yes. Send the size, the budget and the pocket on WhatsApp and we send the flats that fit, usually the same day. Selling instead? Send the building's name and we tell you what it would ask this month, free.",
+    q: "Which suburb is best for renting a flat: Borivali, Kandivali or Malad?",
+    a: "Borivali West suits families, as its societies are particular about registering tenants and the tenant usually stays. Malad West suits professionals who work at Mindspace, which keeps demand steady across the Link Road belt. Kandivali West rents to families and to professionals working along the metro. Deposits run two to three months in newer societies.",
   },
 ];
 

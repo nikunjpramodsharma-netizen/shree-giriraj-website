@@ -119,35 +119,23 @@ export type AboutFaq = { q: string; a: string };
 export const ABOUT_FAQS: AboutFaq[] = [
   {
     q: "Who runs Shree Giriraj Real Estate?",
-    a: "Shree Giriraj Real Estate was founded by Pramod Kishanlal Sharma, who still runs it from the firm's office in Chikoowadi, Borivali West. It is a family run agency, not a franchise or a branch of a larger network. So the person who answers the phone is the person handling the file.",
+    a: "Pramod Kishanlal Sharma, the founder, runs Shree Giriraj Real Estate from its office in Chikoowadi, Borivali West. It is a family run agency, not a franchise or a branch of a larger network. The person who answers the phone is the person handling your file.",
   },
   {
-    q: "How long has Shree Giriraj been in property?",
-    a: "The firm has worked in real estate since 1996 and has operated from its current Borivali West office since 2005. Those are two different dates, and the site keeps them apart: the trade since 1996, this address in Chikoowadi since 2005.",
+    q: "How long has Shree Giriraj been in real estate?",
+    a: "Shree Giriraj has worked in real estate since 1996 and from its current Borivali West office since January 2005. Those are two different dates: the trade began in 1996, and the Chikoowadi office has been the address since 2005. Many of the same families have been served more than once.",
   },
   {
     q: "Is Shree Giriraj registered with MahaRERA?",
-    a: "Yes. The MahaRERA registration number is A51800005726. Maharashtra requires anyone helping sell a registered project to hold one. You can check the number free on the MahaRERA portal, against the firm's name, before you deal with anybody.",
+    a: "Yes. Shree Giriraj Real Estate holds MahaRERA registration number A51800005726. Maharashtra requires anyone helping sell a registered project to hold one. You can check the number free on the MahaRERA portal, against the firm's name, before you deal with anybody. The firm has worked in real estate since 1996.",
   },
   {
-    q: "Which areas does Shree Giriraj cover?",
-    a: "Borivali, Kandivali and Malad, covering both the west and east sides of each. Dahisar and Goregaon are handled occasionally rather than as core markets. The firm works three suburbs properly instead of claiming the whole city. Knowing each pocket closely is what actually changes a price here.",
+    q: "Does Shree Giriraj work outside Borivali, Kandivali and Malad?",
+    a: "Borivali, Kandivali and Malad, on both the west and east sides, are the core. Dahisar and Goregaon are handled occasionally, and MHADA paperwork is done for any Mumbai address. The firm works three suburbs properly instead of claiming the whole city, because knowing each pocket closely is what changes a price here.",
   },
   {
-    q: "What does Shree Giriraj do?",
-    a: "Seven things: resale flats, rentals, new project bookings, property investment advisory, commercial property and plots, MHADA paperwork, and interior and civil work. Resale is the main business. The firm handles a transaction end to end, from shortlisting and site visits through negotiation, documentation and registration.",
-  },
-  {
-    q: "Where is the office?",
-    a: "Shop No 11, Clover Grove CHS, Chikoowadi, Borivali West, Mumbai 400092. The commercial complex is known locally as Garden Groove Shopping Centre. It is the same place, so either name will get you to the door.",
-  },
-  {
-    q: "Can Shree Giriraj help me sell my flat?",
-    a: "Yes. Buying and selling resale flats in Borivali, Kandivali and Malad has been the main business since 1996. Send the building, floor and size on WhatsApp, and the firm replies with a free, fair listing price, usually the same day. It then prepares the papers buyers ask for and stays with the sale through registration.",
-  },
-  {
-    q: "How do I contact Shree Giriraj Real Estate?",
-    a: "WhatsApp or call 93249 74133, or visit the office in Chikoowadi, Borivali West. It is open 9 am to 9 pm, all seven days. The first conversation is free, and usually happens the same day.",
+    q: "How does Shree Giriraj handle a deal from start to registration?",
+    a: "Shree Giriraj handles a transaction end to end, from shortlisting and site visits through negotiation, documentation and registration. Resale is the main business, and seven services sit around it, including rentals, new project bookings, MHADA paperwork and interior and civil work.",
   },
 ];
 

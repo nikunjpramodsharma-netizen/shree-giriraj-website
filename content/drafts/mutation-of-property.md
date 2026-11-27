@@ -125,26 +125,29 @@ So we check the bill in the first month after registration. The deed is to hand,
 
 ## Common questions
 
-**Does mutation prove ownership?**
-No. It records who pays the tax, not who owns the flat. Ownership rests on the registered deed and the chain of deeds behind it.
+**What is mutation of property in Mumbai?**
+Mutation of property in Mumbai is the change of the owner's name in the BMC property tax record, so the tax bill comes to the new owner. It is separate from registration, which the sub registrar office does on the state's record. Since 24 March 2019, a registered sale usually triggers the mutation, but it is worth checking that it did.
 
 **Is mutation automatic in Mumbai?**
-Usually, yes. Since 24 March 2019, BMC updates the property tax record once it receives the registration data from the sub registrar. If your bill still shows the old name, apply through Transfer of Property on the MCGM portal.
+Usually, yes. Since 24 March 2019, BMC moves the property tax record to the buyer once it receives the registration data from the sub registrar. If your next bill still shows the old name, apply through Transfer of Property on the MCGM property tax portal at ptaxportal.mcgm.gov.in, after clearing any outstanding tax.
 
-**How soon after registration should I check?**
-Within the first month, while the papers are in front of you. It is a small job then, and a slower one years later when documents are scattered.
+**How long does mutation take in Mumbai?**
+A full transfer of the name takes about fifteen to thirty days once the papers are accepted, according to the guides we checked. Fixing only the billing name or address is quicker, because the MCGM portal's Change in Billing Name and Address service says it is done in 3 working days.
 
-**What happens if mutation is never done?**
-Your ownership is unaffected, but the municipal record stays out of date. Bills go to the previous owner and arrears can build up out of sight. A future buyer will also ask why the record does not match the deed.
-
-**How is mutation done after the owner dies?**
-On the MCGM portal, choose Transfer of Property and then Hereditary Transfer, which uses Schedule F. The portal lists the papers for your case, including proof of the death and of who inherits. For a MHADA flat, the Board has its own process: see [MHADA transfer on death](/blog/mhada-transfer-on-death).
-
-**What is the best proof of ownership of a flat?**
-The registered deed, read with the chain of deeds behind it, is the proof of ownership. The tax bill, the property card and the society's share certificate are supporting records.
+**Does mutation prove ownership?**
+No. A mutation entry gives no right, title or interest in the property, as the Supreme Court held in 2021. Mutation is an administrative step for tax that follows ownership rather than creating it. Ownership of your flat rests on the registered deed, read with the chain of deeds behind it.
 
 **What documents are needed for mutation in Mumbai?**
-Usually the registered sale deed, its Index 2, the latest paid property tax bill, the society's letter or share certificate, and identity proof. The MCGM portal lists the exact set for your transfer type, and each file is uploaded as a PDF.
+Usually the registered sale deed, its Index 2, the latest paid property tax bill, the society's letter or share certificate, and identity proof, each uploaded as a PDF of up to 10 MB. The MCGM portal lists the exact set for your transfer type, either Transfer by Agreement with Schedule E or Hereditary Transfer with Schedule F.
+
+**What happens if mutation is never done?**
+Your ownership is unaffected, but the municipal record stays out of date. Bills go to the previous owner and arrears can build up out of sight, and a future buyer will ask why the record does not match the deed. Fixing it later is paperwork, not a legal fight, but it grows with every owner who skipped it.
+
+**How is mutation done after the owner dies?**
+On the MCGM portal, choose Transfer of Property and then Hereditary Transfer, which uses Schedule F. The portal lists the papers for your case, including proof of the death and of who inherits. A MHADA flat has its own Board process, which our guide to MHADA transfer on death covers.
+
+**What is a property card in Mumbai?**
+A property card is the City Survey record of a plot, kept by the state's Land Records department rather than the BMC. It shows the plot's CTS number, area and holder. For a flat in a society, it matters most when the society completes conveyance or goes for redevelopment. Like mutation, it is a record, not a title document.
 
 ---
 

@@ -77,13 +77,6 @@ function rateText(p: EstimatorPocket): string {
   return p.low === p.high ? `₹${lo}` : `₹${lo} to ₹${p.high.toLocaleString("en-IN")}`;
 }
 
-function faqFor(l: FlatListing | undefined, test: (q: string) => boolean): { q: string; a: string } | undefined {
-  return l?.faqs.find((f) => test(f.q));
-}
-
-const SALE_FAQ_ASKING_Q = "Are the rates on this page what flats actually sell for?";
-const SALE_FAQ_SHORTLIST_Q = "How quickly will I get a shortlist?";
-
 function build(sale: FlatListing, size: BhkSize): BhkPage {
   const rent = FLAT_LISTINGS.find((x) => x.area === sale.area && x.intent === "rent");
   const dims = BHK_SIZES.find((s) => s.size === size)!;
@@ -105,43 +98,59 @@ function build(sale: FlatListing, size: BhkSize): BhkPage {
     registration: REG_CAP,
   };
 
-  const costFaq = faqFor(sale, (q) => q.startsWith(`How much does a ${size} flat cost`))!;
-  const pocketFaq = faqFor(sale, (q) => q.startsWith("Which pocket") && q.includes("least"));
-  const rentFaq = faqFor(rent, (q) => q.startsWith(`What is the rent of a ${size}`));
-  const asking = faqFor(sale, (q) => q === SALE_FAQ_ASKING_Q);
-  const shortlist = faqFor(sale, (q) => q === SALE_FAQ_SHORTLIST_Q);
+  const costFaq = sale.bhkCostFaqs!.find((f) => f.size === size)!;
+  const rentFaq = rent?.faqs.find((f) => f.q.startsWith(`What is the rent of a ${size}`));
 
   const dutyText =
     cashOnTop.dutyLow === cashOnTop.dutyHigh
       ? `about ${lakhOrCrore(cashOnTop.dutyLow)}`
       : `about ${lakhOrCrore(cashOnTop.dutyLow)} to ${lakhOrCrore(cashOnTop.dutyHigh)}`;
 
+  const lowest = [...pockets.slice(1)].sort((a, b) => a.low - b.low)[0];
+  const highest = [...pockets.slice(1)].sort((a, b) => b.high - a.high)[0];
+
+  const budgetIn = (p: EstimatorPocket) => {
+    const lo = lakhOrCrore(p.low * dims.low);
+    const hi = lakhOrCrore(p.high * dims.high);
+    return lo === hi ? lo : `${lo} to ${hi}`;
+  };
+  const the = (label: string) => (/(stretch|belt)/i.test(label) ? `the ${label}` : label);
+  const rupees = (v: string) => (/^\d/.test(v) ? `₹${v}` : v);
+  const lowerFirst = (t: string) => (/^[A-Z][a-z]/.test(t) ? t[0].toLowerCase() + t.slice(1) : t);
+  const KEYS = ["mhada", "carpet area", "occupancy certificate", "maintenance", "rules on letting", "realistic"];
+  const others = sale.checks
+    .filter((c) => !KEYS.some((k) => c.toLowerCase().includes(k) && sizeEntry.check.toLowerCase().includes(k)))
+    .map(lowerFirst)
+    .slice(0, 3);
+  const othersText = others.length > 1 ? `${others.slice(0, -1).join("; ")}; and ${others[others.length - 1]}` : others.join("");
+
   const faqs: { q: string; a: string }[] = [
-    costFaq,
+    { q: costFaq.q, a: costFaq.a },
     {
-      q: `How much cash do I need on top of the price of a ${size} in ${sale.place}?`,
-      a: `At the average asking figure of ${quick.figure.replace(/^about /, "about ")}, stamp duty at 6 percent comes to ${dutyText}, and registration is capped at 30,000 rupees. That is for a man buying alone or a couple buying jointly; where the only buyers are women the duty is 5 percent. A home loan does not cover either, so both come from your own cash with the down payment.`,
+      q: `What extra cash does a ${size} in ${sale.place} need?`,
+      a: `Plan for ${dutyText} in stamp duty at 6 percent, plus registration capped at 30,000 rupees, on the average asking figure of ${quick.figure}. That is for a man buying alone or a couple buying jointly; where the only buyers are women the duty is 5 percent. A home loan does not cover either, so both come from your own cash with the down payment.`,
     },
-    ...(pocketFaq ? [pocketFaq] : []),
     {
-      q: `What size is a ${size} flat in ${sale.place}?`,
-      a: `The prices on this page use ${dims.label} of carpet for a ${size}. ${
+      q: `How big is a ${size} flat in ${sale.place}?`,
+      a: `A ${size} in ${sale.place} is ${dims.label} of carpet in the prices we quote. ${
         size === "1 BHK"
           ? "That is the 1 BHK carpet size our resale service quotes."
           : `That is the ${size} size in the new projects on this site.`
-      } Older buildings and newer towers differ, so tell us the area on the listing and we work out the price on it.`,
+      } Older buildings and newer towers differ, so each price should be worked out on the carpet area printed on the listing.`,
     },
-    ...(rentFaq ? [{ q: rentFaq.q, a: `${rentFaq.a} Weighing renting against buying? Our rent or buy guide works out the break even.` }] : []),
-    ...(asking ? [asking] : []),
     {
-      q: `Do you also help me sell a ${size} in ${sale.place}?`,
-      a: `Yes. The free flat valuation calculator on this site shows what your ${size} would ask in its pocket today. Send us the society name and we reply with recent registered sales near your building, then bring buyers who can complete. No obligation.`,
+      q: `What does a ${size} cost across ${sale.place}'s pockets?`,
+      a: `In ${the(lowest.label)}, at ${rateText(lowest)} per sq ft, a ${size} of ${dims.label} asks about ${budgetIn(lowest)}. In ${the(highest.label)}, at ${rateText(highest)}, it asks about ${budgetIn(highest)}. At the suburb average of ${rateText(avg)}, it asks ${quick.figure}. These are asking figures, not prices paid.`,
     },
-    ...(shortlist ? [shortlist] : []),
+    {
+      q: `Who is a ${size} in ${sale.place} right for?`,
+      a: `A ${size} in ${sale.place} suits ${lowerFirst(sizeEntry.suits)} The published band for a ${size} runs ${rupees(sizeEntry.figure ?? "")}${sizeEntry.figureNote ? ` (${sizeEntry.figureNote.replace(/^About /, "about ")})` : ""}, so the pocket you choose matters as much as the size.`,
+    },
+    {
+      q: `What do I check before buying a ${size} in ${sale.place}?`,
+      a: `A few checks matter before buying a ${size} in ${sale.place}. ${sizeEntry.check} Every purchase here also needs these checked: ${othersText}.`,
+    },
   ];
-
-  const lowest = [...pockets.slice(1)].sort((a, b) => a.low - b.low)[0];
-  const highest = [...pockets.slice(1)].sort((a, b) => b.high - a.high)[0];
 
   const intro = `${sizeEntry.suits} Below is what a ${size} asks in each pocket of ${sale.place}, from ${lowest.label} at the low end to ${highest.label} at the top, with the source and month on every row. Tell us your budget and we send the ${size} flats that fit, usually the same day.`;
 

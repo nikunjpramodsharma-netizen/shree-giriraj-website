@@ -166,29 +166,26 @@ Whatever the number, the practical advice is the same. Members should decide to 
 
 ## Common questions
 
-**What is Regulation 33(5)?**
-It is the regulation in Mumbai's Development Control and Promotion Regulations, 2034 that governs redevelopment of MHADA housing schemes. It is the source of the extra floor space a MHADA layout can use, and of the terms attached to it. Its figures are amended by resolution, so read them from the current text.
+**What is Regulation 33(5) for MHADA redevelopment?**
+Regulation 33(5) of Mumbai's Development Control and Promotion Regulations, 2034 governs redevelopment of the housing schemes of MHADA. It is the source of the extra floor space a MHADA layout can use and of the terms attached to it. Government resolutions have amended its floor space index, premium, share of built up area handed to MHADA and minimum area per member more than once, so read the current text.
+
+**How is MHADA redevelopment different from an ordinary society's?**
+A MHADA society sits on land the Board allotted, so the Board is a party from the first day. An ordinary society redevelops on land it owns under the general regulations. A MHADA layout still carries the Board's interest in a layout the Board planned, and it has its own regulation, 33(5), in the development code.
 
 **Does a MHADA society need conveyance before redevelopment?**
-Its position on the land has to be clear. In a MHADA layout, that usually means a current lease from the Board. A society without one cannot sign a development agreement on its own terms, and the Board's no objection is needed in any case.
+Not as such, but the society's position on the land must be clear. In a MHADA layout that usually means a current lease from the Board rather than an outright transfer. A society without an executed, current lease cannot sign a development agreement on its own terms, and a 33(5) redevelopment also needs the Board's no objection.
+
+**What does the Board's no objection cover in a redevelopment?**
+The Board's no objection confirms the society's entitlement, the dues position and the terms on which additional floor space is released. Nothing goes to the municipal corporation for approval without it. The Board examines the society's file as a whole, so clear any arrears on the society's account before this stage.
 
 **Can a MHADA society redevelop itself?**
-Yes. MHADA's Guidelines for Self Redevelopment, dated 26 June 2023, set out the route. The society keeps the developer's margin and carries the developer's risk.
+Yes. MHADA published Guidelines for Self Redevelopment on 26 June 2023, which set out how a society can take on its own redevelopment instead of appointing a developer. The society keeps what a developer would take as profit, and carries the financing, contractor, approvals and risk itself. It suits a society with a working committee, agreeing members and access to professionals.
 
-**Why do individual members' transfer papers matter?**
-The Board examines the society's file as a whole. A flat transferred without permission, or a transfer on death never completed, will be found. It is cheaper to regularise before the Board examines the file than during.
+**Why do individual members' transfer papers matter in redevelopment?**
+The Board examines the society's file as a whole, so a flat transferred without its permission, or a transfer on death never completed, will show up. Regularising these early keeps the society's file clean. The rules on transfer and on transfer after death are therefore not only individual concerns, because they are what a clean society file is made of.
 
-**What is the 79A process in redevelopment?**
-The 79A process is the Maharashtra government's procedure for redeveloping a cooperative housing society. It is issued under section 79A of the Maharashtra Co-operative Societies Act, 1960. The current version is the Co-operation Department's resolution of 30 September 2026, covering the meeting, the tender and the developer's selection.
-
-**How many members must agree to redevelopment?**
-Under the Co-operation Department's resolution of 30 September 2026, at least 51 percent of the total membership must approve the developer in writing. The special general body meeting needs a quorum of two thirds of the members.
-
-**What are the MHADA rules for builders?**
-A builder redeveloping a MHADA layout works under Regulation 33(5) of the Development Control and Promotion Regulations, 2034, with the Board's no objection. The society appoints the builder only after members approve under the 79A process, so the society sets the terms first.
-
-**Is the highest offer the best offer?**
-Rarely. The offer that gets built is the one that matters, so check the developer's completion record on MHADA schemes.
+**What are the stages of a MHADA redevelopment?**
+A MHADA redevelopment runs in six stages. Check the Board's lease, clear the Board's dues, and regularise members' transfer files. Then read the current text of 33(5) and the latest resolution, hold the members' consent meeting in the form the law prescribes, and choose self redevelopment or a developer. Members decide first, on their own terms.
 
 ---
 

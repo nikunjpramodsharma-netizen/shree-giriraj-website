@@ -178,28 +178,25 @@ Browse what is on offer in [Borivali West](/areas/borivali-west/flats-for-sale),
 ## Common questions
 
 **Is it safe to buy a MHADA flat in resale?**
-Yes, if the transfer is done under the Regulations. The seller is the Board's allottee, five years have passed from allotment, and you fall in the scheme's income group. Both the Board's and the society's written permission come before the sale goes unconditional. Without those, the Board can cancel the transfer.
+Yes, it is safe when the transfer is done the way the 1981 Regulations require. Six checks done before any token decide it: the seller is the Board's allottee, five years have passed from allotment, you fall in the scheme's income group, both permissions will be obtained, you know the transfer cost, and the dues are clear.
 
-**Do I need to be in a particular income group to buy a MHADA flat?**
-Yes. The Regulations require the buyer to fall in the income group of the scheme. The Board's list asks for proof and an affidavit. It also asks for an affidavit that you hold no other land or tenement in Mumbai.
+**Who can buy a MHADA flat in resale?**
+A buyer who falls in the income group of the scheme. Economically Weaker Section, Low Income Group and Middle Income Group flats go to buyers in one of those groups, and High Income Group flats go to that group. The Board's list asks for proof of income and an affidavit that you and your immediate family hold no other land or tenement in Mumbai city and suburbs.
 
-**Can I get a home loan on a MHADA resale flat?**
-Generally yes, with the Board's no objection certificate for mortgage, which is a separate application. Confirm your lender's requirements in writing before you depend on the loan.
-
-**Who pays the MHADA transfer charges?**
-Whoever the agreement says. The Board's schedule and any unearned increase are real costs. The agreement should name the paying party for each before the price is fixed.
-
-**Can anyone buy a MHADA flat in resale?**
-Not anyone: the buyer must fall in the scheme's income group under the 1981 Regulations. The Board's list also asks for an affidavit on other property. It confirms you, your spouse and unmarried children hold no other land or tenement in Mumbai.
+**What happens to the buyer if a MHADA transfer is not permitted?**
+If the Board declares the transfer invalid, the buyer is treated as an unauthorised occupant, and the Board refunds the original allottee's payment, without interest. It does not refund the buyer's purchase price. So make the agreement depend on both the Board's and the society's written permission, and your money moves only when both are in hand.
 
 **Can I buy a MHADA flat without the lottery?**
-Yes, buying in resale from an existing allottee is the way to own a MHADA flat without winning the lottery. The purchase needs the Board's and the society's written permission, and the six checks on this page.
+Yes, buying in resale from an existing allottee is the way to own a MHADA flat without winning the lottery. The purchase needs the Board's and the society's written permission, five years from allotment, and the six checks on this page before you pay a token.
 
 **Do I pay stamp duty on a MHADA resale flat?**
-Yes, a MHADA resale is a sale like any other for stamp duty and registration under the Maharashtra Stamp Act. The Mumbai Board's transfer charge is a separate fee on top, paid to the Board.
+Yes, a MHADA resale is a sale like any other, so you register it and pay stamp duty on it. The Mumbai Board's transfer charge is a separate fee paid to the Board, and the Board may also make its permission conditional on a share of the unearned increase, which is up to fifty percent. Agree in writing who pays each charge before you fix the price.
 
-**What if the seller says nobody bothers with the permission?**
-The Regulations allow the Board to cancel exactly that kind of transfer. The way forward is to do it properly, with both permissions in hand, and we are glad to help you through it.
+**What is the order of a MHADA resale purchase?**
+The permissions come before the money. Read the papers, pay a token under a conditional agreement, get the society's NOC, then the Board's sale permission on Form 5, with a notified limit of 15 working days. Register the sale and pay stamp duty, and the Board then transfers the tenancy to you on Form 1, with a limit of 23 working days.
+
+**Which papers should I ask the seller of a MHADA flat for?**
+Ask for the allotment letter and the latest rent or maintenance receipt from the Board in the seller's name, the society's share certificate and no dues certificate, and an encumbrance search. If the seller inherited the flat, the Board must already have transferred it to them, because the transfer on death comes first.
 
 ---
 

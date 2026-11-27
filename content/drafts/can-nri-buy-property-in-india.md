@@ -171,35 +171,29 @@ Tax applies to NRI purchases and sales, so speak to a chartered accountant befor
 
 ## Common questions
 
-**Can an NRI buy a flat in Mumbai without visiting India?**
-Yes, an NRI can buy a Mumbai flat without visiting India, by signing a power of attorney abroad and paying through the bank. The RBI rules do not require a visit. Our guide on [buying a flat in Mumbai from abroad](/blog/buy-flat-in-mumbai-from-abroad) gives the steps.
-
 **Is RBI permission needed to buy a flat as an NRI?**
-No separate RBI permission is needed for an NRI to buy a flat in India. Regulation 3 of the RBI's 2018 regulations already allows an NRI or OCI to buy any property except agricultural land, a farmhouse or plantation property.
+No, an NRI does not need separate RBI permission to buy a flat in India. Regulation 3 of the RBI's 2018 regulations already allows an NRI or OCI to buy any immovable property except agricultural land, a farmhouse or plantation property. Citizens of 11 listed countries, such as Pakistan and China, need prior permission, but OCI card holders are exempt from that rule.
 
 **How many flats can an NRI buy in India?**
-The RBI's 2018 regulations set no limit on the number of flats an NRI or OCI may buy. The limit is on sending sale money abroad: money paid in from abroad can go back out for up to two residential properties.
+The RBI's 2018 regulations set no limit on how many flats an NRI or OCI may buy. The limit you meet is on sending sale money abroad: money paid in from abroad, or from an NRE or FCNR(B) account, can go back out for up to two residential properties under regulation 8.
 
 **Can an OCI card holder buy a flat in India?**
-Yes, an OCI card holder can buy a flat in India on the same terms as an NRI, under regulation 3. Agricultural land, farmhouses and plantation property are excluded. The RBI's list of restricted countries does not apply to OCI card holders.
+Yes, an OCI card holder can buy a flat in India on the same terms as an NRI, under regulation 3 of the RBI's 2018 regulations. Agricultural land, farmhouses and plantation property are excluded for both. The RBI's list of restricted countries does not apply to OCI card holders.
 
 **Can an NRI buy agricultural land in India?**
-No, an NRI or OCI cannot buy agricultural land, a farmhouse or plantation property in India under the RBI's 2018 regulations. Inheriting such land is allowed. The RBI's FAQ says farmland may be sold only to a resident Indian.
-
-**Can an NRI buy a MHADA flat?**
-The RBI rules allow an NRI to buy a residential flat, and they do not single out MHADA flats. The Board's own permissions for the sale still apply. We prepare that file for MHADA flats anywhere in Mumbai.
+No, an NRI or OCI cannot buy agricultural land, a farmhouse or plantation property in India, under the RBI's regulations and its FAQ. Inheriting such land is allowed, and the RBI's FAQ says agricultural land may be sold only to a resident Indian. Flats, shops and offices are the permitted route.
 
 **Can an NRI receive a flat as a gift or inheritance?**
-Yes, an NRI or OCI may receive a flat as a gift or an inheritance under regulation 3. A gift must come from a relative, who may be a resident Indian, an NRI or an OCI. An inheritance may come from a resident Indian, or from a non resident who bought lawfully.
+Yes, an NRI or OCI may receive a flat as a gift or an inheritance under regulation 3. A gift must come from a relative who may be a resident Indian, an NRI or an OCI. An inheritance may come from a resident Indian, or from a non resident who bought the property lawfully.
 
-**Which account should an NRI pay from?**
-An NRI pays by inward remittance through the bank, or from an NRE, FCNR(B) or NRO account, as the RBI's FAQ sets out. Travellers' cheques and foreign currency notes are not allowed. Keep a written receipt for every payment.
+**Which account should an NRI pay from to buy a flat?**
+An NRI pays by inward remittance through banking channels, or from an NRE, FCNR(B) or NRO account, as the RBI's FAQ lists. Travellers' cheques and foreign currency notes are not allowed under regulation 3, and regulation 11 requires every such deal to go through banking channels, so cash is out too.
 
 **Can a foreign citizen who is not of Indian origin buy a flat in India?**
-A foreign citizen of non Indian origin living outside India needs the RBI's prior permission to buy. Inheritance and a lease of up to five years are the exceptions. A foreign spouse of an NRI or OCI may buy one property jointly with them.
+Generally only with the RBI's prior permission. The RBI's FAQ lets a foreign national living outside India take a lease of up to five years or inherit from a resident Indian. A foreign spouse of an NRI or OCI may buy one property jointly with them, if the marriage is registered and has lasted at least two years.
 
 **How much money can an NRI send abroad after selling a flat?**
-An NRI or OCI can send up to USD 1 million a financial year from an NRO balance. That limit is in the RBI's Master Direction on Remittance of Assets. Sale money from a flat bought with funds from abroad can go back out under regulation 8, for up to two homes.
+An NRI or OCI can send up to USD 1 million a financial year from an NRO balance, under the RBI's Master Direction on Remittance of Assets. Sale money from a flat bought with funds from abroad can go back out under regulation 8, for up to two residential properties.
 
 ---
 

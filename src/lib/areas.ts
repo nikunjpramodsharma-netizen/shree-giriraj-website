@@ -295,44 +295,36 @@ const PAGES: Record<string, Omit<AreaPage, "slug" | "name">> = {
     ],
     faqs: [
       {
-        q: "What is the rate per sq ft in Borivali West?",
-        a: "Borivali West averaged 30,750 rupees per sq ft in September 2026, on Square Yards' figures. By pocket, NoBroker's May 2026 figures put Yogi Nagar at 27,000 to 33,800, Shimpoli at 27,500 to 30,500 and Chikoowadi at 25,000 to 26,000. These are asking rates, not prices paid.",
+        q: "What is the property rate in Borivali West per sq ft?",
+        a: "Borivali West averaged 30,750 rupees per sq ft in September 2026, on Square Yards' figures. By pocket, NoBroker's May 2026 figures put Yogi Nagar at 27,000 to 33,800, Shimpoli at 27,500 to 30,500 and Chikoowadi at 25,000 to 26,000. Borivali East averaged about 35,200. These are asking rates, not prices paid.",
       },
       {
-        q: "How much does a 3 BHK flat cost in Borivali West?",
-        a: "A 3 BHK of about 950 sq ft in Borivali West asks about ₹2.92 crore at the September 2026 average of 30,750 rupees per sq ft. NoBroker's May 2026 bands run from ₹2.29 crore in Gorai and Eksar Road to ₹4.04 crore in luxury towers. Stamp duty and registration come on top.",
+        q: "Which pocket of Borivali West asks the least, and which the most?",
+        a: "Yogi Nagar asks the most of the main Borivali West pockets, at 27,000 to 33,800 rupees per sq ft on NoBroker's May 2026 figures. The Gorai stretch asks the least, at 10,900 to 23,200, followed by Eksar Road at 13,000 to 26,000. Chikoowadi sits between at 25,000 to 26,000, and I.C. Colony swings from 19,000 to 31,500 with the age of the building.",
       },
       {
-        q: "How much does a 1 BHK flat cost in Borivali West?",
-        a: "A 1 BHK of 400 to 450 sq ft in Borivali West asks about ₹1.23 to ₹1.38 crore at the September 2026 average. NoBroker's May 2026 band starts at ₹74.6 lakh in Gorai 1 and 2. Chikoowadi, at 25,000 to 26,000 per sq ft, puts it at about ₹1.00 to ₹1.17 crore.",
+        q: "Are Borivali West's rates what flats actually sell for?",
+        a: "No. Square Yards' 30,750 rupees per sq ft (September 2026) and NoBroker's pocket ranges (May 2026) are asking rates, which show what sellers want. The price a flat registers at is usually lower, and it moves with the building's age, the floor and how the society is run. Tell us the building and we will say what similar flats in it have really gone for.",
       },
       {
-        q: "Is Borivali West or East better to live in?",
-        a: "They suit different people. The West is denser, with the shopping and the older societies, and Metro Line 2A serves it. The East is greener and quieter. It has the national park, the highway, most of the large new projects and Metro Line 7. Inside each side, the pocket matters more than the side.",
+        q: "Is Borivali West costly?",
+        a: "Borivali West costs less than Borivali East, which averaged about 35,200 rupees per sq ft in September 2026 against 30,750 for the West on Square Yards' figures. Kandivali West apartments ask 27,200 and Malad West 28,250 to 30,800. Inside Borivali West the pocket decides: the Gorai stretch starts near 10,900 and Yogi Nagar reaches 33,800 on NoBroker's May 2026 figures.",
       },
       {
-        q: "What is a realistic budget for a 2 BHK in Borivali West?",
-        a: "A 2 BHK of about 700 sq ft in Borivali West asks about ₹2.15 crore at the September 2026 average of 30,750 rupees per sq ft. In Chikoowadi it asks about ₹1.75 to ₹1.82 crore. Older buildings sit below that and new towers above, so we quote the figure for the specific building.",
+        q: "Which pocket of Borivali West is best for a family?",
+        a: "Shimpoli and Yogi Nagar suit families who want newer towers near the metro. Chikoowadi suits a quieter, established society, and I.C. Colony offers larger flats and a strong community. The right one depends on the school run and the commute. Chikoowadi, our own pocket, is near the Shimpoli metro and a little further from the station.",
       },
       {
-        q: "How far is Borivali from Andheri and the airport?",
-        a: "It is about 23 minutes to Andheri by local train. By road it is roughly 12 kilometres from Borivali East to the airport along the Western Express Highway. Metro Line 7's airport extension is due in December 2026.",
+        q: "How far is Borivali West from Andheri and the airport?",
+        a: "Borivali is about 23 minutes from Andheri by local train. By road, the airport is roughly 12 kilometres from Borivali East along the Western Express Highway. Metro Line 7's airport extension is due in December 2026, and Metro Line 2A serves Borivali West itself.",
       },
       {
-        q: "Is Borivali good for investment?",
-        a: "Borivali is an owner occupier suburb. Rents are steady and gross yields are modest, 2.97 percent in Borivali West on Square Yards' September 2026 figures. Gross yield is the yearly rent as a share of the price. The investment case here is the building and the pocket. Redevelopment stage changes what a flat is worth, and we do that sum on the actual flat before you decide.",
+        q: "Which schools and hospitals are near Borivali West?",
+        a: "St. Francis D'Assisi High School at Mount Poinsur, founded in 1908, and St. Francis Institute of Technology in I.C. Colony are the best known, with Don Bosco, Rustomjee Cambridge and Ryan also in Borivali. For hospitals, the BMC's Bhagwati Hospital in the West is being rebuilt to more than 370 beds, Karuna Hospital is in Jeevan Bima Nagar and Apex Hospital is on Chandavarkar Road.",
       },
       {
-        q: "Which are the well known schools and hospitals in Borivali?",
-        a: "St. Francis D'Assisi High School at Mount Poinsur, founded in 1908, is one of the largest in the state. St. Francis Institute of Technology is in I.C. Colony. Don Bosco, Rustomjee Cambridge and Ryan also have Borivali campuses. Hospitals include the BMC's Bhagwati Hospital in the West, which is being rebuilt to more than 370 beds. Karuna Hospital is in Jeevan Bima Nagar and Apex Hospital is on Chandavarkar Road.",
-      },
-      {
-        q: "What should I check before buying in an older Borivali building?",
-        a: "Check the water pressure on the upper floors and the parking the society will allot in writing. Check the society's no objection, carpet area as RERA defines it, and how far any redevelopment has really got. Send us the building's name and we will tell you what we know about it.",
-      },
-      {
-        q: "Can you help me sell my flat in Borivali West?",
-        a: "Yes. We price it against what similar flats in your pocket ask and register for. We prepare the papers a careful buyer will ask for, and show it only to buyers who can complete. Send us the building's name on WhatsApp and we will tell you what it would ask this month, free.",
+        q: "Which metro lines serve Borivali West?",
+        a: "Metro Line 2A serves Borivali West, with stops at Mandapeshwar, Eksar, Borivali West and Shimpoli before it reaches Kandivali West. Metro Line 7 runs on the East side, with stops at Ovaripada, Rashtriya Udyan, Devipada, Magathane and Poisar. Line 2A continues south through Kandivali West to Malad West.",
       },
     ],
     sources: [
@@ -508,40 +500,36 @@ const PAGES: Record<string, Omit<AreaPage, "slug" | "name">> = {
     ],
     faqs: [
       {
-        q: "What is the rate per sq ft in Kandivali West?",
+        q: "What is the property rate in Kandivali West per sq ft?",
         a: "Kandivali West averaged 26,800 rupees per sq ft in October 2026 on Square Yards' figures, and 27,200 for apartments. Mahavir Nagar is near 36,450, Dahanukarwadi about 27,750 and Charkop Sectors 2 and 4 are 25,950 to 26,150. The government's registration rate for the West was 18,450. Asking is not the registered price.",
       },
       {
-        q: "How much does a 1 BHK flat cost in Kandivali West?",
-        a: "A 1 BHK of 400 to 450 sq ft in Kandivali West asks about ₹1.09 to ₹1.22 crore. That is Square Yards' October 2026 apartment average of 27,200 rupees per sq ft. In Charkop Sectors 2 and 4 it asks about ₹1.04 to ₹1.18 crore. A Charkop MHADA flat needs the Board's permissions, which we handle.",
+        q: "Which pocket of Kandivali West asks the least, and which the most?",
+        a: "Mahavir Nagar asks the most in Kandivali West, near 36,450 rupees per sq ft on Square Yards' figures read in September 2026. Charkop Sector 2 asks the least of the main pockets, at 25,950 in October 2026, which is about 30 percent less. Dahanukarwadi, near 27,750, and Charkop Sector 3, near 27,700, sit in between.",
       },
       {
-        q: "How much does a 2 BHK flat cost in Kandivali West?",
-        a: "A 2 BHK of about 700 sq ft in Kandivali West asks about ₹1.90 crore at the October 2026 average of 27,200 rupees per sq ft. In Mahavir Nagar, near 36,450 per sq ft, it asks about ₹2.55 crore. It is an asking figure, not a price paid.",
+        q: "Are Kandivali West's rates what flats actually sell for?",
+        a: "No. Square Yards' 26,800 rupees per sq ft (27,200 for apartments, October 2026) and Mahavir Nagar's 36,450 are asking rates. The price a flat registers at is usually lower, and it moves with the building's age, the floor and how the society is run. The government's registration rate for the West, 18,450, is a separate figure that stamp duty is checked against.",
       },
       {
-        q: "Which new projects are there in Kandivali West?",
-        a: "Jaswanti Jewel off M. G. Road is registered on MahaRERA, with 2 to 5 BHK homes from ₹2.92 crore as of October 2026 and possession from March 2027. Blissful Living on Ext. Mathuradas Road is awaiting MahaRERA registration. Our projects page compares them side by side.",
+        q: "Is Mahavir Nagar in Kandivali West worth the higher price?",
+        a: "For many families, yes. Mahavir Nagar is about 450 metres from the Kandivali West metro, with good schools, the MCA gymkhana and a vegetarian Khau Galli across several lanes. It asks near 36,450 rupees per sq ft, while Charkop's MHADA sectors cost about 30 percent less. If the budget is tighter, Dahanukarwadi and Charkop give more space for the money a short ride away.",
       },
       {
-        q: "Is Kandivali West or East better?",
-        a: "The West is older and busier. It suits somebody who wants the station lanes, Mahavir Nagar's food and a Gujarati or Maharashtrian neighbourhood at a lower rate. The East is planned, greener and pricier. It has Thakur Village, Lokhandwala and the new Akurli Road towers against the national park. Both have a metro line.",
+        q: "Is Kandivali West good for a first home?",
+        a: "Yes, for many first time buyers. Kandivali is where most new launch activity in our patch sits, so there is the most to compare, and settled older pockets like Charkop cost less. A new build needs different checks from a resale, mostly the MahaRERA registration and what is committed in writing.",
       },
       {
-        q: "Is Kandivali good for a first home?",
-        a: "It has the widest spread of new stock in this belt, so a first time buyer has the most to compare. Settled older pockets like Charkop cost less. A new build needs different checks from a resale, mostly around the MahaRERA registration and what is committed in writing. We do them with you.",
+        q: "Does Kandivali West have a metro?",
+        a: "Yes, Kandivali has two metro lines. Metro Line 2A along New Link Road stops at Kandivali West and Dahanukarwadi. Metro Line 7 along the highway stops at Poisar and Akurli in the East. Both opened in April 2022 and connect to Line 1 for Andheri and the airport route.",
       },
       {
-        q: "Does Kandivali have a metro?",
-        a: "Two. Metro Line 2A along New Link Road stops at Kandivali West and Dahanukarwadi. Metro Line 7 along the highway stops at Poisar and Akurli in the East. Both opened in April 2022 and connect to Line 1 for Andheri and the airport route.",
+        q: "Is Charkop in Kandivali West?",
+        a: "Yes. Charkop is a planned MHADA layout on the western side of Kandivali, with sectors cut by twelve metre roads and six metre lanes since 1986, and mangroves at Sector 8. Sectors 2 and 4 ask 25,950 to 26,150 rupees per sq ft and Sector 3 about 27,700. A 53 society complex is heading for cluster redevelopment, where several societies are rebuilt together.",
       },
       {
-        q: "How do you help with a new launch in Kandivali?",
-        a: "We check the drawing against the sanctioned plan and the promise against the MahaRERA registration, which carries the declared possession date. Then we take you to the floor band you are considering. In a tall tower the floor moves the price more than the carpet area does.",
-      },
-      {
-        q: "Can you help me sell my flat in Kandivali West?",
-        a: "Yes. We price it against what similar flats in your pocket ask and register for. We prepare the papers a careful buyer will ask for, and show it only to buyers who can complete. For a Charkop MHADA flat we line up the Board's permissions too. Send us the building's name for a free price view.",
+        q: "How do I check a new launch in Kandivali West?",
+        a: "Check the drawing against the sanctioned plan, which is the plan the municipality approved. Then check the promise against the MahaRERA registration, which carries the declared possession date. When comparing two launches, look at the payment plan and the possession date on the RERA page as well as the brochure price, because they change the real number.",
       },
     ],
     sources: [
@@ -726,40 +714,36 @@ const PAGES: Record<string, Omit<AreaPage, "slug" | "name">> = {
     ],
     faqs: [
       {
-        q: "What is the rate per sq ft in Malad West?",
+        q: "What is the property rate in Malad West per sq ft?",
         a: "Malad West asks 28,250 to 30,800 rupees per sq ft on Square Yards' figures, read 16 November 2026. Resale flats alone ask about 27,000 per sq ft of carpet, on Mumbai Property Exchange and PropertyPistol listings. Evershine Nagar is near 32,000 on Dwello's figures. These are asking rates, not prices paid.",
       },
       {
-        q: "How much does a 1 BHK flat cost in Malad West?",
-        a: "A 1 BHK of 400 to 450 sq ft in Malad West asks about ₹1.13 to ₹1.39 crore at Square Yards' 28,250 to 30,800 rupees per sq ft. Resale buildings ask less: Broker Network's July 2026 resale range of 14,000 to 24,000 per sq ft puts it at about ₹56 lakh to ₹1.08 crore.",
+        q: "Which pocket of Malad West asks the least, and which the most?",
+        a: "Evershine Nagar asks the most of the main Malad West pockets, near 32,000 rupees per sq ft on Dwello's 2026 figures. Jankalyan Nagar asks the least, at 10,666 to 23,846 on NoBroker's figures. Broker Network's July 2026 guide puts resale flats at 14,000 to 24,000 and new flats at 18,000 to 30,000, so the age of the building matters as much as the pocket.",
       },
       {
-        q: "Are there new projects in Malad West?",
-        a: "Yes. Square Yards listed 10 newly launched and 17 under construction projects in Malad West when read on 16 November 2026. Our projects page covers Kandivali West and Borivali West. For Malad West, send us your budget and we share the launches that fit, each with its MahaRERA registration checked.",
+        q: "Are Malad West's rates what flats actually sell for?",
+        a: "No. They are asking rates, and each portal measures them its own way: Square Yards shows 30,800 rupees per sq ft in its September 2026 table and 28,250 on its overview page, while resale listings alone ask about 27,000 per sq ft of carpet. The price a flat registers at is usually lower and moves with the building's age, the floor and how the society is run.",
       },
       {
-        q: "Is Malad a good rental investment?",
-        a: "The Mindspace corridor keeps demand steady, so vacancy is usually not the problem. Gross yields of three to four percent on 2026 figures are among the better in this belt. The thing to check is who the realistic tenant is and what they will pay over three years, net of outgoings. We do that on the actual flat.",
+        q: "Is Malad West dearer than Borivali West?",
+        a: "No, the two are level. On Square Yards' figures, Malad West asks 28,250 to 30,800 rupees per sq ft and Borivali West averaged 30,750 in September 2026. Malad East averaged about 30,400, in the same band. The pocket and the building's age matter far more than the suburb name.",
       },
       {
-        q: "Is Malad more expensive than Borivali?",
-        a: "They overlap. On Square Yards' figures, Malad West asks 28,250 to 30,800 rupees per sq ft and Borivali West averaged 30,750 in September 2026. Malad East averaged about 30,400, in the same band. The pocket and the building's age matter far more than the suburb name.",
+        q: "Is Malad West a good rental investment?",
+        a: "The Mindspace corridor keeps demand steady, so vacancy is usually not the problem. Gross yields of three to four percent on 2026 figures are among the better in this belt. Gross yield is the yearly rent as a share of the price. The thing to check is who the realistic tenant is and what they will pay over three years, net of outgoings.",
       },
       {
-        q: "What is Mindspace?",
+        q: "What is Mindspace in Malad West?",
         a: "Mindspace is an office district in Malad West on the Goregaon Malad Link Road. Paradigm Mindspace Malad is part of Mindspace Business Parks REIT. It has about 0.8 million square feet leased to firms including JP Morgan, Tech Mahindra and Concentrix, with Inorbit and Infiniti malls beside it. Its workforce is the largest single source of tenants in Malad.",
       },
       {
-        q: "How is Malad East different from Malad West?",
-        a: "The East is smaller and a little cheaper. It is denser near the station and newer along the highway. Rani Sati Marg is its spine, with Metro Line 7 at Kurar and Dindoshi, and it is more Marwari in character. The West has the offices, the malls, the beaches, Orlem and Metro Line 2A.",
+        q: "Which metro stations serve Malad West?",
+        a: "Metro Line 2A serves Malad West, with stops at Dahanukarwadi, Valnai, Malad West, Lower Malad and Bangur Nagar. The Malad West station is near New Link Road and the Evershine Nagar buildings. Across the tracks, Metro Line 7 serves Malad East along Rani Sati Marg, with stops at Kurar and Dindoshi.",
       },
       {
-        q: "What do you check before I buy a flat to let out in Malad?",
-        a: "First we check who the realistic tenant is and what they pay. Then we work out the net figure after society charges, property tax and a month of vacancy at tenant changes. We also check what a tenant will ask about. That means water timing, parking, the society's rules on tenants, and the walk to the office or the metro.",
-      },
-      {
-        q: "Can you help me sell my flat in Malad West?",
-        a: "Yes. We price it against what similar flats in your pocket ask and register for, and prepare the papers a careful buyer will ask for. A flat with a tenant in it goes to investors who value the rent. Send us the building's name for a free price view.",
+        q: "What is Orlem in Malad West known for?",
+        a: "Orlem is Malad's East Indian heart, once the village of Valnai. It has the largest parish in the archdiocese by a 2004 census, St. Anne's since 1916, and a strong hockey and football culture. Marve Road runs on past it to Aksa Beach and Madh Island, where a bridge to Versova was cleared in September 2026 and is targeted for 2029.",
       },
     ],
     sources: [

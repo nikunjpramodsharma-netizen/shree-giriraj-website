@@ -180,31 +180,28 @@ You can [register the agreement online](/blog/leave-and-licence-agreement-mumbai
 ## Common questions
 
 **How many months of deposit is normal in Borivali, Kandivali and Malad?**
-Two to three months in newer societies, as Mittiyo's July 2026 guide puts it. Some older buildings and premium addresses ask more, historically up to five or six months.
+Two to three months of rent is normal in a newer society in Borivali, Kandivali and Malad, as Mittiyo's July 2026 guide puts it. Some older buildings and premium addresses ask more, historically up to five or six months. On a 40,000 rupee rent, two to three months is 80,000 to 1,20,000 rupees.
 
-**Can a landlord ask for more than ten months?**
-Legally yes, because Maharashtra sets no cap. In practice ten months is three to four times the going rate in this belt. It is a good reason to look at another flat.
+**Is there a legal limit on the rent deposit in Maharashtra?**
+No, no Maharashtra law caps the rent deposit. The Maharashtra Rent Control Act, 1999 says nothing about the amount. The two month limit often quoted comes from the central Model Tenancy Act, 2021, and as of 16 November 2026 we found no Maharashtra law adopting it, so the deposit is whatever the registered agreement says.
 
-**Is the deposit refundable in full?**
-Yes, less itemised deductions for unpaid rent, unpaid dues and damage beyond ordinary wear and tear. Painting after normal use is wear and tear. Ask for the list, with receipts.
+**What can a landlord deduct from the rent deposit?**
+A landlord can deduct unpaid rent, unpaid society dues and damage beyond normal wear and tear. Section 108(m) of the Transfer of Property Act covers damage the tenant causes, not ordinary ageing. Faded paint, small scuffs and ageing fittings are wear and tear, while a hole in the wall or a burn on the counter is damage.
 
-**When is the deposit returned?**
-On the date the agreement states. If it is silent, fifteen to thirty days from the day you hand back the keys is what courts treat as reasonable. Write that number in.
+**How soon should the landlord return the rent deposit?**
+The deposit is returned on the date the agreement states. If the agreement is silent, courts and rent authorities generally treat fifteen to thirty days from handing over vacant possession as reasonable, so write that number into the agreement. Clear the society dues first and take the refund by bank transfer, never in cash.
 
-**Is there a legal limit on the security deposit in Maharashtra?**
-No. The Maharashtra Rent Control Act, 1999 sets no cap. The two month limit often quoted is in the central Model Tenancy Act, 2021, which we found no Maharashtra law adopting. The deposit is whatever the registered agreement says.
+**What can I do if my landlord keeps the deposit?**
+You can go to the Court of Small Causes in Mumbai for a money claim, file a civil suit for recovery, or approach the district consumer commission where an online platform arranged the tenancy. A registered agreement with a deposit clause makes each route straightforward, and itemised deductions and day one photographs strengthen the claim.
 
-**Did the new rent rules cap deposits at two months in Mumbai?**
-The reports of new rent rules from December 2025 describe the Model Tenancy Act, 2021, a central model for states to adopt. As of 16 November 2026 we found no Maharashtra law enacting it, so the Rent Control Act still applies.
-
-**Is an 11 month rent agreement valid in Maharashtra?**
-Yes, once it is registered. Section 55 of the Maharashtra Rent Control Act requires every leave and licence to be in writing and registered, whatever its length.
-
-**What is the stamp duty on a rent agreement in Mumbai?**
-It is 0.25 percent of the rent for the term, plus 10 percent a year on the refundable deposit. Registration adds 1,000 rupees. Our [rent agreement stamp duty calculator](/tools/rent-agreement-stamp-duty-calculator-mumbai) does the sum.
+**Can I negotiate a lower rent deposit?**
+Yes, a deposit is a term you agree, and a tenant who lowers the landlord's risk has room to negotiate. A registered agreement, a salary slip or employer letter, paying society dues directly and a likely long stay all help. You can also ask to pay the deposit in two parts, one at signing and one at possession.
 
 **What changed in the Maharashtra rent rules in 2025?**
 Less than the headlines suggest. The Maharashtra Rent Control (Amendment) Bill, 2025 dealt with structural alterations and the landlord's duty to keep a kitchen and essential services available. It did not cap deposits, change registration or adopt the Model Tenancy Act. Section 55, which requires registration, is unchanged.
+
+**Which papers protect my rent deposit?**
+Four papers protect a rent deposit: a receipt or bank transfer record for the money, a registered agreement, a deposit clause listing the permitted deductions and the return date, and photographs of every room from day one. With all four in place, the refund is a formality. If one is missing, fix it before the money moves.
 
 ---
 

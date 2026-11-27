@@ -222,34 +222,28 @@ Looking for a flat to rent? See the [flats for rent in Borivali West](/areas/bor
 ## Common questions
 
 **Is registration of a leave and licence agreement compulsory in Mumbai?**
-Yes. Section 55 of the Maharashtra Rent Control Act requires it to be in writing and registered. The landlord must register it.
+Yes, every leave and licence agreement in Maharashtra must be in writing and registered under section 55 of the Maharashtra Rent Control Act 1999, and the landlord must get it registered. If it is not, the tenant's version of the terms prevails unless the landlord proves otherwise. Registration lets the tenant prove the deposit and the term, and the landlord prove the lock in period and the rent.
 
-**How much is stamp duty on a leave and licence agreement in Mumbai?**
-It is 0.25 percent of the total rent for the term, plus any non refundable deposit. Add 10 percent a year on the refundable deposit to that total. The minimum is 100 rupees.
+**How much is stamp duty on an 11 month rent agreement in Mumbai?**
+On a rent of 25,000 rupees with a refundable deposit of 1,00,000 rupees for 11 months, stamp duty is 713 rupees, or 2,013 rupees with the 1,000 rupee registration fee and 300 rupee handling charge. The rate is 0.25 percent of the rent for the term, plus 10 percent a year on the refundable deposit, with a 100 rupee minimum.
 
 **What is the difference between a leave and licence and a lease?**
-A licence is only permission to use the flat, under section 52 of the Indian Easements Act. A lease transfers an interest in it, and a term over 60 months pays lease duty.
+A leave and licence gives only permission to use the flat, while a lease transfers an interest in it. Section 52 of the Indian Easements Act 1882 defines a licence as a right to use another's property that is not an interest in it, so the flat stays fully the owner's. A term up to 60 months pays 0.25 percent duty under Article 36A, and a longer term pays lease duty under Article 36.
 
 **Can a landlord evict a licensee after the agreement ends?**
-Yes. Under section 24 of the Maharashtra Rent Control Act, the landlord applies to the Competent Authority. In Mumbai that is now the zonal Deputy Commissioner of Police.
-
-**What is the registration fee?**
-It is 1,000 rupees for property in an urban area such as Mumbai. A document handling charge of 300 rupees is added, as the department's calculator shows.
+Yes, the landlord applies to the Competent Authority under section 24 of the Maharashtra Rent Control Act, which in Mumbai is now the zonal Deputy Commissioner of Police. Section 24 treats a written licence agreement as conclusive evidence of its terms, so a registered agreement is the landlord's strongest proof. A licensee who stays on can be ordered to pay damages at double the licence fee.
 
 **Can I register a leave and licence agreement online from home?**
-Yes. The department's Leave and License 2.0 portal lets you prepare, sign, pay and register online. You need a biometric device and a webcam for the signing step.
+Yes, the department's Leave and License 2.0 portal at leaveandlicense.igrmaharashtra.gov.in lets you draft, sign, pay and register the agreement online, without visiting the Sub Registrar's office. You need Aadhaar and PAN for both sides and Aadhaar for two witnesses. A biometric device and a webcam are needed for the photo and fingerprint step.
 
-**Who pays the stamp duty, the owner or the tenant?**
-Whoever you agree. The portal lets you choose the licensee, the licensor, or both equally.
+**Who pays the stamp duty on a rent agreement, the owner or the tenant?**
+Whoever you agree, because the law does not fix it. The online system asks whether the licensee, the licensor or both equally pay the duty and fees, so write the choice into the agreement. The fees besides the duty are the 1,000 rupee registration fee and the 300 rupee document handling charge.
 
-**How long can the term be?**
-The portal accepts 1 to 60 months. Over 60 months, lease duty under Article 36 applies instead.
+**How long can a leave and licence term be?**
+A leave and licence term can run from 1 to 60 months, and eleven months is the common choice. A term over 60 months pays lease duty under Article 36 instead, which the stamp duty calculator does not cover. You can also set a minimum lock in period in months, which decides when either side can leave.
 
-**Can I make a leave and licence in Marathi?**
-The portal shows the draft in English and in Marathi, so both parties can read it.
-
-**Does the registered agreement tell the police about my tenant?**
-Not on its own. The system builds a police information report, but the manual does not say it is sent, so file the Mumbai Police tenant form too.
+**Does registering a leave and licence agreement inform the police?**
+No, not automatically. The online system collects tenant details for police records and builds a Police Information Report, but the manual does not say the department sends it to the police. File the Mumbai Police Tenant Information form as well, using the steps in our tenant police verification guide.
 
 ---
 

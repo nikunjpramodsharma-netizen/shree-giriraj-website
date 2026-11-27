@@ -183,25 +183,25 @@ We do the arithmetic on a real flat. Give us a building and a budget. We tell yo
 ## Common questions
 
 **Where are the best areas to invest in property in Mumbai?**
-It depends on the tenant and budget, and every Mumbai suburb has strong and weak pockets. In the western suburbs we cover, Malad West suits office tenants, Kandivali West suits metro commuters, and Borivali West suits families who stay. Compare two specific pockets on rent, resale and new supply.
+It depends on the tenant and budget, and every suburb has strong and weak pockets. Across the twelve western suburb pockets we compared, asking rates in mid 2026 ran from about 14,500 to 43,700 rupees per sq ft. Malad West suits office tenants, Kandivali West suits metro commuters and Borivali West suits families who stay.
 
 **Which is better for investment, Borivali or Kandivali?**
-Each has strong pockets, and the spread inside each is larger than the gap between them. Borivali is an owner occupier suburb with steady rents. Kandivali has two metro lines and the widest choice of new homes. Square Yards reported gross yields of 2.97 percent for Borivali West and 3.81 percent for Kandivali West in autumn 2026.
+Each has strong pockets, and the spread inside each is larger than the gap between them. Borivali is an owner occupier suburb with steady rents, while Kandivali has two metro lines and the widest choice of new homes. Square Yards reported gross yields of 2.97 percent for Borivali West and 3.81 percent for Kandivali West in autumn 2026.
 
-**Is Borivali a posh area in Mumbai?**
-Parts of Borivali West ask among the highest rates in the western suburbs. Yogi Nagar and Shimpoli asked about 29,000 to 30,400 rupees per sq ft in May 2026, on NoBroker's figures. Other pockets, such as I.C. Colony, mix older and newer buildings at a wide range of rates.
+**Why does the pocket matter more than the suburb?**
+Two pockets at the same rate can let to different tenants and resell at different speeds, and the gap between two pockets in one suburb is often wider than the gap between two suburbs. Borivali shows it clearly: the station belt is older, denser and better connected, while the Link Road side is newer and quieter.
 
-**Is real estate a good investment in Mumbai?**
-It can be, and it rewards patient money. A flat here returns rent while you hold it and whatever the market gives when you sell. The rent is measurable before you buy. The outcome turns on the building, the pocket and the price you paid.
+**What should I check before investing in a pocket?**
+Run six checks: rent against price, who the tenant pool is, how easy resale is, the building stock, infrastructure that is committed and new supply. Start with what the flat would rent for this month against what it costs this month, and work the net yield in the rental yield calculator.
 
-**Should I buy under construction or ready possession?**
-A ready flat earns rent at once and you see what you buy. An under construction flat costs less per square foot but earns nothing until handover. The MahaRERA registration and the developer's record matter more than the brochure.
+**Which pockets ask the most and the least per sq ft?**
+Lokhandwala in Kandivali East asked the most, about 43,700 rupees per sq ft on HomeBazaar in May 2026, and Jankalyan Nagar in Malad West the least, about 14,500 on NoBroker, with a wide spread. Mahavir Nagar asked about 36,450 and Charkop sectors about 26,050. Asking is not the registered price.
 
-**How much should I invest in property in Mumbai?**
-That depends on your finances more than on property. Property suits money you will not need back quickly. For one flat, see [what a 1 BHK costs](/blog/1-bhk-price-borivali-kandivali-malad) and [what 20, 40 or 60 lakh buys as a first investment flat](/blog/first-investment-flat-small-budget-mumbai).
+**Who rents flats in each pocket?**
+Every pocket has a typical tenant, and that tenant sets the rent and the speed of letting: families near schools, single professionals near the station and office workers near the business parks. A pocket that lets to families rewards a second bedroom, so match the flat to the tenant before you compare yields.
 
 **Does a MahaRERA number mean a project is safe?**
-A MahaRERA number means the project is registered and its declared details are public. That includes the completion date. It is a fact you can check on anything under construction.
+A MahaRERA number means the project is registered and its declared details are public, including the completion date, so you can check them on anything under construction. It does not tell you what the flat will let for. Use the same page to see how many large projects finish in one pocket, since that decides how much rental stock arrives at once.
 
 ---
 

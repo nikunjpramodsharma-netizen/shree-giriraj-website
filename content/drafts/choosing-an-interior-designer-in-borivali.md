@@ -203,29 +203,26 @@ Get the letter before the first bag of cement arrives, and the work runs without
 
 ## Common questions
 
-**How do I choose an interior designer?**
-Choose on a written scope with quantities, a clear exclusions list, a named site supervisor and a completion date in the contract. See one finished flat in person. Then compare quotes line by line, not on the total.
+**How do I choose an interior designer in Mumbai?**
+The right designer gives you a quote you can read line by line and can show you a finished flat nearby. A quote you can judge has quantities in running feet, square feet and unit counts, named specifications for the board, finish and fittings, and a list of exclusions. With those three, two quotes become comparable, so compare them line by line, not on the total.
 
 **How much do interior designers charge in Mumbai?**
-Large firms usually fold the design fee into the package, so you pay for the work. Design Cafe's September 2026 guide gives ₹1.5 to 4 lakh for a kitchen and ₹60,000 to ₹1.5 lakh per wardrobe. A whole 2 BHK runs about ₹5.5 to 12 lakh and above, plus GST.
-
-**How much do interior designers charge per room?**
-Design Cafe's room figures are ₹1.5 to 4 lakh for a kitchen and ₹60,000 to ₹1.5 lakh per wardrobe. Living and dining run ₹1 to 2 lakh. Both bedrooms together run ₹3 to 4 lakh and upwards.
+At large firms the design fee is usually folded into the package, so you compare the package price. Design Cafe's September 2026 guide gives 1.5 lakh to 4 lakh rupees for a kitchen and 60,000 to 1.5 lakh rupees per wardrobe, and a whole 2 BHK runs about 5.5 lakh to 12 lakh rupees and above, with 18 percent GST often extra.
 
 **How much advance is normal for interior work?**
-About 10 percent to book, which is what Livspace and HomeLane publish. Livspace's minimum booking is 49,000 rupees. The large payments follow signed drawings and a works contract.
-
-**Do I need society permission for interior work?**
-Yes, in writing, from the committee, before work starts, under bye law 46 of the model bye laws. For anything structural you need the BMC as well, and the society will not sign off without it.
+About 10 percent to book, on the payment terms the two largest organised firms publish. Livspace asks 10 percent of the final quote, or 49,000 rupees if that is higher, and HomeLane asks 10 percent. Both freeze the design and quantities before the large payments and tie those payments to a signed contract or a dispatch, not to a date.
 
 **What is not included in an interior quote?**
-Civil work, new electrical points, plumbing shifts, appliances, loose furniture and often GST are outside many quotes. See the exclusions list above and ask for yours in writing.
+Many quotes leave out civil work, electrical load upgrades and plumbing changes, flooring, false ceiling and painting priced as separate lines, the kitchen sink, hob, chimney and countertop, loose furniture, curtains and appliances, society charges such as the renovation deposit, and GST at 18 percent. Ask for the exclusions list in writing.
 
-**How long does interior work take?**
-Design Cafe gives 30 to 45 days for factory made work after design sign off, plus 2 to 3 weeks of civil work. Write the date into your contract.
+**What should I have in hand before a second payment to an interior designer?**
+Before a second payment you should hold signed drawings, a bill of quantities, which is the itemised list of work and named materials, a works contract with a completion date and an agreed consequence, and the society's written permission. If a designer asks for 30 or 40 percent before the drawings are signed, ask what that money buys.
 
-**Can I plan interiors before I buy the flat?**
-Yes. Knowing the scope early helps you budget the flat and the fit out together. Our [resale flats service](/services/resale-flats) helps you find the flat in Borivali, Kandivali or Malad, and our interiors team takes over once the keys are yours.
+**Who should supervise my interior work on site?**
+Ask who supervises day to day and how often the designer visits, because design and execution are different jobs, often done by different people. A weekly designer visit plus a supervisor on site every day is the stronger arrangement. Also ask whom you call when a carpenter has a question on a Tuesday morning.
+
+**Does moving a bathroom or kitchen need BMC permission?**
+Yes. Moving a bathroom or kitchen moves the drainage, so it needs the BMC as well as the society, under section 342 of the Municipal Corporation Act. The same applies to touching a column, beam or load bearing wall, combining two flats, enclosing a balcony or adding a mezzanine. Tiling, false ceilings, painting, rewiring and a modular kitchen need the society only.
 
 ---
 

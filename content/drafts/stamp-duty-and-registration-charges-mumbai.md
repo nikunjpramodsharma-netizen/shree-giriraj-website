@@ -178,29 +178,29 @@ That way the buyer knows the whole outlay on day one. The seller knows the deal 
 
 ## Common questions
 
-**How do I calculate stamp duty in Mumbai?**
-Take the higher of the agreed price and the ready reckoner value. Apply 6 percent for a male buyer, or 5 percent for a woman buying in her sole name. Both include the 1 percent metro cess. Add registration at 1 percent, capped at 30,000 rupees. The [stamp duty calculator](/tools/stamp-duty-calculator-mumbai) does the arithmetic for you.
+**How do I calculate stamp duty on a flat in Mumbai?**
+Take the higher of the agreed price and the ready reckoner value, then apply 6 percent for a male buyer or 5 percent for a woman buying in her sole name, both including the 1 percent metro cess. Add registration at 1 percent, capped at 30,000 rupees. The [stamp duty calculator](/tools/stamp-duty-calculator-mumbai) does the arithmetic for you.
 
 **What is the stamp duty on a 1 crore flat in Mumbai?**
-For a male buyer, 6,00,000 rupees in duty plus 30,000 in registration, so 6,30,000 in all. For a woman buying in her sole name, 5,00,000 plus 30,000, so 5,30,000. This assumes the price is at or above the reckoner value.
+For a male buyer, the stamp duty on a 1 crore flat in Mumbai is 6,00,000 rupees, plus 30,000 in registration, so 6,30,000 in all. For a woman buying in her sole name it is 5,00,000 plus 30,000, so 5,30,000. This assumes the agreed price is at or above the ready reckoner value.
 
 **Is stamp duty the same on a resale flat and a new flat?**
-Yes, the stamp duty and registration rates are the same. A new, under construction flat also carries GST, which a resale flat does not. Our guide to [stamp duty and GST on a new flat](/guides/stamp-duty-gst-under-construction-maharashtra) covers that case.
+Yes, the stamp duty and registration rates are the same on a resale flat and a new flat in Mumbai. The difference is GST: a new, under construction flat also carries GST, which a resale flat does not. Our guide to [stamp duty and GST on a new flat](/guides/stamp-duty-gst-under-construction-maharashtra) covers that case.
 
 **Has stamp duty in Mumbai changed in 2026?**
-No. When we checked on 16 November 2026, Mumbai stamp duty was still 6 percent for a man and 5 percent for a woman buying alone. The ready reckoner rates for 2026 to 2027 were also kept unchanged.
+No, Mumbai stamp duty has not changed in 2026. When we checked on 16 November 2026 it was still 6 percent for a man and 5 percent for a woman buying alone, both including the 1 percent metro cess. Registration was still 1 percent, capped at 30,000 rupees, and the 2026 to 2027 ready reckoner rates were kept unchanged.
 
 **Is stamp duty different for a woman buyer?**
-Yes. A woman buying a home in her sole name pays 5 percent against 6 percent. The concession applies only where women are the only buyers, so a man and a woman buying jointly pay 6 percent.
+Yes. A woman buying a home in her sole name pays 5 percent stamp duty against 6 percent, which saves 1,00,000 rupees on a 1 crore flat. The concession applies only where women are the only buyers, so a man and a woman buying jointly pay 6 percent, under the government order of 31 March 2021.
 
 **What is the metro cess?**
-A 1 percent levy on top of the base stamp duty that helps fund Mumbai's metro rail. It is included in the 6 and 5 percent figures above.
+The metro cess is a 1 percent levy on top of the base stamp duty in Mumbai, and it helps fund the city's metro rail. It is already included in the 6 percent and 5 percent figures, which is why Mumbai duty is 6 percent rather than the 5 percent base rate. A quote of five percent usually comes from an older note.
 
-**Is stamp duty payable on a gift deed between family?**
-Maharashtra charges a flat **200 rupees**, not a percentage, for a home or farmland gifted to a spouse, child, grandchild or a deceased son's wife. Registration is also 200 rupees. A gift to a parent, brother or sister pays **3 percent**. In Mumbai the 1 percent metro cess is added on a gift deed. It does not cover commercial property. Our guide to [gift deed stamp duty in Maharashtra](/blog/gift-deed-stamp-duty-maharashtra) has worked figures.
+**When is stamp duty paid on a flat in Mumbai?**
+Stamp duty is paid at the agreement stage, so keep the money ready then. In September 2024 the Supreme Court held that duty is owed on an agreement for sale that hands over possession when it is signed, and a later sale deed does not cancel that liability. Duty paid late carries a penalty of 2 percent of the shortfall for every month.
 
 **Can stamp duty be included in my home loan?**
-Generally no. Lenders fund a share of the agreed price, and stamp duty and registration sit outside it. Plan to pay both in cash, on top of the down payment. Our [home loan calculator](/tools/home-loan-emi-calculator) shows the total cash you need, not just the EMI.
+Generally no. Lenders fund a share of the agreed price, and stamp duty and registration sit outside it, so plan to pay both in cash on top of the down payment. Our [home loan calculator](/tools/home-loan-emi-calculator) shows the total cash you need, not just the EMI.
 
 ---
 

@@ -357,39 +357,27 @@ const propertyPaperwork: Pillar = {
   faqs: [
     {
       q: "Do I need a lawyer to buy a flat in Mumbai?",
-      a: "You are not required to have one. Whether you want one depends on the property rather than the price. An older building, a long title chain, or a society without conveyance are where a lawyer adds the most.",
-    },
-    {
-      q: "What is the difference between registration and mutation?",
-      a: "Registration records your purchase with the state. Mutation updates the BMC record so property tax is billed to you. They are separate records held by separate bodies. In Mumbai, since March 2019, BMC usually updates its record automatically after registration.",
-    },
-    {
-      q: "Is stamp duty calculated on the price I agreed?",
-      a: "On the agreed price or the ready reckoner value, whichever is higher. If the reckoner value for the flat sits above your price, duty is charged on the reckoner value instead.",
-    },
-    {
-      q: "What is the stamp duty in Mumbai?",
-      a: "6 percent for a male buyer and 5 percent for a woman buying in her sole name, both including the 1 percent metro cess. A man and a woman buying jointly pay 6 percent. Registration is 1 percent, capped at 30,000 rupees.",
-    },
-    {
-      q: "Can a rent agreement be registered online?",
-      a: "Yes. The Department of Registration and Stamps runs the Leave and License 2.0 portal, so a tenancy can be registered without visiting an office. Stamp duty is 0.25 percent under Article 36A of the Maharashtra Stamp Act.",
+      a: "No, you are not required to have a lawyer to buy a flat in Mumbai. Whether you want one depends on the property rather than the price. An older building, a long title chain or a society without conveyance are where a lawyer adds the most. Either way, run the encumbrance and Index 2 checks before you pay a token.",
     },
     {
       q: "What are the legal documents of a flat in Maharashtra?",
-      a: "The registered agreement for sale and its Index 2 prove the purchase. The society's share certificate proves membership. The occupancy certificate shows the building may be lived in, and the BMC tax bill shows who pays the property tax.",
+      a: "The registered agreement for sale and its Index 2 prove the purchase, and the society's share certificate proves membership. The occupancy certificate shows the building may be lived in, and the BMC property tax bill shows who pays the tax. On a resale, the earlier agreements in the chain complete the file.",
     },
     {
       q: "How can I check property ownership online in Maharashtra?",
-      a: "Search the registered documents on the IGR Maharashtra portal and download the Index 2 for the latest sale. The name on it should match the seller, and the society's share certificate should carry the same name.",
+      a: "Search the registered documents on the IGR Maharashtra portal and download the Index 2 for the latest sale. The name on it should match the seller, and the society's share certificate should carry the same name. An encumbrance search then shows what is registered against the flat, such as a mortgage.",
     },
     {
-      q: "Is a society NOC required to sell a flat in Mumbai?",
-      a: "No. The Maharashtra model bye laws say a society's NOC is not required to transfer a flat. The seller gives 15 days' notice and pays a transfer fee, with any premium capped at 25,000 rupees in Mumbai.",
+      q: "What is the difference between registration and mutation?",
+      a: "Registration records your purchase with the state, while mutation updates the BMC record so property tax is billed to you. They are separate records held by separate bodies. In Mumbai, since March 2019, BMC usually updates its record automatically after registration, so check that it has followed once you have the keys.",
     },
     {
-      q: "Is tenant police verification compulsory in Mumbai?",
-      a: "Yes, while a Mumbai Police order is in force; the current one runs from 1 October to 29 November 2026. The landlord files the Tenant Information form online, and no police NOC is needed.",
+      q: "Which checks should I make before paying a token on a flat?",
+      a: "Run the encumbrance certificate search, download the Index 2 of each registered document, ask for the occupancy certificate and check the society's conveyance position. These are the cheapest steps in the whole purchase, and each one belongs before a token, not after. The name on every document should match the seller.",
+    },
+    {
+      q: "In what order do the property documents come in a flat purchase?",
+      a: "First come the checks before any money moves, then the registered agreement for sale, with stamp duty and registration paid on the higher of the price and the ready reckoner value. After that the society transfers the share certificate, and the BMC tax record follows. Renting has a shorter trail: a registered leave and licence and a police intimation.",
     },
   ],
   sources: [

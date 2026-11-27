@@ -192,29 +192,26 @@ Two more reads: the [rent deposit article](/blog/rent-deposit-months-western-sub
 
 ## Common questions
 
-**What is the first step to invest in real estate?**
-Decide what the money must do and for how long. Monthly income points to a ready flat that lets easily. Ten year growth points to the right pocket and building. Money you may need soon points to a listed REIT, which you can sell in a day.
+**How do I invest in real estate in India?**
+There are four main routes: a flat or shop you let, a new project flat you hold, a listed REIT and an SM REIT. A flat needs a down payment plus costs, a listed REIT starts at one unit on the exchange, and an SM REIT starts at 10 lakh rupees. Each route gives a different kind of control.
 
-**How much money do you need to start investing in property?**
-For a flat, the down payment plus duty, registration and brokerage. On a 1.2 crore rupee flat, duty and registration alone are 6.3 to 7.5 lakh rupees. A listed REIT starts at one unit through a demat account. An SM REIT starts at 10 lakh rupees.
+**How much money do I need to start investing in property?**
+For a flat you need the down payment plus stamp duty, registration, brokerage and fit out. On a 1.2 crore rupee flat in Borivali, duty and registration alone add 7.5 lakh rupees for a man or a joint purchase and 6.3 lakh for a woman in her sole name. A listed REIT starts at one unit.
 
 **Can I invest in real estate with little money?**
-Yes, through a listed REIT from one unit, or an SM REIT from 10 lakh rupees. For a flat on a loan, see our [first investment flat article](/blog/first-investment-flat-small-budget-mumbai). It shows what 20, 40 or 60 lakh of your own money buys in Kandivali or Malad.
+Yes, through a listed REIT from one unit on the exchange or an SM REIT from 10 lakh rupees. For a flat on a loan, a 1 BHK is the usual starting point, and our first investment flat article shows what 20, 40 or 60 lakh rupees of your own money buys in Kandivali or Malad.
 
 **Is real estate a good investment in India?**
-It can be, and it suits patient money. A flat is illiquid, the entry costs are real, and the result depends on the specific building more than the city. Judge the flat in front of you on its rent, its outgoings and its exit.
+It can suit patient money, but nothing here is a guarantee of return. A flat is illiquid, entry costs are real and values and rents move, so the result depends on the specific building more than the city. Judge a flat on its net rental yield, its outgoings and how many similar flats will be for sale when you want out.
 
-**Should a first investor buy a 1 BHK or a 2 BHK?**
-A 1 BHK usually lets faster and shows a higher gross yield. A 2 BHK attracts families who stay longer and resells to a wider pool. Near Mindspace the 1 BHK often wins. In Thakur Village and Borivali the 2 BHK usually does.
+**What does a flat return in rent?**
+A flat returns rent while you hold it, plus whatever the market gives when you sell, and it helps to keep the two apart. The honest rent measure is net yield: a year of collected rent minus society charges, property tax, repairs and a month of vacancy, divided by everything you paid. Square Yards reported 3.81 percent gross for Kandivali West in October 2026.
 
-**Is it better to invest in Mumbai or a smaller city?**
-Smaller cities can show higher gross yields on paper. Mumbai shows deeper demand and an easier exit. We advise only on the three suburbs we know. Investing from abroad? The RBI rules are in [can an NRI buy property in India](/blog/can-nri-buy-property-in-india).
+**What should I check before buying a flat to let out?**
+Check seven things: who the tenant is, whether the society will register a tenant easily, what the flat actually lets for, the last twelve months of society and tax bills, where redevelopment stands, that the paper is clean, and how many similar flats will be for sale when you want out.
 
-**Do I need a property agency to invest?**
-A local agency adds what a listing cannot. That means the water timing, the society's view of tenants and the rent flats really achieve. Shree Giriraj Real Estate has worked from Borivali West since 2005 and is MahaRERA registered as A51800005726.
-
-**Buying a flat to live in instead?**
-Read [buying your first flat in Mumbai](/blog/buy-first-flat-in-mumbai). The checks are the same, but the tenant is you.
+**Does an under construction or ready flat suit an investor?**
+A ready flat earns rent from the first month, while an under construction flat costs less per square foot, is paid in stages and earns nothing until possession. Since 2017 RERA has made delivery easier to read: every project has a public possession date, and 70 percent of buyers' money must sit in the project's own construction account.
 
 ---
 

@@ -145,28 +145,25 @@ Doing step two before step four is what keeps a good deal on schedule.
 ## Common questions
 
 **How do I get an encumbrance certificate in Maharashtra?**
-Search the sub registrar's records for the property. Use the free e-Search online for documents since 2002. For older years, apply to the sub registrar office with the village, property number and years. Pay the search fee, then inspect the records or have a lawyer do it.
-
-**What is a non encumbrance certificate?**
-A non encumbrance certificate is the same search when it finds nothing registered against the property for the years searched. In Maharashtra you get it the same way: from the sub registrar's search, or as a lawyer's search report.
+You get an encumbrance search in Maharashtra from the Department of Registration and Stamps. Run the free e-Search online for documents registered since 2002, then apply to the sub registrar office for older years, giving the village, the CTS or survey number and the years. Pay the search fee for each year, then inspect the records or have a lawyer do it.
 
 **Can I download an encumbrance certificate online in Maharashtra?**
-Not as a single certificate. The free e-Search on IGR Maharashtra shows documents registered since 2002, and the sub registrar office searches older years on application.
+No, Maharashtra has no single click encumbrance certificate download. The free search service on IGR Maharashtra shows documents registered on computer since 2002, each with its Index 2, and the sub registrar office searches older years on a written application. Together the two give the same answer an encumbrance certificate gives in other states.
 
-**How many years should it cover?**
-Thirty is the standard search in Maharashtra. Lenders commonly accept 13 or 30. Take 30.
+**What is a non encumbrance certificate?**
+A non encumbrance certificate is the result of an encumbrance search that finds nothing registered against the property for the years searched. In Maharashtra you get it the same way as the search itself, through the sub registrar's records or as a lawyer's search report. It covers registered documents only.
 
-**Does a clear certificate mean the title is clear?**
-It means nothing adverse was registered in that window. Unregistered claims, equitable mortgages and oral tenancies sit outside it, so it is read alongside the title chain.
+**How many years should an encumbrance certificate cover?**
+Thirty years is the standard search in Maharashtra. Most lenders ask for either a 13 year or a 30 year search before sanctioning a loan, and the 30 year one is the better choice. The extra cost is small, and title questions are usually old rather than recent, so a longer search finds them early.
 
-**Who applies for it, buyer or seller?**
-Either can. As a buyer, run your own search rather than relying on one handed to you.
-
-**Is it the same as a title search?**
-No. An encumbrance certificate lists registered transactions. A title search is a lawyer reading the chain of documents and forming a view. The first feeds the second.
+**Does a clear encumbrance certificate mean the title is clear?**
+No. A clear certificate means nothing adverse was registered in the years searched. Unregistered agreements, equitable mortgages, oral tenancies, adverse possession claims and society or property tax dues sit outside it, so it is read alongside the title chain, the Index 2 of each document and the society papers.
 
 **Is an encumbrance certificate mandatory in Maharashtra?**
-No law makes it a condition of buying. In practice a lender asks for it before sanctioning a loan, and a careful buyer asks for it before paying a token. So treat it as a required step.
+No law makes an encumbrance certificate a condition of buying in Maharashtra. In practice a lender asks for it before sanctioning a loan, and a careful buyer asks for it before paying a token, so treat it as a required step. Doing it before agreeing a price keeps a good deal on schedule.
+
+**Is an encumbrance certificate the same as a title search?**
+No. An encumbrance certificate lists the registered transactions against a property, while a title search is a lawyer reading the whole chain of documents and forming a view. The first feeds the second. A bank asks for a 30 year title search on an older building anyway, so the two are usually done together.
 
 ---
 

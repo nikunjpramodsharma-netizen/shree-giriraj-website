@@ -38,24 +38,28 @@ const INTRO_EN =
 
 const FAQS_EN = [
   {
-    q: "Which new projects are there in Kandivali West?",
-    a: "Kandivali West has Jaswanti Jewel off M. G. Road, registered on MahaRERA, with 2, 3, 4 and 5 BHK homes from ₹2.92 Cr as of October 2026 and possession from March 2027. Blissful Living on Ext. Mathuradas Road is awaiting MahaRERA registration.",
+    q: "How many new projects does Shree Giriraj list in Kandivali and Borivali West?",
+    a: "Shree Giriraj Real Estate lists five new projects: Jaswanti Jewel and Blissful Living in Kandivali West, and The Landmark, Veena Celestia and Luxury Living in Borivali West. Jaswanti Jewel and Veena Celestia are registered. The table on this page compares them on BHK, from about price, possession and MahaRERA status.",
   },
   {
-    q: "Which new projects are there in Borivali West?",
-    a: "Borivali West has The Landmark on S.V. Road, with 2, 2.5 and 3 BHK homes from about ₹2 Cr, and Veena Celestia on Chandavarkar Lane, which is RERA registered. Luxury Living in Punit Nagar is awaiting MahaRERA registration.",
+    q: "Which of the listed new projects are registered with MahaRERA?",
+    a: "Jaswanti Jewel, MahaRERA number P51800048817, and Veena Celestia are registered. Blissful Living and Luxury Living are awaiting registration, so they carry no booking, price or base rate until they are registered. The Landmark's current registration status is available on request.",
   },
   {
-    q: "Are there new projects in Malad West?",
-    a: "Yes. Square Yards listed 10 newly launched and 17 under construction projects in Malad West when read on 16 November 2026. None is on this page yet. Send us your budget on WhatsApp and we share the Malad West launches that fit, each with its MahaRERA registration checked.",
+    q: "Which listed new project starts at the lowest price?",
+    a: "The Landmark in Borivali West starts lowest, from about ₹2 Cr for a 2 BHK. Jaswanti Jewel in Kandivali West starts from ₹2.92 Cr as of October 2026. Veena Celestia is priced on a base rate of ₹41,000++ per sq ft, and Blissful Living and Luxury Living share prices once they are registered.",
   },
   {
-    q: "When is possession at Jaswanti Jewel?",
-    a: "Jaswanti Jewel's possession is from March 2027, the developer's handover target, with every amenity ready at handover. The MahaRERA possession date is December 2027, the planned completion in the project's June 2026 environmental compliance report.",
+    q: "Which listed new project is closest to possession?",
+    a: "Jaswanti Jewel in Kandivali West is closest, with possession from March 2027 as the developer's handover target and a MahaRERA possession date of December 2027. The other four projects on the list have no possession date published yet, and Blissful Living and Luxury Living will share theirs once they are registered.",
   },
   {
-    q: "How do I check a project's MahaRERA registration?",
-    a: "Ask us for the project's MahaRERA number and look it up on the MahaRERA website, maharera.maharashtra.gov.in. Where a project is not registered yet, its page says so, and we send details once it is.",
+    q: "What does registration awaited mean for a new project?",
+    a: "Registration awaited means the project does not yet have its MahaRERA number. Since 1 May 2017, a project of this size in Maharashtra must be registered before it is sold, so Blissful Living and Luxury Living are not open for booking. Register your interest and we send details once they are registered.",
+  },
+  {
+    q: "How are prices shown on the projects page?",
+    a: "Prices are rough from about figures, because the exact figure changes with the floor, the view and what is still available. Jaswanti Jewel's price is exact, from ₹2.92 Cr as of October 2026. Veena Celestia shows its base rate of ₹41,000++ per sq ft. Projects awaiting registration show no price.",
   },
 ];
 

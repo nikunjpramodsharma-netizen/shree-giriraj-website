@@ -203,31 +203,28 @@ Buying a flat and planning the kitchen with it? See flats for sale in [Borivali 
 ## Common questions
 
 **How much does a modular kitchen cost in Mumbai?**
-A modular kitchen in Mumbai costs about ₹2.5 lakh to ₹5 lakh for most apartments, on Design Cafe's March 2026 guide. Its bands run from ₹1.2 lakh for a low cost kitchen to ₹6 lakh and above for a fully modular one. GST at 18 percent is extra.
+A modular kitchen in Mumbai costs ₹2.5 lakh to ₹5 lakh for most apartment kitchens, on Design Cafe's March 2026 guide. Its bands run from ₹1.2 lakh for a low cost kitchen to ₹6 lakh and above for a fully modular one. GST at 18 percent comes on top.
 
 **What does a 10 by 10 kitchen cost?**
-No Mumbai guide we read prices a 10 by 10 kitchen directly. Livspace prices a kitchen of 60 to 80 sq ft at ₹3.5 lakh to ₹5 lakh before GST. HomeLane's April 2025 guide put a 10 ft by 8 ft L shaped kitchen at around ₹1.98 lakh. Price your own wall runs to compare quotes.
+No Mumbai guide we read prices a 10 by 10 kitchen directly. Livspace's January 2026 guide prices a kitchen of 60 to 80 sq ft at ₹3.5 lakh to ₹5 lakh before GST, while HomeLane's April 2025 guide put a 10 ft by 8 ft L shaped kitchen at around ₹1.98 lakh with basic accessories. The gap is the scope, so price each wall run the same way.
 
 **How much should I budget for a modular kitchen?**
-Plan ₹2.5 lakh to ₹5 lakh plus 18 percent GST for a typical Mumbai apartment kitchen. Add hardware at ₹25,000 to ₹80,000 if the quote leaves it out. Standard module sizes can cut the cost by 15 to 25 percent, Design Cafe says.
+Budget ₹2.5 lakh to ₹5 lakh plus 18 percent GST for a typical Mumbai apartment kitchen, on Design Cafe's guide. Hardware and accessories add ₹25,000 to ₹80,000, and appliance integration adds ₹25,000 to ₹70,000, before the appliances themselves. Standard module sizes and smart planning can cut the cost by 15 to 25 percent.
 
-**Which kitchen layout costs the least?**
-A straight kitchen costs the least. Design Cafe puts it at ₹1.8 lakh to ₹3 lakh, against ₹2.5 lakh to ₹4.5 lakh for an L shaped one.
+**Which kitchen layout costs the least in Mumbai?**
+A straight kitchen costs the least, at ₹1.8 lakh to ₹3 lakh on Design Cafe's March 2026 guide. An L shaped kitchen runs ₹2.5 lakh to ₹4.5 lakh, a parallel one ₹3 lakh to ₹5 lakh, and an open kitchen costs the most at ₹3.5 lakh to ₹6 lakh. Livspace calls a single galley, a straight run, often the most budget friendly.
 
-**What does a kitchen renovation cost in Mumbai?**
-Design Cafe's March 2026 guide gives minor upgrades from ₹1.5 lakh and a full renovation from ₹3 lakh. Civil work such as tiling and plumbing is usually priced separately.
+**How much does a kitchen renovation cost in Mumbai?**
+A kitchen renovation in Mumbai starts from ₹1.5 lakh for minor upgrades and from ₹3 lakh for a full one, on Design Cafe's March 2026 guide. Tiling, plumbing points and wiring sit outside most modular prices. Livspace's 2 BHK breakup starts basic civil work, including kitchen tiling and the counter, at ₹25,000.
 
 **Is GST extra on a modular kitchen?**
-Usually, yes. Design Cafe lists 18 percent GST on modular components as an extra cost, and Livspace's Mumbai figures exclude it. Ask each designer whether it is in the price.
+Yes, in most quotes. Design Cafe lists 18 percent GST on modular components among the costs homeowners overlook, and Livspace's Mumbai figures exclude it. With GST a straight kitchen becomes ₹2.12 lakh to ₹3.54 lakh, and an L shaped one ₹2.95 lakh to ₹5.31 lakh. Ask each designer whether GST is in the price.
 
 **What is not included in a modular kitchen price?**
-The sink, hob, chimney and countertop are often outside the price, as Livspace's breakup states. Tiling, plumbing and appliances may be separate too.
+The sink, hob, chimney and countertop are often outside the kitchen figure, as Livspace's 2 BHK breakup states. Tiling, plumbing and appliances can be priced separately too. Ask for each quote to name the board, finish and hardware, and who supplies the countertop, sink, hob and chimney.
 
-**Is a modular kitchen worth the extra over a semi modular one?**
-A modular kitchen costs 20 to 30 percent more than a semi modular one, Design Cafe says. In return, Design Cafe's comparison says it installs faster than a semi modular kitchen.
-
-**Do I need society permission for a kitchen?**
-Yes, in writing from the committee before work starts, under the model bye laws. Our [interior designer guide](/blog/choosing-an-interior-designer-in-borivali) explains what the society asks for.
+**How much do kitchen materials add to the price?**
+The cabinet body, shutter finish and countertop set most of the price. Livspace's January 2026 Mumbai guide gives BWP plywood at ₹120 to ₹175 a sq ft, HDHMR board at ₹90 to ₹120, a laminate finish at ₹1,800 to ₹2,500 a sheet and acrylic at ₹6,000 to ₹9,000. Design Cafe prices granite at ₹250 to ₹450 a sq ft and quartz at ₹600 to ₹1,200.
 
 ---
 

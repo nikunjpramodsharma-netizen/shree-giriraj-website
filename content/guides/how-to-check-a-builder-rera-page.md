@@ -142,26 +142,26 @@ It also does not tell you what the flat is worth. Our guide to [new projects in 
 
 ## Common questions
 
-**How do I check RERA registration of a project in Maharashtra?**
-Search the project name, the promoter's name or the registration number at maharera.maharashtra.gov.in, under registered projects. The project page shows the promoter, approvals, completion date and quarterly progress. The number should match the one on the advertisement.
+**How do I check if a project is RERA registered?**
+Search the project name, the promoter's name or the registration number at maharera.maharashtra.gov.in, under registered projects. A project number begins with P. Open the project page, check that its name and address match the advertisement, and confirm that the number on the brochure is the same one, which section 11(2) of RERA requires on every advertisement.
+
+**What does the MahaRERA project page show?**
+The project page shows the promoter, the declared completion date and any extensions, the approvals and commencement certificate, the quarterly progress, flats booked against the total, cases and complaints, the project bank account and the promoter's other projects. Section 11 makes the promoter update it every quarter, so read the last two or three updates.
 
 **Can I book if a project says "RERA registration applied for"?**
-No, a project cannot be booked until its MahaRERA number is issued. Section 3 of RERA bars advertising, booking or selling before registration. You can register your interest and book once the number is on the website.
+No, a project cannot be booked until its MahaRERA number is issued. Section 3 of RERA bars advertising, booking or selling before registration, so a project that says registration is applied for is not yet bookable. You can register your interest and book once the number is on the MahaRERA website.
 
 **Do small projects need RERA registration?**
-Small projects are exempt from registration under section 3(2)(a) of RERA. That means up to 500 square metres of land, or up to eight flats across all phases. Anything larger must be registered with MahaRERA before it is advertised.
+Small projects are exempt from registration under section 3(2)(a) of RERA, meaning up to 500 square metres of land or up to eight flats across all phases. Anything larger must be registered with MahaRERA before it is advertised, so a larger project with no number cannot be booked yet.
 
 **What is the 70 percent rule in RERA?**
-The 70 percent rule means a promoter keeps 70 percent of buyers' money in a separate account for that project. Section 4(2)(l)(D) sets it, and the money may be used only for that project's land and construction.
+The 70 percent rule means a promoter keeps 70 percent of buyers' money in a separate account for that project. Section 4(2)(l)(D) of RERA sets it, and the money may be used only for that project's land and construction. Your demand letters should give that account's details, and the project page lists it.
 
 **How long can a completion date be extended?**
-MahaRERA can extend a project's registration for force majeure, in aggregate up to one year, under section 6 of RERA. Force majeure means events such as a flood, fire or earthquake. The project page shows every extension granted.
-
-**What can I do if possession is late?**
-Under section 18 of RERA, a buyer can withdraw and get the money back with interest. Or the buyer can stay and receive interest for each month of delay. The date that counts is the one in your registered agreement for sale. A complaint can be filed with MahaRERA online.
+MahaRERA can extend a project's registration for force majeure by up to one year in aggregate, under section 6 of RERA. Force majeure means events such as a flood, fire or earthquake. The project page shows every extension granted, so compare the completion date there with the one in your agreement for sale.
 
 **What does a RERA number prove?**
-A RERA number proves the project is registered and its promoter has filed what the law requires. The filings are what you read for the full picture. Pair them with the title report and the society's papers before you book.
+A RERA number proves only that the project is registered and its promoter has filed what the law requires. It does not prove the title, the society's vacating or the lender's consent to sell. Pair the filings with the title report and the society's papers before you book.
 
 ---
 

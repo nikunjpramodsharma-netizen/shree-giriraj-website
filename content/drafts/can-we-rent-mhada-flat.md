@@ -171,32 +171,26 @@ Without it, the occupation is unauthorised under the Regulations, and the Board 
 
 ## Common questions
 
-**Is a MHADA NOC needed to rent out a flat?**
-Yes. The NOC for rent is a notified Right to Public Services item delivered by the MHADA Mumbai Board. Apply through Aaple Sarkar or the Estate Manager's office.
+**Can I rent out a MHADA flat?**
+Yes, once the MHADA Mumbai Board has issued its NOC for rent. On the Aaple Sarkar portal it is listed as the no objection certificate for letting a flat, plot or commercial unit, a notified service under the Right to Public Services Act, 2015. Letting without it makes the occupation unauthorised under the 1981 Regulations, so apply first and let second.
 
 **How long does the MHADA NOC for rent take?**
-The notified time limit on the Aaple Sarkar portal is 8 days, with the Estate Manager as the designated officer. If it is delayed or refused without adequate reason, you can appeal to the Executive Engineer, then to the Chief Officer.
+The notified time limit on the Aaple Sarkar portal is 8 days from a complete application, with the Estate Manager as the designated officer. If it is delayed or refused without adequate reason, you can appeal to the Executive Engineer first and then to the Chief Officer. The NOC is quicker than sorting out an unauthorised tenancy later.
 
-**What happens if I rent a MHADA flat without NOC?**
-The occupation is unauthorised under the Regulations, which puts the allotment at risk. A leave and licence over the flat is also hard to enforce. The NOC is quicker than sorting that out later.
+**What documents do I need for the MHADA NOC for rent?**
+Keep the allotment letter, the latest rent or maintenance receipt from the Board, the society's no objection where a society exists, identity proof for the allottee and the tenant's details ready. The portal publishes no separate checklist or fee, so confirm both at the Estate Manager's office before you submit.
 
-**Does the leave and licence still need registering?**
-Yes. Section 55 of the Maharashtra Rent Control Act applies to a MHADA flat as it does to any other. The NOC and the registered agreement are two separate things, and you need both.
-
-**Can an heir rent out the flat before the transfer is done?**
-Not in their own name. The Board issues the NOC to the allottee on its record. If the allottee has died, the transfer to the heir under the Regulations comes first.
-
-**Is it legal to rent a MHADA flat?**
-Yes, renting a MHADA flat is legal once the Mumbai Board has issued its NOC for rent. Letting it without the NOC makes the occupation unauthorised under the 1981 Regulations, so apply first and let second.
-
-**Can I apply for the MHADA NOC for rent online?**
-Yes, you can apply for the NOC for rent online on the Government of Maharashtra's Aaple Sarkar portal. It is service 5030 of the MHADA Mumbai Board. You can also file it at the Estate Manager's office for your colony.
+**What happens if I rent a MHADA flat without an NOC?**
+The occupation is unauthorised under the Regulations, which puts the allotment at risk and has the Board with power to act. Societies, neighbours and the Board can all check, and the Board does when a complaint lands. A leave and licence over the flat is also harder to enforce if the licensee stops paying.
 
 **Can I rent out a MHADA lottery flat?**
-Yes, a lottery flat can be let once you hold possession and the Board's NOC for rent. Read your allotment letter first, because its conditions apply to the flat and the Estate Manager checks them.
+Yes, a lottery flat can be let once you hold possession and the Board's NOC for rent. Read your allotment letter first, because its conditions apply to the flat and the Estate Manager checks that you are the allottee and the flat is the right one.
 
-**How much deposit can I ask a tenant for?**
-Two to three months of rent is the usual deposit in newer societies in Mumbai's western suburbs, and some older buildings ask for more. Write the amount and the refund terms into the registered leave and licence agreement.
+**Can an heir rent out a MHADA flat before the transfer is done?**
+No, not in their own name. The Board issues the NOC only in the name of the person on its record, so if the allottee has died, the transfer of the tenancy to the heir under the Regulations comes first. Only then can the heir apply for the NOC for rent.
+
+**What should a MHADA leave and licence agreement say?**
+It should state that it is a licence and does not transfer any interest in the tenement, because the 1981 Regulations are about transfers. It should also keep its term inside the NOC period, as a licence running past its NOC has no permission for the extra months. Under section 55 of the Maharashtra Rent Control Act, 1999 the licensor must register it.
 
 ---
 

@@ -193,28 +193,28 @@ For new launches, see [new projects in Borivali West and Kandivali West](/guides
 ## Common questions
 
 **Is it better to buy under construction or ready to move?**
-Buy ready if you need the flat this year, want no GST and want to see what you buy. Buy under construction if you want a new building, your money arrives in stages and you have somewhere to live meanwhile. Either way, the project's RERA file or the society's papers must stand up.
+It depends on your timeline. Buy ready if you need the flat this year, want no GST and want to see what you buy. Buy under construction if you want a new building, your money arrives in stages and you have somewhere to live meanwhile. Either way, the project's MahaRERA page or the society's papers must stand up.
 
 **What does "ready to move" mean?**
-A ready to move flat is one in a completed building, usually with its occupancy certificate, so you take the keys at registration. You can inspect the actual flat before you pay, and no GST applies when the whole price is paid after completion.
-
-**Is GST charged on a ready to move flat?**
-No GST is charged on a ready to move flat when the whole price is paid after the completion certificate or first occupation. An under construction flat pays 5 percent, or 1 percent for affordable housing. Stamp duty and registration apply to both.
+A ready to move flat is one in a completed building, usually with its occupancy certificate, so you take the keys at registration. You can inspect the actual flat, its light and water pressure, before you pay, and rent or your own move in starts the month you register. You pay the full price at registration.
 
 **Is under construction cheaper in Borivali and Kandivali?**
-Not on average. Square Yards put Borivali West's under construction homes at 32,650 rupees a square foot in September 2026, against 27,350 for ready ones. In Kandivali West in October 2026 it was 27,700 against 24,400.
+No, not on average, because new launches are newer stock with newer amenities. Square Yards put Borivali West's under construction homes at 32,650 rupees a square foot in September 2026, against 27,350 for ready ones. In Kandivali West in October 2026 it was 27,700 against 24,400. Compare the same project at two stages.
 
 **What happens if a builder delays possession?**
-Under section 18 of RERA you may withdraw and recover what you paid with interest, or stay and receive interest for each month of delay. The date that counts is the one in your registered agreement for sale, so read that clause before you sign.
+Under section 18 of RERA you may withdraw and recover what you paid with interest, or stay and receive interest for every month of delay. The date that counts is the one in your registered agreement for sale, so read the possession and delay clause before you sign. The MahaRERA page shows the completion date and quarterly progress.
 
 **Can I get a home loan on an under construction flat?**
-Yes, banks lend on under construction flats and release the loan in stages against construction and the promoter's demand letters. Most want the project on their approved list. Interest is payable from the first release. Our [home loan EMI calculator](/tools/home-loan-emi-calculator) shows the monthly figure.
-
-**Does the floor matter more in a new tower?**
-In a tall tower the floor band moves the price more than a small difference in carpet area does. The view from the sample flat is rarely the view from yours, so we show you what your floor looks onto before you book.
+Yes, banks lend on under construction flats and release the loan in stages against construction and the promoter's demand letters. Most want the project on their approved list, and interest is payable from the first release. Our [home loan EMI calculator](/tools/home-loan-emi-calculator) shows the monthly figure.
 
 **Who fixes defects in a new flat?**
-The promoter fixes structural and workmanship defects notified within five years of possession, at no charge, within thirty days. That is section 14(3) of RERA. Report a defect in writing and keep a copy.
+The promoter fixes structural and workmanship defects notified within five years of possession, at no charge, within thirty days. That is section 14(3) of RERA. Report a defect in writing and keep a copy, so the five year window is easy to prove.
+
+**What should I check before buying an under construction flat?**
+Check the MahaRERA number and everything on its page, the possession date in the agreement for sale with the delay clause beside it, and the payment plan against construction stages. Also check the floor and what it actually looks onto, and the promoter's record of finishing. Seventy percent of buyers' payments are ring fenced under section 4(2)(l)(D).
+
+**What should I check before buying a ready to move flat?**
+Check the occupancy certificate, the municipal proof that the building is fit to live in, then the title chain and the share certificate. Read the society's dues and no objection letter, the conveyance position and the redevelopment stage. Measure the carpet area rather than accepting the quoted figure, and work out stamp duty and registration in rupees before you commit.
 
 ---
 

@@ -53,28 +53,24 @@ const HUB_ANSWER =
 
 const HUB_FAQS: { q: string; a: string }[] = [
   {
-    q: "Do you charge for the first conversation?",
-    a: "No. The first conversation is free, and usually happens the same day. Brokerage is agreed in writing before we start. On a rental there is nothing to pay until your tenancy completes.",
+    q: "How does Shree Giriraj Real Estate charge for its services?",
+    a: "Brokerage is agreed in writing before Shree Giriraj Real Estate starts work, so nothing is decided afterwards. The first conversation is free and usually happens the same day. On a rental, a tenant pays nothing until the tenancy completes. Interior work is quoted in an itemised estimate before it begins.",
   },
   {
-    q: "Which areas do you cover?",
-    a: "Borivali, Kandivali and Malad, on both the west and east sides, with Dahisar and Goregaon now and then. MHADA paperwork we handle anywhere in Mumbai, because every Mumbai Board file goes to the same office in Bandra East.",
+    q: "How soon does Shree Giriraj reply to an enquiry?",
+    a: "Shree Giriraj Real Estate usually replies the same day. Send your budget and area on WhatsApp to 93249 74133, and the reply lists options that fit. The office is open 9 am to 9 pm, all seven days, so a message sent in those hours is seen the same day.",
   },
   {
-    q: "How quickly will I hear back?",
-    a: "Usually the same day. Send your budget and area on WhatsApp to 93249 74133, and we reply with options that fit. The office is open 9 am to 9 pm, all seven days.",
+    q: "Can I pay for property advice without buying or selling?",
+    a: "Yes. Shree Giriraj Real Estate offers a one hour property consultation at a basic rate of 5,000 rupees, waived when it is handling your deal. We talk the matter through first, free, and if it needs a session we connect you to the right person. It is not legal representation, a bank valuation or tax advice.",
   },
   {
-    q: "Is Shree Giriraj registered with MahaRERA?",
-    a: `Yes, registration ${site.rera}. You can check it free on the MahaRERA portal. We have worked in real estate since ${site.established}, and from our Chikoowadi office since ${site.officeSince}.`,
+    q: "Which service do I need to buy, sell, rent or let a flat?",
+    a: "Buying or selling a resale flat is the resale flats service, the main business. Renting a flat or letting yours is the rentals service. A flat in a project still being built is new project bookings. Shops, offices and plots, MHADA paperwork, interiors and investment advice each have their own page.",
   },
   {
-    q: "Do you help people sell a flat, not just buy one?",
-    a: "Yes. Send the building, floor and size on WhatsApp, and we reply with a free, fair listing price, usually the same day. Then we prepare the papers buyers ask for, bring buyers we have already met and stay with the sale through registration.",
-  },
-  {
-    q: "Can I pay for advice on a property matter without buying or selling?",
-    a: "Yes. We talk it through first, free, and if it needs a session we connect you to the right person. The basic rate is 5,000 rupees for a one hour property consultation, waived when we are handling your deal. It is not legal representation, a bank valuation or tax advice.",
+    q: "What does Shree Giriraj do after I choose a flat?",
+    a: "Shree Giriraj Real Estate stays with the deal through registration. That covers negotiation, the agreement, the stamp duty and registration steps, and the society's papers. For a rental it covers the registered leave and licence agreement. The same person who answered your first message handles the file.",
   },
 ];
 

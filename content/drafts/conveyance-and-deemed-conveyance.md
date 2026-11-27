@@ -155,28 +155,28 @@ Read about [corpus fund and rent during redevelopment](/blog/redevelopment-boriv
 ## Common questions
 
 **What is the difference between conveyance deed and deemed conveyance?**
-A conveyance deed is signed by the developer to transfer the land and building to the society. Deemed conveyance is the same transfer ordered by the District Deputy Registrar when the developer has not signed.
+A conveyance deed is signed by the developer to transfer the land and building to the society. Deemed conveyance is the same transfer ordered by the District Deputy Registrar when the developer will not sign. Either way the society ends up with title to the land and building. A sale deed is different, as it transfers a flat to a buyer.
 
 **Can I sell my flat if the society has no conveyance?**
-Yes. You own your flat whether or not the society holds the land. A buyer's lawyer will ask about the conveyance position, so have the answer ready.
+Yes, you can sell your flat even if the society has not got conveyance, because you own the flat whether or not the society holds the land. A buyer's lawyer will ask about the conveyance position, so have the answer ready, along with the society NOC for the sale.
 
-**What happens if a society never gets conveyance?**
-It stays dependent on the developer for anything that needs the landowner's consent, and it cannot redevelop on its own terms. The members still own their flats throughout. The shared asset, the land, stays out of reach.
-
-**Who is the competent authority for deemed conveyance?**
-The District Deputy Registrar of Co operative Societies for the district, appointed under the Maharashtra Ownership Flats Act. The society applies there and the promoter is given a hearing. The registrar has to decide within six months. That office's certificate lets the sub registrar register the conveyance without the developer's signature.
+**Who decides deemed conveyance in Maharashtra?**
+The District Deputy Registrar of Co operative Societies decides it, acting as the competent authority under the Maharashtra Ownership Flats Act. The society or its members apply to that office in writing. The registrar's order lets the sub registrar register the conveyance without any signature from the developer.
 
 **How long does deemed conveyance take?**
-The proceedings are to be completed within six months. Collecting every member's registered agreement usually takes longer than the proceedings.
+Deemed conveyance proceedings are to be completed within six months. Gathering every member's registered agreement for sale usually takes longer than the hearing itself, so a society should start there. Much of the process can now be done online once the society holds its documents.
 
-**Does conveyance affect redevelopment?**
-Yes, a great deal. It is the difference between a society negotiating as the owner and one negotiating as a dependant.
+**What documents does a society need for deemed conveyance?**
+The society applies on Form VII under the MOFA rules, with a court fee stamp of 2,000 rupees. It encloses true copies of every member's registered agreement for sale and the society's registration certificate, and the occupation certificate where there is one.
+
+**How long does a developer have to convey the land?**
+Where no other period is agreed, a developer must convey within four months of the society's registration, under section 11 of MOFA read with rule 9 of the 1964 rules. Many Mumbai societies are decades past that date and have never asked, and deemed conveyance exists for exactly these societies.
 
 **Can a RERA registered project use deemed conveyance?**
-Yes. From 31 December 2025 the route is open to RERA registered projects too, under a new section 11A added to the Maharashtra Ownership Flats Act.
+Yes. From 31 December 2025 the deemed conveyance route is open to RERA registered projects too, under a new section 11A added to the Maharashtra Ownership Flats Act. In February 2026 the Bombay High Court also refused to enforce a clause that postponed conveyance to some future phase.
 
-**What does a society need to apply?**
-Form VII under the MOFA rules, with a court fee stamp of 2,000 rupees. Enclose true copies of every member's registered agreement for sale and the society's registration certificate. Add the occupation certificate where there is one.
+**Why does conveyance matter for redevelopment?**
+A society that owns its land can redevelop on its own terms, while one without conveyance depends on the developer for anything that needs the landowner's consent. Until conveyance, unused FSI and any TDR loaded onto the plot stay with the developer. The members still own their flats throughout.
 
 ---
 

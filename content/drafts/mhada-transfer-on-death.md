@@ -143,36 +143,25 @@ A nomination with the society is not a substitute. It tells the society who to d
 ## Common questions
 
 **Who can inherit a MHADA flat?**
-The heirs listed in section 24 of the Act are:
+Tenancy rights in a MHADA flat pass on death to the legal heirs listed in section 24 of the Act: the husband or wife, an unmarried son or daughter, a married son and his family, a widowed daughter and her unmarried children, and the father and mother. The list is narrower than ordinary succession, so a married daughter is not on it in her own right, and a brother or nephew is not on it at all.
 
-- The spouse
-- An unmarried son or daughter
-- A married son and his family
-- A widowed daughter and her unmarried children
-- The parents
+**Is a heirship certificate needed for a MHADA transfer after death?**
+Yes, the Mumbai Board's document list asks for a heirship certificate from the competent authority, alongside the original death certificate. Its Form 1 checklist accepts a registered will with the death certificate instead, and uses the court's heirship certificate where there is no registered will. Ask the Estate Manager which your file needs, and start it first, because it takes the longest.
 
-Anyone outside that list should take advice before applying.
+**Are transfer charges payable on a MHADA transfer to an heir?**
+The Board's published schedule has no exemption for heirs, so the standard transfer charges apply on its face: 45 rupees a sq ft for LIG, 55 for MIG and 60 for HIG, capped at 15,000, 25,000 and 35,000 rupees. The list does not say whether a reduced charge applies to an heir, so confirm the figure for your scheme at the Estate Manager's office before you pay.
 
-**Is a heirship certificate needed for MHADA transfer?**
-Yes. The Mumbai Board's document list asks for a heirship certificate from the competent authority, alongside the original death certificate. Start it first, because it takes the longest.
-
-**Are transfer charges payable on a transfer to an heir?**
-The published schedule applies to transfer of tenancy rights generally and does not exempt heirs on its face. Confirm the charge for your scheme at the Estate Manager's office.
-
-**Can the heir sell the flat straight after the transfer?**
-Selling is a separate application with its own conditions. It needs the Board's and society's permission, the buyer's income group to fit, and five years from allotment. Read [can we sell a MHADA flat](/blog/can-we-sell-mhada-flat) before pricing it. A buyer should also read [how to buy a MHADA flat in resale](/blog/how-to-buy-mhada-flat-in-resale). The Board's other permissions are listed in [MHADA NOC online](/blog/mhada-noc-online).
-
-**What if the family was already living in the flat?**
-Living there does not change the record. Until the transfer is granted, the Board's allottee is the person who has died. The family should apply rather than wait.
+**What is the MHADA transfer procedure in case of death?**
+The transfer after a death runs in six steps: get the death certificate, establish the heir by a registered will or heirship certificate, collect the other heirs' release deeds, and get the society's NOC. Then clear the dues and pay the transfer charge, and file Form 1 with the Estate Manager within fifteen days of the form's issue. The Board has 23 office working days to decide.
 
 **How long does a MHADA transfer after death take?**
-MHADA's notified time limit for a transfer of tenement is 23 office working days from a complete file. That limit is in its Right to Public Services notification of 13 July 2015. The court's heirship certificate runs on its own timeline, so start it first.
+The Mumbai Board has 23 office working days from a complete file, under MHADA's Right to Public Services notification of 13 July 2015. The court's heirship certificate runs on its own timeline before that, so it is the first paper to start. Gathering the other heirs' registered release deeds early also keeps the file moving.
 
-**Can a registered will be used instead of a heirship certificate?**
-Yes, the Mumbai Board's Form 1 checklist accepts a registered will with the death certificate. Where there is no registered will, the court's heirship certificate takes its place. The Board's separate document list names the heirship certificate, so ask the Estate Manager which your file needs.
+**Can the heir sell the MHADA flat straight after the transfer?**
+No, not straight away. Selling is a separate application, and it needs the Board's and the society's permission, a buyer whose income group fits the scheme, and five years from allotment. Until the transfer is granted, the Board's record still shows the deceased as allottee, so the flat cannot be sold, let or mortgaged in anyone else's name.
 
 **Does the society nominee get the MHADA flat?**
-No, a society nomination does not make the nominee the Board's allottee. It tells the society whom to deal with. The Board transfers the tenancy only to a legal heir on the section 24 list, through Form 1.
+No, a society nomination does not make the nominee the Board's allottee. It tells the society whom to deal with, and it does not decide inheritance between heirs. The Board transfers the tenancy only to a legal heir on the section 24 list, through Form 1.
 
 ---
 

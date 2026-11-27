@@ -19,35 +19,31 @@ export const TOOL_AUDIENCE: Record<string, string> = {
 
 export const TOOLS_HUB_FAQS: { q: string; a: string }[] = [
   {
-    q: "How is stamp duty calculated in Mumbai?",
-    a: "As of November 2026, stamp duty in Mumbai is 6 percent for a male buyer and 5 percent for a woman buying in her sole name, both including the 1 percent metro cess. It is charged on the agreement value or the ready reckoner value, whichever is higher. Registration is 1 percent, capped at 30,000 rupees. The stamp duty calculator works it out for your flat.",
+    q: "What do Shree Giriraj's free property calculators cover?",
+    a: "The numbers around buying, owning, renting and selling a flat in Mumbai: stamp duty, rent agreement costs, carpet area, property tax, rental yield, home loan EMI, capital gains, HRA, a flat valuation and an interior scope. Each calculator page says what it covers and what it leaves out.",
   },
   {
-    q: "How do I calculate carpet area from super built up area?",
-    a: "Divide the super built up area by one plus the loading. A 1,400 sq ft flat at 40 percent loading has 1,000 sq ft of carpet. The carpet area calculator also converts carpet to built up and super built up, and shows the real rate per carpet foot.",
+    q: "Are the Shree Giriraj calculators free?",
+    a: "Yes. All ten calculators are free, with no signup and no email. Nothing sits behind a form, and for some of them you can copy a link to your result. Sharing a result is optional, and the numbers you enter are all that is asked for.",
   },
   {
-    q: "How much EMI is there on a 50 lakh home loan?",
-    a: "At 8.5 percent, the EMI on a 50 lakh rupee loan is about 43,400 rupees a month over 20 years, 49,200 over 15 years and 40,300 over 25 years. The rate is an illustration, so enter your bank's rate in the home loan EMI calculator. It also shows the cash you need on top of the loan.",
+    q: "Can Shree Giriraj check a calculator result for me?",
+    a: "Yes. Tap the WhatsApp button under any result and your inputs go into the message. We reply the same day, free and with no obligation. For tax questions, a chartered accountant should confirm the final figure, because the calculators are estimates for planning.",
   },
   {
-    q: "Is there BMC property tax on a flat of 500 sq ft?",
-    a: "No. A home with a carpet area of 500 sq ft or less has been exempt from BMC property tax since 1 January 2022. For a larger flat, the BMC property tax calculator works out the tax on MCGM's own formula.",
+    q: "Which calculator should I use first when buying a flat?",
+    a: "Start with the stamp duty calculator for the duty and registration cash, then the carpet area calculator to compare flats on the rate per carpet foot, then the home loan EMI calculator for the monthly EMI and the cash needed on the day. The BMC property tax calculator checks the yearly tax once you own it.",
   },
   {
-    q: "How much does it cost to register a rent agreement in Mumbai?",
-    a: "Stamp duty on a leave and licence agreement is 0.25 percent of the rent for the term plus deposit interest, with a minimum of 100 rupees. Registration is 1,000 rupees in an urban area, plus a 300 rupee handling charge. The rent agreement calculator adds it up.",
+    q: "Which calculator helps a landlord or a tenant?",
+    a: "The rent agreement stamp duty calculator adds up duty, registration and the handling charge for a Mumbai rent agreement. Tenants claiming house rent allowance can use the HRA calculator and rent receipt generator. Landlords weighing a flat as an investment can use the rental yield calculator for gross and net yield.",
   },
   {
-    q: "What do these calculators cover?",
-    a: "The numbers around buying, owning, renting and selling a flat in Mumbai: stamp duty, rent agreement costs, carpet area, property tax, rental yield, home loan EMI, capital gains, HRA and an interior scope. Each page says what it covers and what it leaves out.",
+    q: "Which calculators should an owner use before selling a flat?",
+    a: "Before selling, use the property valuation calculator to see the asking range for your pocket, and the capital gains calculator to see the tax on a long term gain. The BMC property tax calculator checks whether the 500 sq ft exemption applies, because unpaid property tax stays with the flat.",
   },
   {
-    q: "Are the calculators free?",
-    a: "Yes. They are free, with no signup and no email. Nothing sits behind a form, and you can copy the link to a result for some of them.",
-  },
-  {
-    q: "How do I get a figure checked?",
-    a: "Tap the WhatsApp button under any result and your inputs go into the message. We reply the same day, free and with no obligation. For tax questions, a chartered accountant should confirm the final figure.",
+    q: "Are the calculator results exact?",
+    a: "No. Every calculator gives an estimate for planning, not a quotation, a valuation or tax advice. Rates are dated on each page, and each page lists what the tool leaves out. The bill, the lender's offer or the figure on the IGR portal is the one that counts.",
   },
 ];

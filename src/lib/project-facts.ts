@@ -72,28 +72,28 @@ const WITH_CMS: Record<string, ProjectFacts> = {
     ],
     faqs: [
       {
-        q: "What sizes and configurations does The Landmark offer?",
-        a: "The 2 BHK homes are 686, 704 and 746 sq ft. The 2.5 BHK is 837 sq ft. The 3 BHK homes are 900, 950 and 1,181 sq ft.",
+        q: "What sizes does The Landmark in Borivali West offer?",
+        a: "The Landmark offers 2, 2.5 and 3 BHK homes of 686 to 1,181 sq ft. The 2 BHK homes are 686, 704 and 746 sq ft, the 2.5 BHK is 837 sq ft, and the 3 BHK homes are 900, 950 and 1,181 sq ft. Homes run from the 10th to the 40th floor.",
       },
       {
-        q: "How many towers and floors are there?",
-        a: "There are three towers of 40 storeys each on a 3 acre site. Homes run from the 10th to the 40th floor.",
+        q: "How many towers does The Landmark have?",
+        a: "The Landmark has three towers of 40 storeys each on a 3 acre site on S.V. Road, Borivali West, near Vijay Sales. Homes run from the 10th to the 40th floor, and the ground and first levels hold retail, with podium parking.",
       },
       {
         q: "What amenities does The Landmark have?",
-        a: "A 9th level amenity deck of 1,25,000 sq ft, podium parking, and retail on the ground and first levels.",
+        a: "The Landmark has an amenity deck of 1,25,000 sq ft on the 9th level of its three tower project in Borivali West. It also has podium parking, and retail on the ground and first levels, so shopping and parking sit within the same complex.",
       },
       {
-        q: "How close is The Landmark to Borivali station?",
-        a: "It is about three minutes from Borivali station and five minutes from the new Link Road metro, near Vijay Sales on S.V. Road.",
+        q: "How far is The Landmark from Borivali station?",
+        a: "The Landmark is about three minutes from Borivali station and five minutes from the new Link Road metro. It stands on a 3 acre site on S.V. Road, Borivali West, near Vijay Sales, so the train, the metro and the main road are all close.",
       },
       {
         q: "What does a home at The Landmark cost?",
-        a: "2 and 2.5 BHK homes start from about ₹2 Cr. 3 BHK homes start from about ₹3 Cr, and the largest 3 BHK from about ₹4 Cr. These are rough figures. Message us for the price sheet.",
+        a: "A home at The Landmark starts from about ₹2 Cr for a 2 or 2.5 BHK and from about ₹3 Cr for a 3 BHK, with the largest 3 BHK from about ₹4 Cr. These are rough figures. Message us for the price sheet.",
       },
       {
         q: "Is this the older Landmark building in Borivali West?",
-        a: "No. The Landmark on this page is a new project of three 40 storey towers on S.V. Road. If you want a flat in an older building called Landmark in Borivali West, send us its name and lane. We tell you what is for sale or rent there.",
+        a: "No. The Landmark on this page is a new project of three 40 storey towers on S.V. Road, Borivali West. An older building called Landmark in the same suburb is a resale flat, and the Borivali West flats for sale page lists what is available in older buildings.",
       },
       {
         q: "How does The Landmark compare with a resale flat nearby?",
@@ -122,28 +122,24 @@ const WITH_CMS: Record<string, ProjectFacts> = {
     ],
     faqs: [
       {
-        q: "Where is Veena Celestia?",
-        a: "On Chandavarkar Lane in Borivali West.",
+        q: "Where is Veena Celestia in Borivali West?",
+        a: "Veena Celestia is on Chandavarkar Lane in Borivali West, Mumbai. It is a new residential project and a new launch, with RERA registration in place and bookings open. The base rate is ₹41,000++ per sq ft, and the live price sheet, the RERA number and current availability are shared on request.",
       },
       {
         q: "Is Veena Celestia registered under RERA?",
-        a: "Yes. RERA registration is in place. Message us and we will share the RERA number.",
+        a: "Yes. Veena Celestia has RERA registration in place. Registration gives buyers a public record of the project with its promised completion date, and the developer must keep 70 percent of buyers' money in a separate account for that project, which is the protection behind it.",
       },
       {
         q: "What is the base rate at Veena Celestia?",
-        a: "The base rate is ₹41,000++ per sq ft. Message us for the live price sheet.",
+        a: "The base rate at Veena Celestia is ₹41,000++ per sq ft, so every 100 sq ft adds ₹41 lakh before the further charges the plus signs stand for. The live price sheet gives the all inclusive figure for each flat.",
       },
       {
-        q: "Are bookings open?",
-        a: "Yes. Bookings have started, which gives early buyers a choice of floor and configuration. Ask us for current availability.",
+        q: "Are bookings open at Veena Celestia?",
+        a: "Yes. Bookings at Veena Celestia have started, which gives early buyers a choice of floor and configuration. Availability changes, so check the current position before you plan a visit. The base rate is ₹41,000++ per sq ft, and the live price sheet gives the all inclusive figure for each flat.",
       },
       {
-        q: "How is the price worked out at Veena Celestia?",
-        a: "The price starts from the base rate of ₹41,000 per sq ft, so every 100 sq ft adds ₹41 lakh. The plus signs mean further charges sit on top. Ask us for the live price sheet, which gives the all inclusive figure for each flat.",
-      },
-      {
-        q: "Which other new projects are in Borivali West?",
-        a: "The Landmark on S.V. Road has 2, 2.5 and 3 BHK homes from about ₹2 Cr. Luxury Living in Punit Nagar is awaiting MahaRERA registration. Our projects page compares them side by side.",
+        q: "How does Veena Celestia compare with The Landmark?",
+        a: "Veena Celestia is priced on a base rate of ₹41,000++ per sq ft with RERA registration in place. The Landmark on S.V. Road offers 2, 2.5 and 3 BHK homes from about ₹2 Cr in three 40 storey towers. Our projects page compares both side by side.",
       },
     ],
   },
@@ -167,28 +163,24 @@ const WITH_CMS: Record<string, ProjectFacts> = {
     ],
     faqs: [
       {
-        q: "Where is Blissful Living?",
-        a: "On Ext. Mathuradas Road in Kandivali West.",
+        q: "Where is Blissful Living in Kandivali West?",
+        a: "Blissful Living is an upcoming residential project on Ext. Mathuradas Road in Kandivali West, Mumbai, and appears on this page as an upcoming project. MahaRERA registration is awaited, so details such as sizes, prices and possession follow once the project is registered, and the projects page compares it with the other new projects in Kandivali West.",
       },
       {
         q: "Is Blissful Living registered with MahaRERA?",
-        a: "MahaRERA registration awaited. Register your interest and we will send details once it is registered.",
+        a: "Not yet. MahaRERA registration for Blissful Living is awaited. Until it is registered the project carries no booking, price or base rate on this site. The details with the MahaRERA number follow once it is registered, and you can then check the number free on the MahaRERA website.",
       },
       {
-        q: "How do I register my interest?",
-        a: "Message us on WhatsApp with your name and the size you are looking for. We will send you details once the project is registered.",
+        q: "Can I book a flat at Blissful Living now?",
+        a: "No. Since 1 May 2017, a project of this size in Maharashtra must be registered with MahaRERA before it is sold, so Blissful Living cannot take bookings yet. Register your interest, and we send the details and the MahaRERA number once it is registered.",
       },
       {
-        q: "Is Blissful Living open for sale yet?",
-        a: "Not yet. Since 1 May 2017, a project of this size in Maharashtra must be registered with MahaRERA before it is sold. Register your interest, and we will send the details and the MahaRERA number once Blissful Living is registered.",
+        q: "What will MahaRERA registration give buyers at Blissful Living?",
+        a: "Registration will give buyers at Blissful Living a public record of the project with its promised completion date. The developer must keep 70 percent of buyers' money in a separate account for that project. Carpet area has one legal meaning. And for five years after possession, structural defects are the developer's to fix.",
       },
       {
-        q: "What does MahaRERA registration give a buyer?",
-        a: "A public record of the project with its promised completion date. The developer must keep 70 percent of buyers' money in a separate account for that project. Carpet area has one legal meaning. And for five years after possession, structural defects are the developer's to fix.",
-      },
-      {
-        q: "Which registered new projects are nearby?",
-        a: "In Kandivali West, Jaswanti Jewel off M.G. Road is registered, with 2, 3, 4 and 5 BHK homes from ₹2.92 Cr. Our projects page compares every new project in Kandivali West and Borivali West side by side.",
+        q: "Which registered project can I compare with Blissful Living in Kandivali West?",
+        a: "In Kandivali West, Jaswanti Jewel off M.G. Road is registered, with 2, 3, 4 and 5 BHK homes from ₹2.92 Cr as of October 2026. Our projects page compares every new project in Kandivali West and Borivali West side by side.",
       },
     ],
   },
@@ -212,28 +204,24 @@ const WITH_CMS: Record<string, ProjectFacts> = {
     ],
     faqs: [
       {
-        q: "Where is Luxury Living?",
-        a: "In Punit Nagar (Saibaba Nagar) in Borivali West.",
+        q: "Where is Luxury Living in Borivali West?",
+        a: "Luxury Living is an upcoming residential project in Punit Nagar, also called Saibaba Nagar, in Borivali West, Mumbai, and appears on this page as an upcoming project. MahaRERA registration is awaited, so details such as sizes, prices and possession follow once the project is registered, and the projects page compares it with the other new projects in Borivali West.",
       },
       {
         q: "Is Luxury Living registered with MahaRERA?",
-        a: "MahaRERA registration awaited. Register your interest and we will send details once it is registered.",
+        a: "Not yet. MahaRERA registration for Luxury Living is awaited. Until it is registered the project carries no booking, price or base rate on this site. The details with the MahaRERA number follow once it is registered, and you can then check the number free on the MahaRERA website.",
       },
       {
-        q: "How do I register my interest?",
-        a: "Message us on WhatsApp with your name and the size you are looking for. We will send you details once the project is registered.",
+        q: "Can I book a flat at Luxury Living now?",
+        a: "No. Since 1 May 2017, a project of this size in Maharashtra must be registered with MahaRERA before it is sold, so Luxury Living cannot take bookings yet. Register your interest, and we send the details and the MahaRERA number once it is registered.",
       },
       {
-        q: "Is Luxury Living open for sale yet?",
-        a: "Not yet. Since 1 May 2017, a project of this size in Maharashtra must be registered with MahaRERA before it is sold. Register your interest, and we will send the details and the MahaRERA number once Luxury Living is registered.",
+        q: "What will MahaRERA registration give buyers at Luxury Living?",
+        a: "Registration will give buyers at Luxury Living a public record of the project with its promised completion date. The developer must keep 70 percent of buyers' money in a separate account for that project. Carpet area has one legal meaning. And for five years after possession, structural defects are the developer's to fix.",
       },
       {
-        q: "What does MahaRERA registration give a buyer?",
-        a: "A public record of the project with its promised completion date. The developer must keep 70 percent of buyers' money in a separate account for that project. Carpet area has one legal meaning. And for five years after possession, structural defects are the developer's to fix.",
-      },
-      {
-        q: "Which new projects are nearby?",
-        a: "In Borivali West, Veena Celestia on Chandavarkar Lane is registered. The Landmark on S.V. Road has 2, 2.5 and 3 BHK homes from about ₹2 Cr. Our projects page compares them side by side.",
+        q: "Which projects can I compare with Luxury Living in Borivali West?",
+        a: "The Landmark on S.V. Road has 2, 2.5 and 3 BHK homes from about ₹2 Cr, and Veena Celestia on Chandavarkar Lane is registered, with a base rate of ₹41,000++ per sq ft. Luxury Living shares sizes and prices once it is registered.",
       },
     ],
   },

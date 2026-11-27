@@ -23,43 +23,31 @@ function spoken(phone: string): string {
 }
 
 /**
- * Four questions people ask before they visit. Every answer restates what
+ * Five questions people ask before they visit. Every answer restates what
  * the site already says: the address and the Garden Groove name (config and
  * this page), the hours (site.hours, owner confirmed 16 September 2026), the
  * free first conversation (About) and the WhatsApp number.
  */
 const CONTACT_FAQS: { q: string; a: string }[] = [
   {
-    q: "Where is the Shree Giriraj office?",
-    a: `${site.address}. The complex is also known locally as Garden Groove Shopping Centre, which is the same place. We have been at this address since ${site.officeSince}.`,
+    q: "What is the address of Shree Giriraj Real Estate in Borivali West?",
+    a: `Shree Giriraj Real Estate is at ${site.address}. The complex is also known locally as Garden Groove Shopping Centre, which is the same place. We have been at this address since January ${site.officeSince}.`,
   },
   {
-    q: "What are your opening hours?",
-    a: `${site.hours.label}, including Sundays. Visit, call or WhatsApp in those hours. A message sent after hours is answered first thing the next morning.`,
+    q: "Is the Shree Giriraj office open on Sundays?",
+    a: `Yes. Shree Giriraj Real Estate is open ${site.hours.label}, including Sundays. You can walk in during those hours without an appointment, at the office in Chikoowadi, Borivali West. A message sent after hours is answered first thing the next morning.`,
   },
   {
-    q: "Do you charge for a first conversation?",
-    a: "No. The first conversation is free, whether on WhatsApp, by phone or at the office. It usually happens the same day, and there is no obligation.",
+    q: "How do I reach Shree Giriraj Real Estate on WhatsApp?",
+    a: `Message ${spoken(site.phonePrimary)} on WhatsApp with what you need, the area and your budget. We reply with options that fit, usually the same day. You can also call ${spoken(site.phonePrimary)} or ${spoken(site.phoneSecondary)}, between 9 am and 9 pm. The first conversation is free, with no obligation.`,
   },
   {
-    q: "How do I reach you on WhatsApp?",
-    a: `Message ${spoken(site.phonePrimary)} on WhatsApp with what you need, the area and your budget. We reply with options that fit, usually the same day. You can also call ${spoken(site.phonePrimary)} or ${spoken(site.phoneSecondary)}.`,
+    q: "Is Garden Groove Shopping Centre the same as Clover Grove CHS?",
+    a: "Yes. Garden Groove Shopping Centre is the local name of the commercial complex within Clover Grove CHS in Chikoowadi, Borivali West. Shree Giriraj Real Estate is at Shop No 11 in that complex, so either name will get you to the door.",
   },
   {
-    q: "Can I get a price for my flat before I visit?",
-    a: "Yes. Send the building, floor and size on WhatsApp, and we reply with a free, fair listing price, usually the same day. If you then want to sell, we prepare the papers buyers ask for and bring buyers we have already met.",
-  },
-  {
-    q: "Which areas do you find flats in?",
-    a: "Borivali, Kandivali and Malad, on both the west and east sides, to buy, sell or rent. MHADA paperwork we handle anywhere in Mumbai, because every Mumbai Board file goes to the same office in Bandra East.",
-  },
-  {
-    q: "Is Shree Giriraj a registered real estate agency?",
-    a: `Yes. Shree Giriraj Real Estate holds MahaRERA registration ${site.rera}, which you can check free on the MahaRERA portal. The firm has worked in real estate since ${site.established} and from this office since ${site.officeSince}.`,
-  },
-  {
-    q: "Is there a cost to list my flat for sale or rent?",
-    a: "Nothing to start. The first conversation and the price opinion are free, and brokerage is agreed in writing before we begin. On a rental, there is nothing to pay until the tenancy completes.",
+    q: "Does Shree Giriraj Real Estate have more than one office?",
+    a: `No. Shree Giriraj Real Estate works from one address, Shop No 11, Clover Grove CHS, Chikoowadi, Borivali West, and has since ${site.officeSince}. Flats in Kandivali and Malad are shown from there too, and MHADA files for any Mumbai address go to the Board's office in Bandra East.`,
   },
 ];
 

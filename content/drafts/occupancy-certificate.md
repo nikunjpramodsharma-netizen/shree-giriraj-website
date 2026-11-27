@@ -168,29 +168,26 @@ Want a flat that already has its OC? See the ready flats on our pages for [Boriv
 
 ## Common questions
 
-**Can I move in without an occupancy certificate?**
-People do, but it does not make the occupation legal. Section 353A bars occupation until the BMC gives permission, or 21 days pass after the notice of completion without a refusal.
+**Is an occupancy certificate mandatory in Mumbai?**
+Yes, an occupancy certificate is mandatory in Mumbai. Section 353A of the Mumbai Municipal Corporation Act, 1888 bars anyone from occupying a new building until the BMC gives permission to occupy. In a RERA project, section 11(4)(b) also makes the builder obtain the certificate and hand it to buyers.
 
-**Which comes first, CC or OC?**
-The CC. In Mumbai it usually means the commencement certificate, issued before construction starts. The OC is issued at the end, after the BMC inspects the finished building.
+**Can I move into a flat without an occupancy certificate?**
+No, moving in without an occupancy certificate is not lawful in Mumbai. Section 353A bars occupation until the BMC gives permission, or until 21 days pass after the builder's notice of completion with no refusal. Until the certificate arrives, a building often runs on temporary water and power connections.
 
-**How long does it take to get an OC in Mumbai?**
-Section 353A asks the BMC to inspect within 7 days of the notice of completion and decide within 7 days after that. A refusal sends the builder back to correct the building first.
+**How long does the BMC take to issue an OC?**
+Section 353A asks the BMC to start its inspection within 7 days of the builder's notice of completion and to decide within 7 days after that. If no refusal comes, occupation is allowed after 21 days from the notice. A refusal sends the builder back to correct the building first.
 
-**Is the OC the same as a possession certificate?**
-No. A possession letter is the builder's handover of the keys. The occupancy certificate is the BMC's permission to live in the building.
+**Which comes first, the CC or the OC?**
+The CC comes first. In Mumbai the CC usually means the commencement certificate, the permission to start building, issued before work begins. The OC is the BMC's permission to occupy, issued at the end, after the builder sends the notice of completion and the BMC inspects the finished building.
 
-**Who applies for the occupancy certificate?**
-The developer, not the buyer. That is why it is best followed up while the developer is still waiting on your final payment.
+**Is an occupancy certificate the same as a possession letter?**
+No, they are different papers from different bodies. A possession letter is the builder's handover of the keys, while the occupancy certificate is the BMC's permission to live in the building. Waiting for the OC also keeps your final payment as a reason for the builder to finish the job.
 
-**Does a missing OC affect resale value?**
-Yes. Lenders are reluctant, so the buyer pool shrinks to people paying cash or accepting the gap. The price reflects that.
+**Does a missing OC affect my home loan and resale?**
+Yes, both. Lenders commonly hold back the final tranche of a home loan, often 10 to 20 percent, until the occupancy certificate is produced. A future buyer's lender will ask for it too, so a flat without an OC reaches a smaller pool of buyers and the price reflects that.
 
-**Is an occupancy certificate mandatory?**
-Yes. Section 353A of the Mumbai Municipal Corporation Act bars occupation without it. In a RERA project, section 11(4)(b) makes the developer obtain it and hand it to buyers.
-
-**How much of my home loan depends on the OC?**
-Lenders commonly hold back the final tranche until the occupancy certificate is produced. That is often 10 to 20 percent of the loan.
+**How do I check whether a building has an OC?**
+Ask the builder or the society secretary for a copy of the OC itself, not a letter about it, and match the building name, wing and floors to your flat. For a RERA project, the MahaRERA page lists the approvals taken and those still pending under section 11(1)(d) of the RERA Act.
 
 ---
 
