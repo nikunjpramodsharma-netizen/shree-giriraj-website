@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { NextResponse } from "next/server";
 import { site } from "@/lib/config";
 import { subjectFor, textFor, htmlFor, type Lead } from "@/lib/lead-email";
+import { isDisposableEmail, isValidPhone, sentTooFast } from "@/lib/lead-guard";
 
 export const runtime = "nodejs";
 // The health check must read the live environment, never a value frozen at build time.
@@ -117,9 +118,28 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: true });
   }
 
+  // Sent faster than a person can type: a bot. Same pretend success.
+  if (sentTooFast(body.elapsedMs)) {
+    return NextResponse.json({ ok: true });
+  }
+
   const name = clean(body.name, 120);
   const phone = clean(body.phone, 40);
   const email = clean(body.email, 160);
+
+  // Throwaway inbox services are never a buyer. Same pretend success.
+  if (isDisposableEmail(email)) {
+    return NextResponse.json({ ok: true });
+  }
+
+  // A phone that is not a number is refused out loud, so a person who
+  // mistyped can correct it. Bots put words here (24 November 2026).
+  if (phone && !isValidPhone(phone)) {
+    return NextResponse.json(
+      { error: "invalid_phone", message: "Please check the phone number." },
+      { status: 400 },
+    );
+  }
 
   // A name plus one way to reach them is the minimum that makes a lead useful.
   if (!name || (!phone && !email)) {

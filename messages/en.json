@@ -176,6 +176,7 @@
     "sending": "Sending...",
     "sendDetails": "Send my details",
     "validation": "Please add your name and either a phone number or an email.",
+    "phoneInvalid": "Please check the phone number. It should have at least 10 digits.",
     "failed": "Something went wrong. Please call {phone} or email {email}.",
     "unconfigured": "We could not save that just now. Please call {phone} or email {email} and we will pick it up straight away.",
     "privacy": "No spam, ever. We use your details only to answer this enquiry."

@@ -3,6 +3,7 @@
 import { track } from "@/lib/analytics";
 
 import { useEffect, useRef, useState } from "react";
+import { isValidPhone } from "@/lib/lead-guard";
 import { useTranslations } from "next-intl";
 import { site, waLink } from "@/lib/config";
 import { captureAttribution, getAttribution } from "@/lib/attribution";
@@ -78,9 +79,13 @@ export function ContactCTA({
   const [message, setMessage] = useState("");
   const [company, setCompany] = useState(""); // honeypot
 
+  // When the form appeared, so the server can drop sends too fast for a person.
+  const shownAt = useRef<number>(0);
+
   // First touch attribution has to be captured on arrival, not at submit.
   useEffect(() => {
     captureAttribution();
+    shownAt.current = Date.now();
   }, []);
 
   const intents = [
@@ -116,6 +121,12 @@ export function ContactCTA({
       return;
     }
 
+    if (phone.trim() && !isValidPhone(phone)) {
+      setError(t("phoneInvalid"));
+      track("form_field_error", { form_name: "lead_form", form_location: formLocation, field: "phone_format" });
+      return;
+    }
+
     setState("sending");
     try {
       const res = await fetch("/api/lead", {
@@ -132,6 +143,7 @@ export function ContactCTA({
           locale,
           formLocation,
           sourcePage: window.location.pathname,
+          elapsedMs: shownAt.current ? Date.now() - shownAt.current : undefined,
           ...getAttribution(),
         }),
       });
@@ -143,6 +155,11 @@ export function ContactCTA({
         return;
       }
       const data = await res.json().catch(() => ({}));
+      if (data?.error === "invalid_phone") {
+        setState("idle");
+        setError(t("phoneInvalid"));
+        return;
+      }
       setState(data?.error === "not_configured" ? "unconfigured" : "error");
       setReason(typeof data?.reason === "string" && data.reason ? data.reason : null);
       track("form_error", { form_name: "lead_form", form_location: formLocation, reason: String(data?.error ?? res.status) });
