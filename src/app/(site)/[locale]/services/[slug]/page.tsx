@@ -34,7 +34,11 @@ import { SERVICE_OTHER_SIDE } from "@/lib/post-offers";
 import { PostOffer } from "@/components/PostOffer";
 import { PageWhatsApp } from "@/components/PageWhatsApp";
 
-export const revalidate = 60;
+export const revalidate = 86400;
+// Only the pages listed by generateStaticParams exist. Anything else is an
+// instant 404 instead of a server render, so bots probing made up URLs cost
+// no compute (Vercel paused the site for CPU on 1 Dec 2026).
+export const dynamicParams = false;
 
 const SERVICE_SLUGS = [
   "resale-flats",

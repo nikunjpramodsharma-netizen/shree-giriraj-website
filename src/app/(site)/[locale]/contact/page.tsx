@@ -12,7 +12,7 @@ import { site } from "@/lib/config";
 import { OpenNow } from "@/components/OpenNow";
 import { ShopMap } from "@/components/motion/ShopMap";
 
-export const revalidate = 300;
+export const revalidate = 86400;
 
 const CONTACT_LOCALE = "en";
 

@@ -10,7 +10,7 @@ import { site } from "@/lib/config";
 import EnglishLink from "next/link";
 import { tr } from "@/lib/copy-i18n";
 
-export const revalidate = 60;
+export const revalidate = 86400;
 
 const SERVICES = [
   { slug: "resale-flats", key: "resale" },

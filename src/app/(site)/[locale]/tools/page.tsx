@@ -10,7 +10,7 @@ import { pageUrls } from "@/lib/seo";
 import { TOOLS } from "@/lib/tools";
 import { TOOL_AUDIENCE, TOOLS_HUB_FAQS } from "@/lib/tool-audience";
 
-export const revalidate = 300;
+export const revalidate = 86400;
 
 const TOOL_LOCALE = "en";
 

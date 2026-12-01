@@ -19,7 +19,7 @@ import { getRepoService, repoServiceLocales } from "@/lib/service-content";
 import { TOOL_SLUGS } from "@/lib/tools";
 import { getAllPosts, displayDate } from "@/lib/posts";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 type LocaleIndexRow = { slug: string; updatedAt: string; locales: Locale[] };
 

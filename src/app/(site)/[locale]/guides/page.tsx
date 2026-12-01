@@ -10,7 +10,7 @@ import { pageUrls } from "@/lib/seo";
 import { PILLARS } from "@/lib/pillars";
 import { getPublishedGuides } from "@/lib/guides";
 
-export const revalidate = 300;
+export const revalidate = 86400;
 
 const GUIDE_LOCALE = "en";
 

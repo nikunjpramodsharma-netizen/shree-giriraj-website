@@ -15,7 +15,7 @@ import { postVisual } from "@/lib/blog";
 import { BlogFilter } from "@/components/BlogFilter";
 import { getAllPosts, type Post as MdPost } from "@/lib/posts";
 
-export const revalidate = 60;
+export const revalidate = 86400;
 
 export async function generateMetadata({
   params,

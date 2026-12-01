@@ -30,7 +30,7 @@ import {
  * no hreflang cluster. Noindex and nofollow until the placeholders are gone.
  * The linking to do when it goes live is listed at the top of src/lib/invest.ts.
  */
-export const revalidate = 300;
+export const revalidate = 86400;
 
 const LOCALE = "en";
 

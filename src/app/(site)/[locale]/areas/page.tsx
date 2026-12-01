@@ -54,7 +54,7 @@ const COMPARE = [
   { slug: "malad", place: "Malad West", rate: "28,250 to 30,800", rateNote: "Square Yards, September to November 2026", oneBhk: "₹1.13 to ₹1.39 Cr", twoBhk: "₹1.98 to ₹2.16 Cr", rent: "₹42,000 to ₹65,000", rentNote: "Broker Network, July 2026" },
 ];
 
-export const revalidate = 300;
+export const revalidate = 86400;
 
 const AREA_LOCALE = "en";
 

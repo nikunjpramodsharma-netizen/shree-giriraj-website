@@ -23,7 +23,7 @@ import {
   JOURNEY,
 } from "@/lib/about";
 
-export const revalidate = 300;
+export const revalidate = 86400;
 
 const ABOUT_LOCALE = "en";
 

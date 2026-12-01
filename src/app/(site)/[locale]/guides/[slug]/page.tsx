@@ -25,7 +25,11 @@ import { postVisual } from "@/lib/blog";
 import { articleDates } from "@/lib/published-dates";
 import { AUTHOR } from "@/lib/author";
 
-export const revalidate = 300;
+export const revalidate = 86400;
+// Only the pages listed by generateStaticParams exist. Anything else is an
+// instant 404 instead of a server render, so bots probing made up URLs cost
+// no compute (Vercel paused the site for CPU on 1 Dec 2026).
+export const dynamicParams = false;
 
 /** Guides are English only, so this is the only locale that gets routes. */
 const GUIDE_LOCALE = "en";

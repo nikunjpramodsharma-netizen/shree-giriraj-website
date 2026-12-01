@@ -26,7 +26,7 @@ const ENGLISH_ONLY_PROJECTS = new Set([JJ.slug]);
 const MALAD_WA =
   "Hi Shree Giriraj, I am looking at new projects in Malad West. My budget is about ___ for a ___ BHK. Can you send me the launches that fit?";
 
-export const revalidate = 60;
+export const revalidate = 86400;
 
 /** Under 150 characters; the page intro in messages is longer. English only. */
 const EN_META_DESCRIPTION =

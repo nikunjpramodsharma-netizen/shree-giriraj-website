@@ -12,7 +12,11 @@ import {
 } from "@/lib/i18n-content";
 import { pageUrls, SERVICE_SLUGS, RETIRED_SERVICE_SLUGS } from "@/lib/seo";
 
-export const revalidate = 60;
+export const revalidate = 86400;
+// Only the pages listed by generateStaticParams exist. Anything else is an
+// instant 404 instead of a server render, so bots probing made up URLs cost
+// no compute (Vercel paused the site for CPU on 1 Dec 2026).
+export const dynamicParams = false;
 
 type LocaleIndexRow = { slug: string; locales: Locale[] };
 

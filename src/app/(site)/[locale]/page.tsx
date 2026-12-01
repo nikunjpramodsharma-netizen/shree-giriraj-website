@@ -72,7 +72,7 @@ export async function generateMetadata({
 }
 
 // Re-fetch content periodically so CMS edits show up without a redeploy.
-export const revalidate = 60;
+export const revalidate = 86400;
 
 type Config = { type?: string; displayPrice?: string; note?: LocalizedValue<string> };
 type GridProject = {
