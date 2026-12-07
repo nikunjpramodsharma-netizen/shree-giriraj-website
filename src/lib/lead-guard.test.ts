@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { isDisposableEmail, isValidPhone, sentTooFast } from "@/lib/lead-guard";
+import { isDisposableEmail, isValidPhone, sentTooFast, toSheetText } from "@/lib/lead-guard";
 
 describe("lead spam checks", () => {
   it("accepts real phone numbers in the ways people write them", () => {
@@ -25,5 +25,12 @@ describe("lead spam checks", () => {
     expect(sentTooFast(800)).toBe(true);
     expect(sentTooFast(12000)).toBe(false);
     expect(sentTooFast(undefined)).toBe(false);
+  });
+
+  it("keeps a +91 phone and formula-like text as plain text in the sheet", () => {
+    expect(toSheetText("+91 98765 43210")).toBe("'+91 98765 43210");
+    expect(toSheetText("=HYPERLINK(1)")).toBe("'=HYPERLINK(1)");
+    expect(toSheetText("9876543210")).toBe("9876543210");
+    expect(toSheetText(undefined)).toBe(undefined);
   });
 });

@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { NextResponse } from "next/server";
 import { site } from "@/lib/config";
 import { subjectFor, textFor, htmlFor, type Lead } from "@/lib/lead-email";
-import { isDisposableEmail, isValidPhone, sentTooFast } from "@/lib/lead-guard";
+import { isDisposableEmail, isValidPhone, sentTooFast, toSheetText } from "@/lib/lead-guard";
 
 export const runtime = "nodejs";
 // The health check must read the live environment, never a value frozen at build time.
@@ -63,7 +63,14 @@ async function appendToSheet(lead: Lead): Promise<void> {
     const res = await fetch(SHEET_URL, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ receivedAt: new Date().toISOString(), ...lead }),
+      // Every text value is made sheet safe, so "+91 ..." stays a phone number
+      // instead of a broken formula. The email keeps the values exactly as typed.
+      body: JSON.stringify({
+        receivedAt: new Date().toISOString(),
+        ...Object.fromEntries(
+          Object.entries(lead).map(([k, v]) => [k, typeof v === "string" ? toSheetText(v) : v]),
+        ),
+      }),
       // Apps Script runs the script, then answers 302 pointing at a one time
       // content URL. Following that redirect is what fails: fetch reissues the
       // request as a GET the key does not authorise, and a 401 comes back for

@@ -68,3 +68,16 @@ export function sentTooFast(elapsedMs: unknown): boolean {
   if (typeof elapsedMs !== "number" || !Number.isFinite(elapsedMs)) return false;
   return elapsedMs >= 0 && elapsedMs < MIN_FILL_MS;
 }
+
+/**
+ * Make a value safe to land in a Google Sheet cell.
+ *
+ * Sheets reads a cell that starts with =, +, - or @ as a formula. A phone
+ * typed as "+91 98765 43210" became "#ERROR!" in the lead sheet on 4 December
+ * 2026, losing the number. A leading apostrophe tells Sheets to keep the text
+ * as typed and is not shown in the cell. This also stops formula injection.
+ */
+export function toSheetText(value: string | undefined): string | undefined {
+  if (value === undefined) return undefined;
+  return /^[=+\-@]/.test(value) ? "'" + value : value;
+}
