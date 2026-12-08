@@ -210,6 +210,8 @@ For a new project, you pay in stages as construction moves. Under RERA section 4
 
 We are a MahaRERA registered agency, number A51800005726, in real estate since 1996 and at our Borivali office since 2005. We do the checks in steps 4 and 5 before you pay a token. We work out stamp duty and registration in rupees before you commit. Then we stay with you through registration and the society transfer.
 
+Buying in the western suburbs? Our pages for the [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency) show the pockets we cover and what each size costs.
+
 ---
 
 ## Common questions

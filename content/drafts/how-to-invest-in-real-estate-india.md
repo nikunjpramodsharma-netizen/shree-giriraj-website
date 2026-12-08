@@ -188,6 +188,8 @@ Our [side by side comparison](/blog/under-construction-vs-ready-to-move-flat) se
 
 Two more reads: the [rent deposit article](/blog/rent-deposit-months-western-suburbs) explains the deposit, and our [rentals service](/services/rentals) finds the tenant.
 
+Buying in Borivali, Kandivali or Malad? Our pages for the [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency) show the pockets we work in and what flats there ask and rent for.
+
 ---
 
 ## Common questions

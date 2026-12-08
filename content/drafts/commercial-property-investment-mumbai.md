@@ -154,6 +154,8 @@ Work out the funding before you negotiate. A commercial purchase needs more of y
 5. **The title and the outgoings.** The same checks as a flat, plus who has been paying the property tax and on what basis.
 6. **What it lets for today.** Not what the seller says it could let for, but what a tenant pays or would pay this month.
 
+We check all six on units in Borivali, Kandivali and Malad West. Our pages for the [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency) show the pockets we cover.
+
 ---
 
 ## Common questions

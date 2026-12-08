@@ -212,6 +212,8 @@ After registration, we can collect the Index 2 and the possession papers with yo
 
 If you want to let the flat, our [rentals service](/services/rentals) finds a tenant, registers the leave and licence agreement and files the police intimation. Day to day upkeep of the flat stays with you or your family, as we do not offer property management.
 
+Buying in Mumbai's western suburbs? Our pages for the [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency) show the pockets we cover. We share the flat and the building on a video call for buyers abroad.
+
 Tax rules apply to NRI purchases and rents, so speak to a chartered accountant.
 
 ---

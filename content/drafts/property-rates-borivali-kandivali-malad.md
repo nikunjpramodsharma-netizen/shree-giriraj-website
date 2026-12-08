@@ -196,6 +196,8 @@ Net yield, after society charges, tax and empty months, is always lower. Our [re
 
 Selling? The [flat valuation calculator](/tools/property-valuation-calculator-mumbai) applies your pocket's rate to your own area.
 
+For a specific building, ask the office that walks these pockets every week. Our pages for the [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency) show the pockets we cover and how we work.
+
 ---
 
 ## Common questions

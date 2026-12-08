@@ -336,6 +336,30 @@ export const POST_OFFERS: Record<string, PostOffer> = {
     button: "Find shops and offices",
     intentKey: "intentBuy",
   },
+  "schools-in-borivali-west": {
+    heading: "Chosen the school? See the flats around it",
+    body: "Tell us the school, the size and your budget. We send flats to buy or rent in Borivali on an easy school run, each with a word on the society, usually the same day.",
+    whatsapp:
+      "Hi Shree Giriraj, we are looking near ___ school in Borivali. We need a ___ BHK to ___ (buy or rent) and our budget is about ___.",
+    button: "Find flats near the school",
+    intentKey: "intentBuy",
+  },
+  "schools-in-kandivali-west": {
+    heading: "Chosen the school? See the flats around it",
+    body: "Tell us the school, the size and your budget. We send flats to buy or rent in Kandivali on an easy school run, each with a word on the society, usually the same day.",
+    whatsapp:
+      "Hi Shree Giriraj, we are looking near ___ school in Kandivali. We need a ___ BHK to ___ (buy or rent) and our budget is about ___.",
+    button: "Find flats near the school",
+    intentKey: "intentBuy",
+  },
+  "schools-in-malad-west": {
+    heading: "Chosen the school? See the flats around it",
+    body: "Tell us the school, the size and your budget. We send flats to buy or rent in Malad on an easy school run, each with a word on the society, usually the same day.",
+    whatsapp:
+      "Hi Shree Giriraj, we are looking near ___ school in Malad. We need a ___ BHK to ___ (buy or rent) and our budget is about ___.",
+    button: "Find flats near the school",
+    intentKey: "intentBuy",
+  },
   "flats-by-budget-borivali-kandivali-malad": {
     heading: "Know your budget? See the flats it reaches",
     body: "Send your budget, the size and the suburb you prefer. We reply with the flats that fit and the cash you need on top, usually the same day.",

@@ -150,6 +150,8 @@ Shree Giriraj Real Estate is a MahaRERA registered agency, number A51800005726, 
 
 [Message us on WhatsApp](https://wa.me/919324974133?text=Hi%20Shree%20Giriraj%2C%20I%20am%20looking%20to%20buy%20a%20shop%20or%20office%20in%20___.%20My%20budget%20is%20about%20___.) or see how we work on our [shops and offices page](/services/commercial-plots).
 
+Buying a home as well? Our pages for the [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency) show the pockets we cover and what flats cost there.
+
 ---
 
 ## Common questions

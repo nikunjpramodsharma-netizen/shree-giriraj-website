@@ -213,6 +213,8 @@ Owning the 1 BHK costs about 77,950 rupees a month. In Kandivali West, NoBroker'
 
 So the same monthly outgo could rent a 2 BHK with room to spare, or a 3 BHK near the middle of its band. That is worth a look if space matters more to you than ownership today.
 
+Either way, we can show you both. As a [real estate agency in Kandivali West](/areas/kandivali/real-estate-agency), [Borivali West](/areas/borivali-west/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency), we arrange rentals and resales in the same pockets.
+
 ---
 
 ## Common questions

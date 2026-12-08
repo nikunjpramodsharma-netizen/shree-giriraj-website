@@ -136,6 +136,8 @@ Yes, and they are most of what is for sale. Square Yards' September 2026 page fo
 
 See [flats for sale in Borivali West](/areas/borivali-west/flats-for-sale) and [Kandivali West](/areas/kandivali/flats-for-sale). To choose between the two, read [under construction or ready to move](/blog/under-construction-vs-ready-to-move-flat).
 
+Our pages for the [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency) and [Kandivali West](/areas/kandivali/real-estate-agency) show the pockets we cover, for resale and new launches alike.
+
 ---
 
 ## Common questions

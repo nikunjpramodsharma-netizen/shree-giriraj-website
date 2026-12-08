@@ -211,6 +211,8 @@ Start with a polite written reminder to the secretary, with a copy of your notic
 
 A seller who has these ready can sign the agreement the week a buyer says yes.
 
+Selling in Borivali, Kandivali or Malad? Our pages for the [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency) show the pockets we cover and how we work in each.
+
 ---
 
 ## Common questions

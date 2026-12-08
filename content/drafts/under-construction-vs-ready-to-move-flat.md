@@ -188,6 +188,8 @@ For new launches, see [new projects in Borivali West and Kandivali West](/guides
 
 **Both:** stamp duty and registration in rupees before you commit, and a straight answer from someone who has been inside the building. We do both for you.
 
+See how we work in each suburb on our pages for the [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency).
+
 ---
 
 ## Common questions

@@ -213,6 +213,8 @@ Near the Malad offices, the 1 BHK's speed often wins. In Borivali and Thakur Vil
 
 **A property returns rent while you hold it and whatever the market gives when you sell; yield measures only the first.** A flat in an older building may let well and sell slowly. A newer one may show a lower yield and sell far more easily. So use yield to check that the income is sound, then judge the building and the pocket on their own.
 
+For the pockets themselves, our pages for the [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency) set out what each size asks and rents for, side by side.
+
 ---
 
 ## Common questions

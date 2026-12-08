@@ -214,6 +214,8 @@ That certificate, from a structural engineer registered with the BMC, is often w
 
 **Some members sell before or after redevelopment, and some buy a bigger flat elsewhere.** Both are normal choices, and we handle both in Borivali, Kandivali and Malad. Our [resale flats service](/services/resale-flats) advises on the asking price and brings serious buyers. Our [new project bookings service](/services/new-project-bookings) reads the MahaRERA page with you before you book; see the [new projects in Borivali West](/guides/new-projects-borivali-west).
 
+Our pages for the [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency) and [Kandivali West](/areas/kandivali/real-estate-agency) show the pockets we cover and what flats in them ask and rent for, which helps when you are weighing a sale against the wait.
+
 ---
 
 ## Common questions

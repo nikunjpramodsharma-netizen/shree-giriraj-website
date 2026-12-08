@@ -192,6 +192,8 @@ A MHADA flat needs the Board's NOC for rent, then the registered agreement, and 
 
 Looking for a flat to rent yourself? See the [flats for rent in Borivali West](/areas/borivali-west/flats-for-rent), [Kandivali West](/areas/kandivali/flats-for-rent) and [Malad West](/areas/malad/flats-for-rent), with asking rents by size. The usual [deposit is two to three months](/blog/rent-deposit-months-western-suburbs) in newer societies.
 
+Letting a flat in these suburbs? As a [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency), we file the police form with every tenancy we arrange.
+
 ---
 
 ## Common questions

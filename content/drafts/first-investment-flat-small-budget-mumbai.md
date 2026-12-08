@@ -205,6 +205,8 @@ A token is the first sum you pay to hold a flat. Before it moves, we check:
 
 Hold your first flat through a full year before you plan a second. Our [investment advisory service](/services/investment-advisory) works the numbers for the next step with you.
 
+To see which pockets we cover and what a 1 BHK rents for in each, visit our pages for the [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency).
+
 ---
 
 ## Common questions

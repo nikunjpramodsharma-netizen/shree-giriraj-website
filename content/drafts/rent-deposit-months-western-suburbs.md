@@ -175,6 +175,8 @@ If one is missing, fix it before the money moves. With all four in place, the re
 
 You can [register the agreement online](/blog/leave-and-licence-agreement-mumbai), and a landlord can read how [filing the police form for your tenant](/blog/tenant-police-verification-mumbai) works. If your building is going for redevelopment, read about [renting while your building is rebuilt](/blog/redevelopment-borivali-kandivali).
 
+Renting or letting in these suburbs? As a [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency), we register every leave and licence agreement we arrange.
+
 ---
 
 ## Common questions

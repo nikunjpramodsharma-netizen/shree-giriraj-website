@@ -138,6 +138,8 @@ We check the reckoner value for the specific building three times. First before 
 
 **Want the market price instead?** See the asking rates for [Borivali West](/areas/borivali-west/flats-for-sale), [Kandivali West](/areas/kandivali/flats-for-sale) and [Malad West](/areas/malad/flats-for-sale). Selling? Our [resale flats service](/services/resale-flats) prices the flat against recent asking rates in your pocket and finds the buyer.
 
+For how we work in each suburb, see our pages for the [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency).
+
 ---
 
 ## Common questions

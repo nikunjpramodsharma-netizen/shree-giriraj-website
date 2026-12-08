@@ -167,6 +167,8 @@ Sale money lands in an Indian account first. What can go abroad depends on how y
 
 Tax applies to NRI purchases and sales, so speak to a chartered accountant before you list.
 
+Choosing a flat in Borivali, Kandivali or Malad from abroad? Our pages for the [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency) show the pockets we cover, and our guide to [buying a Mumbai flat from abroad](/blog/buy-flat-in-mumbai-from-abroad) gives the steps.
+
 ---
 
 ## Common questions

@@ -69,6 +69,9 @@ export const PUBLISHED_ON: Record<string, string> = {
   "charkop-mhada-row-house-for-sale": "2026-11-27",
   "flats-by-budget-borivali-kandivali-malad": "2026-11-27",
   "gorai-row-house-bungalow-for-sale": "2026-11-27",
+  "schools-in-borivali-west": "2026-12-08",
+  "schools-in-kandivali-west": "2026-12-08",
+  "schools-in-malad-west": "2026-12-08",
   // Long form guides under /guides.
   "how-to-check-a-builder-rera-page": "2026-11-14",
   "new-projects-borivali-west": "2026-11-14",

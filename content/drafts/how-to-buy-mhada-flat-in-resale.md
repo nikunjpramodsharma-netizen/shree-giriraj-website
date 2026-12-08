@@ -175,6 +175,8 @@ These limits are from MHADA's Right to Public Services notification of 13 July 2
 
 Browse what is on offer in [Borivali West](/areas/borivali-west/flats-for-sale), [Kandivali](/areas/kandivali/flats-for-sale) and [Malad](/areas/malad/flats-for-sale). Or [send your budget on WhatsApp](https://wa.me/919324974133?text=Hi%20Shree%20Giriraj%2C%20I%20am%20looking%20for%20a%20MHADA%20resale%20flat%20in%20___.%20It%20should%20be%20a%20___%20BHK%20and%20my%20budget%20is%20about%20___.), free and with no obligation. Our [resale flats service](/services/resale-flats) then handles the agreement and the registration, and the [MHADA paperwork service](/services/mhada-paperwork) handles the Board's file.
 
+Our pages for the [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency) show the pockets we cover and how we work in each.
+
 ---
 
 ## Common questions

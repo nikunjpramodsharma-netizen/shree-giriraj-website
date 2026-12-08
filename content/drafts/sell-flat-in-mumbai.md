@@ -194,3 +194,5 @@ At most 25,500 rupees from the seller in Mumbai: a 500 rupee transfer fee plus a
 [Send us the society name, the size and the floor on WhatsApp](https://wa.me/919324974133?text=Hi%20Shree%20Giriraj%2C%20I%20want%20to%20sell%20my%20flat%20in%20___%20%28society%20___%29.%20It%20is%20a%20___%20BHK%20on%20the%20___%20floor.%20Please%20send%20recent%20registered%20sales%20near%20my%20building%20and%20a%20fair%20listing%20price.). We reply with recent registered sales near your building and a fair listing price, usually the same day. It is free, with no obligation.
 
 Buying your next home at the same time? See what each size asks in [Borivali West](/areas/borivali-west/flats-for-sale), [Kandivali West](/areas/kandivali/flats-for-sale) and [Malad West](/areas/malad/flats-for-sale), and we can shortlist it in the same chat.
+
+Our pages for the [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency) show the pockets we cover and how we work in each.

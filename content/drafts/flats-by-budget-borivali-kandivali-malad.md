@@ -219,6 +219,8 @@ EMI is in rupees a month. State Bank of India published its home loan rate as st
 
 Tell us your budget and the pocket you like, and we reply with the flats that fit, the building checked and the stamp duty worked out in rupees. Shree Giriraj is a real estate agency, in real estate since 1996 and at our Borivali office since 2005. For your first flat, read [buying your first flat in Mumbai, step by step](/blog/buy-first-flat-in-mumbai). Buying to let instead? Read [your first investment flat on a smaller budget](/blog/first-investment-flat-small-budget-mumbai).
 
+To see the pockets we cover in each suburb and what each size asks and rents for, visit our pages for the [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency).
+
 It is free, with no obligation, and we usually reply the same day. [Message us on WhatsApp](https://wa.me/919324974133?text=Hi%20Shree%20Giriraj%2C%20my%20budget%20is%20about%20___%20and%20I%20am%20looking%20in%20___.%20Can%20you%20share%20three%20flats%20that%20fit%3F) and we will start with your budget.
 
 ---

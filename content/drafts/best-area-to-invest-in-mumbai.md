@@ -177,6 +177,8 @@ Conveyance means the society holds the legal title to its land. Read [what conve
 
 We do the arithmetic on a real flat. Give us a building and a budget. We tell you what it lets for, who the tenant would be, and what the society's outgoings are. We also tell you what the pocket is like to live in and to sell from.
 
+Each suburb has its own page on how we work there, with the pockets we cover and what flats cost and rent: our [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency).
+
 [Send us your budget and a pocket on WhatsApp](https://wa.me/919324974133?text=Hi%20Shree%20Giriraj%2C%20I%20want%20to%20invest%20in%20a%20flat%20in%20___.%20My%20budget%20is%20about%20___.%20Which%20pockets%20fit%3F) and we send the flats that fit, usually the same day.
 
 ---

@@ -217,6 +217,8 @@ Section 24 treats a written licence agreement as conclusive evidence of its term
 
 Looking for a flat to rent? See the [flats for rent in Borivali West](/areas/borivali-west/flats-for-rent), [Kandivali West](/areas/kandivali/flats-for-rent) and [Malad West](/areas/malad/flats-for-rent), with asking rents by size.
 
+Each suburb has its own page on how we work there: our [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency).
+
 ---
 
 ## Common questions

@@ -351,11 +351,24 @@ export function interlinksForService(slug: string, locale: string): Interlinks {
   };
 }
 
+/**
+ * The schools guide for each suburb (8 December 2026). Families choose the
+ * school first and the flat second, and "schools in <suburb>" is searched
+ * more than any flat search in these suburbs, so each area page leads its
+ * reading list with its own suburb's guide rather than all three.
+ */
+const AREA_SCHOOLS: Record<string, string> = {
+  "borivali-west": "schools-in-borivali-west",
+  kandivali: "schools-in-kandivali-west",
+  malad: "schools-in-malad-west",
+};
+
 export function interlinksForArea(slug: string, locale: string): Interlinks {
+  const schools = AREA_SCHOOLS[slug];
   return {
     services: serviceCards(AREA_RECIPE.services, locale),
     tools: toolCards(AREA_RECIPE.tools),
-    articles: articleCards(AREA_RECIPE.articles),
+    articles: articleCards([...(schools ? [schools] : []), ...AREA_RECIPE.articles]),
     areas: areaCards(slug),
     projects: projectCards(slug),
   };

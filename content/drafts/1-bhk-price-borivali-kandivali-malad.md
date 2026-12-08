@@ -176,6 +176,8 @@ If a 1 BHK fits today, ask yourself where you will be in five years. Some buyers
 
 For the full path from budget to keys, read [buying your first flat in Mumbai, step by step](/blog/buy-first-flat-in-mumbai).
 
+Want to see what a 1 BHK looks like in your budget? Our pages for the [real estate agency in Borivali West](/areas/borivali-west/real-estate-agency), [Kandivali West](/areas/kandivali/real-estate-agency) and [Malad West](/areas/malad/real-estate-agency) show the pockets we cover and what each size asks and rents for there.
+
 ---
 
 ## Common questions
