@@ -186,6 +186,35 @@ Net yield, after society charges, tax and empty months, is always lower. Our [re
 
 ---
 
+## What did flats actually close at with our office?
+
+**Between June and December 2026 our office closed 2 BHK flats at ₹1.60 to ₹2.30 crore and 3 BHK flats at ₹2.25 to ₹3.60 crore across seven pockets of Borivali West, Kandivali and Malad West.** Each pocket has two flats below, one 2 BHK and one 3 BHK, listed by the final agreed price. Nothing else about a flat is shared: no building, society, month or client.
+
+| Pocket | Flat | Area | Final agreed price | Per sq ft | Parking |
+| --- | --- | --- | --- | --- | --- |
+| [Yogi Nagar](/blog/yogi-nagar-borivali-west) | 2 BHK | about 720 sq ft | ₹2.22 crore | about ₹30,700 | 1 |
+| [Yogi Nagar](/blog/yogi-nagar-borivali-west) | 3 BHK | about 1,400 sq ft | ₹3.60 crore | about ₹25,700 | 1 |
+| [I.C. Colony](/blog/ic-colony-borivali-west) | 2 BHK | about 600 sq ft | ₹1.70 crore | about ₹28,300 | 1 |
+| [I.C. Colony](/blog/ic-colony-borivali-west) | 3 BHK | about 900 sq ft | ₹2.80 crore | about ₹31,100 | 1 |
+| [MHB Colony](/blog/mhb-colony-borivali-west) | 2 BHK | about 680 sq ft | ₹2.25 crore | about ₹33,100 | 1 |
+| [MHB Colony](/blog/mhb-colony-borivali-west) | 3 BHK | about 930 sq ft | ₹2.75 crore | about ₹29,600 | 1 |
+| [Thakur Village](/blog/thakur-village-kandivali-east) | 2 BHK | about 660 sq ft | ₹1.60 crore | about ₹24,400 | 1 |
+| [Thakur Village](/blog/thakur-village-kandivali-east) | 3 BHK | about 950 sq ft | ₹2.25 crore | about ₹23,700 | 1 |
+| [Charkop](/blog/charkop-kandivali-west) | 2 BHK | about 640 sq ft | ₹1.75 crore | about ₹27,300 | 1 |
+| [Charkop](/blog/charkop-kandivali-west) | 3 BHK | about 920 sq ft | ₹2.70 crore | about ₹29,300 | 1 |
+| [Evershine Nagar](/blog/evershine-nagar-malad-west) | 2 BHK | about 750 sq ft | ₹2.30 crore | about ₹30,900 | 1 |
+| [Evershine Nagar](/blog/evershine-nagar-malad-west) | 3 BHK | about 1,260 sq ft | ₹3.50 crore | about ₹27,800 | 1 |
+| [Orlem](/blog/orlem-malad-west) | 2 BHK | about 660 sq ft | ₹2.00 crore | about ₹30,300 | 1 |
+| [Orlem](/blog/orlem-malad-west) | 3 BHK | about 900 sq ft | ₹2.80 crore | about ₹31,100 | 1 |
+
+**Where these figures come from.** Our own office's deal records, June to December 2026, shared with the owners' details removed and refreshed as more deals close.
+
+These are final agreed prices, each including one parking. Every flat differs: the amenities in the building, where it sits in the pocket, its facing (east, west and so on), the floor and the age of the building all move the price. They are a record of what closed, not a quote or a promise. Thakur Village is in Kandivali East and the other Kandivali pocket, Charkop, is in Kandivali West.
+
+Compare the prices with the table above: the portal averages put a 2 BHK of about 700 sq ft at ₹1.90 crore in Kandivali West, about ₹2.15 crore in Borivali West and ₹1.98 to ₹2.16 crore in Malad West, and a 3 BHK of about 950 sq ft at about ₹2.58, ₹2.92 and ₹2.68 to ₹2.93 crore. The agreed prices sit around those figures, with each flat's size and pocket moving it up or down. Portals and agreements measure area in different ways, so compare the flat prices, not the per foot figures. Asking rates are where talks start, which is why agreed prices per sq ft often sit below them. Want the same for your flat? [Ask for a price check on WhatsApp](https://wa.me/919324974133?text=Hi%20Shree%20Giriraj%2C%20I%20would%20like%20a%20price%20check%20for%20my%20flat.%20It%20is%20a%20___%20BHK%20of%20about%20___%20sq%20ft%20in%20___.), free and with no obligation.
+
+---
+
 ## How should I read these numbers?
 
 **Treat every figure here as an asking rate, then check registered sales before you agree a price.** Three habits help:

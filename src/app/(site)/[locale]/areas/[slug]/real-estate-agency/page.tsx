@@ -17,6 +17,8 @@ import { site, waLink } from "@/lib/config";
 import { showPhone } from "@/lib/card";
 import { getArea } from "@/lib/areas";
 import { FLAT_LISTINGS } from "@/lib/flats";
+import { OfficeDeals } from "@/components/OfficeDeals";
+import { dealsForArea } from "@/lib/office-deals";
 import { AGENCY_PAGES, agencyListingLinks, agencyPagePath, getAgencyPage, priceRows } from "@/lib/agency-pages";
 
 export const revalidate = 86400;
@@ -153,6 +155,8 @@ export default function AgencyPage({ params }: { params: { locale: string; slug:
             .
           </p>
         </section>
+
+        <OfficeDeals deals={dealsForArea(p.slug)} place={p.place} id="office-deals" />
 
         <section className="mt-12" aria-labelledby="what-we-do">
           <h2 id="what-we-do" className="text-2xl text-ink md:text-3xl">

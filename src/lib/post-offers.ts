@@ -360,6 +360,62 @@ export const POST_OFFERS: Record<string, PostOffer> = {
     button: "Find flats near the school",
     intentKey: "intentBuy",
   },
+  "yogi-nagar-borivali-west": {
+    heading: "Thinking of a flat in Yogi Nagar? Ask for a price check",
+    body: "Tell us the size and the building type. We reply with what similar flats in Yogi Nagar have closed at and what is asked now, usually the same day, free and with no obligation.",
+    whatsapp:
+      "Hi Shree Giriraj, I would like a price check for a ___ BHK of about ___ sq ft in Yogi Nagar, Borivali. My budget is about ___.",
+    button: "Ask for a price check",
+    intentKey: "intentBuy",
+  },
+  "ic-colony-borivali-west": {
+    heading: "Thinking of a flat in I.C. Colony? Ask for a price check",
+    body: "Tell us the size and the building type. We reply with what similar flats in I.C. Colony have closed at and what is asked now, usually the same day, free and with no obligation.",
+    whatsapp:
+      "Hi Shree Giriraj, I would like a price check for a ___ BHK of about ___ sq ft in I.C. Colony, Borivali. My budget is about ___.",
+    button: "Ask for a price check",
+    intentKey: "intentBuy",
+  },
+  "mhb-colony-borivali-west": {
+    heading: "Thinking of a flat in MHB Colony? Ask for a price check",
+    body: "Tell us the size and the building type. We reply with what similar flats in MHB Colony have closed at and what is asked now, usually the same day, free and with no obligation.",
+    whatsapp:
+      "Hi Shree Giriraj, I would like a price check for a ___ BHK of about ___ sq ft in MHB Colony, Borivali. My budget is about ___.",
+    button: "Ask for a price check",
+    intentKey: "intentBuy",
+  },
+  "thakur-village-kandivali-east": {
+    heading: "Thinking of a flat in Thakur Village? Ask for a price check",
+    body: "Tell us the size and the building type. We reply with what similar flats in Thakur Village have closed at and what is asked now, usually the same day, free and with no obligation.",
+    whatsapp:
+      "Hi Shree Giriraj, I would like a price check for a ___ BHK of about ___ sq ft in Thakur Village, Kandivali. My budget is about ___.",
+    button: "Ask for a price check",
+    intentKey: "intentBuy",
+  },
+  "charkop-kandivali-west": {
+    heading: "Thinking of a flat in Charkop? Ask for a price check",
+    body: "Tell us the size and the building type. We reply with what similar flats in Charkop have closed at and what is asked now, usually the same day, free and with no obligation.",
+    whatsapp:
+      "Hi Shree Giriraj, I would like a price check for a ___ BHK of about ___ sq ft in Charkop, Kandivali. My budget is about ___.",
+    button: "Ask for a price check",
+    intentKey: "intentBuy",
+  },
+  "evershine-nagar-malad-west": {
+    heading: "Thinking of a flat in Evershine Nagar? Ask for a price check",
+    body: "Tell us the size and the building type. We reply with what similar flats in Evershine Nagar have closed at and what is asked now, usually the same day, free and with no obligation.",
+    whatsapp:
+      "Hi Shree Giriraj, I would like a price check for a ___ BHK of about ___ sq ft in Evershine Nagar, Malad. My budget is about ___.",
+    button: "Ask for a price check",
+    intentKey: "intentBuy",
+  },
+  "orlem-malad-west": {
+    heading: "Thinking of a flat in Orlem? Ask for a price check",
+    body: "Tell us the size and the building type. We reply with what similar flats in Orlem have closed at and what is asked now, usually the same day, free and with no obligation.",
+    whatsapp:
+      "Hi Shree Giriraj, I would like a price check for a ___ BHK of about ___ sq ft in Orlem, Malad. My budget is about ___.",
+    button: "Ask for a price check",
+    intentKey: "intentBuy",
+  },
   "flats-by-budget-borivali-kandivali-malad": {
     heading: "Know your budget? See the flats it reaches",
     body: "Send your budget, the size and the suburb you prefer. We reply with the flats that fit and the cash you need on top, usually the same day.",

@@ -7,6 +7,8 @@ import { site, waLink } from "@/lib/config";
 import { showPhone } from "@/lib/card";
 import { SHORTLIST_SUBURB_FOR_AREA } from "@/lib/shortlist";
 import { BHK_PAGES, lakhOrCrore, type BhkPage } from "@/lib/bhk-pages";
+import { OfficeDeals } from "@/components/OfficeDeals";
+import { dealsForArea } from "@/lib/office-deals";
 
 /**
  * One size in one suburb: /areas/{area}/{n}-bhk-flats-for-sale.
@@ -121,6 +123,13 @@ export function BhkFlatsPage({ page: p, areaName, locale }: { page: BhkPage; are
             so ask us what any price is quoted on.
           </p>
         </section>
+
+        <OfficeDeals
+          deals={dealsForArea(p.area).filter((d) => `${d.bhk} BHK` === p.size)}
+          place={p.place}
+          id="office-deals"
+          heading={`${p.size} flats our office closed, June to December 2026`}
+        />
 
         <section className="mt-12 grid gap-6 md:grid-cols-2">
           <div className="rounded-2xl border border-line bg-white p-6">

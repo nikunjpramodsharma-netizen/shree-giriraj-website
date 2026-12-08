@@ -72,6 +72,13 @@ export const PUBLISHED_ON: Record<string, string> = {
   "schools-in-borivali-west": "2026-12-08",
   "schools-in-kandivali-west": "2026-12-08",
   "schools-in-malad-west": "2026-12-08",
+  "yogi-nagar-borivali-west": "2026-12-09",
+  "ic-colony-borivali-west": "2026-12-09",
+  "mhb-colony-borivali-west": "2026-12-09",
+  "thakur-village-kandivali-east": "2026-12-09",
+  "charkop-kandivali-west": "2026-12-09",
+  "evershine-nagar-malad-west": "2026-12-09",
+  "orlem-malad-west": "2026-12-09",
   // Long form guides under /guides.
   "how-to-check-a-builder-rera-page": "2026-11-14",
   "new-projects-borivali-west": "2026-11-14",
