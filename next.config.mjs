@@ -1,4 +1,5 @@
 import createNextIntlPlugin from "next-intl/plugin";
+import { englishOnlyRedirects, localeRewrites } from "./locale-routes.mjs";
 
 const withNextIntl = createNextIntlPlugin();
 
@@ -108,7 +109,14 @@ const nextConfig = {
       // otherwise become a complete duplicate of the English site.
       { source: "/en", destination: "/", permanent: true },
       { source: "/en/:path*", destination: "/:path*", permanent: true },
+      // English only sections have no translated pages (see locale-routes.mjs).
+      ...englishOnlyRedirects(),
     ];
+  },
+  // Unprefixed English URLs map onto the [locale] routes here, not in
+  // middleware, to keep the Hobby plan's Fluid Active CPU low.
+  async rewrites() {
+    return localeRewrites();
   },
   images: {
     // Optimised photographs were expiring after the default sixty seconds, so

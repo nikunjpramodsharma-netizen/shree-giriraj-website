@@ -1,82 +1,69 @@
 import { describe, it, expect } from "vitest";
 import { NextRequest } from "next/server";
+import { pathToRegexp } from "next/dist/compiled/path-to-regexp";
 import middleware, { config } from "./middleware";
+import { ENGLISH_ONLY_SECTIONS, englishOnlyRedirects, localeRewrites } from "../locale-routes.mjs";
+import { ENGLISH_ONLY_PREFIXES } from "./lib/seo";
 
-describe("locale detection middleware", () => {
-  it("redirects a first-time Hindi-preferring visitor to /hi", () => {
-    const req = new NextRequest("https://example.com/", {
-      headers: { "accept-language": "hi-IN,hi;q=0.9" },
-    });
-    const res = middleware(req);
-    expect(res.headers.get("location")).toContain("/hi");
+describe("home page language detection (middleware, '/' only)", () => {
+  it("runs only on the home page", () => {
+    expect(config.matcher).toEqual(["/"]);
   });
 
-  it("redirects a first-time Marathi-preferring visitor to /mr", () => {
-    const req = new NextRequest("https://example.com/", {
-      headers: { "accept-language": "mr-IN,mr;q=0.9" },
-    });
-    const res = middleware(req);
-    expect(res.headers.get("location")).toContain("/mr");
+  it.each([
+    ["hi-IN,hi;q=0.9", "/hi"],
+    ["mr-IN,mr;q=0.9", "/mr"],
+    ["gu-IN,gu;q=0.9", "/gu"],
+  ])("sends a first time %s visitor to %s", (lang, prefix) => {
+    const res = middleware(new NextRequest("https://example.com/", { headers: { "accept-language": lang } }));
+    expect(res.headers.get("location")).toContain(prefix);
   });
 
-  it("redirects a first-time Gujarati-preferring visitor to /gu", () => {
-    const req = new NextRequest("https://example.com/", {
-      headers: { "accept-language": "gu-IN,gu;q=0.9" },
-    });
-    const res = middleware(req);
-    expect(res.headers.get("location")).toContain("/gu");
-  });
-
-  it("leaves English visitors on the unprefixed path", () => {
-    const req = new NextRequest("https://example.com/projects", {
-      headers: { "accept-language": "en-US,en;q=0.9" },
-    });
-    const res = middleware(req);
-    // "as-needed" prefix strategy: English never redirects to /en.
+  it("leaves an English visitor on /", () => {
+    const res = middleware(new NextRequest("https://example.com/", { headers: { "accept-language": "en-US,en;q=0.9" } }));
     expect(res.headers.get("location")).toBeNull();
   });
 
   it("respects an existing NEXT_LOCALE cookie over Accept-Language", () => {
-    const req = new NextRequest("https://example.com/", {
-      headers: { "accept-language": "hi-IN,hi;q=0.9", cookie: "NEXT_LOCALE=mr" },
-    });
-    const res = middleware(req);
+    const res = middleware(
+      new NextRequest("https://example.com/", { headers: { "accept-language": "hi-IN,hi;q=0.9", cookie: "NEXT_LOCALE=mr" } }),
+    );
     expect(res.headers.get("location")).toContain("/mr");
   });
+});
 
-  it("leaves the digital card alone and still handles ordinary pages", () => {
-    const matcher = new RegExp(`^${config.matcher[0]}$`);
-    expect(matcher.test("/card")).toBe(false);
-    expect(matcher.test("/card/pramod-sharma.vcf")).toBe(false);
-    expect(matcher.test("/projects")).toBe(true);
-    expect(matcher.test("/cardamom")).toBe(true);
-  });
+describe("locale rewrites (next.config, no function CPU)", () => {
+  const rule = localeRewrites().beforeFiles[0];
+  const re = pathToRegexp(rule.source, []);
 
-  it("never sends a Hindi browser on an English only page to a locale 404", () => {
-    for (const path of ["/tools/rental-yield-calculator", "/blog/mhada-flat-transfer", "/areas/kandivali", "/contact", "/guides", "/about"]) {
-      const req = new NextRequest(`https://example.com${path}`, {
-        headers: { "accept-language": "hi-IN,hi;q=0.9" },
-      });
-      const res = middleware(req);
-      expect(res.headers.get("location"), path).toBeNull();
+  it("maps every unprefixed English page onto /en", () => {
+    expect(rule.destination).toBe("/en/:path");
+    for (const p of ["/projects", "/areas/malad/real-estate-agency", "/blog/charkop-kandivali-west", "/tools/home-loan-emi-calculator", "/cardamom", "/hindi"]) {
+      expect(re.test(p), p).toBe(true);
     }
   });
 
-  it("ignores a Gujarati cookie on an English only page", () => {
-    const req = new NextRequest("https://example.com/tools", {
-      headers: { cookie: "NEXT_LOCALE=gu" },
-    });
-    expect(middleware(req).headers.get("location")).toBeNull();
+  it("leaves locales, internals, the studio, the card and files alone", () => {
+    for (const p of ["/", "/en", "/hi", "/hi/projects", "/mr/blog", "/gu/services/rentals", "/api/lead", "/_next/static/x.js", "/_vercel/insights", "/studio", "/studio/desk", "/card", "/card/pramod-sharma.vcf", "/sitemap.xml", "/robots.txt", "/llms.txt", "/blog/hero.jpg"]) {
+      expect(re.test(p), p).toBe(false);
+    }
+  });
+});
+
+describe("English only sections", () => {
+  it("match ENGLISH_ONLY_PREFIXES in seo.ts", () => {
+    expect(ENGLISH_ONLY_SECTIONS.map((s) => `/${s}`)).toEqual([...ENGLISH_ONLY_PREFIXES]);
   });
 
-  it("sends a prefixed English only URL to the English page", () => {
-    const res = middleware(new NextRequest("https://example.com/mr/tools/home-loan-emi-calculator"));
-    expect(res.status).toBe(308);
-    expect(new URL(res.headers.get("location")!).pathname).toBe("/tools/home-loan-emi-calculator");
-  });
-
-  it("leaves the translated blog index under its locale", () => {
-    const res = middleware(new NextRequest("https://example.com/hi/blog"));
-    expect(res.headers.get("location")).toBeNull();
+  it("send a prefixed URL permanently to the English page, except the translated blog", () => {
+    const [bare, deep] = englishOnlyRedirects();
+    const bareRe = pathToRegexp(bare.source, []);
+    const deepRe = pathToRegexp(deep.source, []);
+    expect(bare.permanent && deep.permanent).toBe(true);
+    expect(deepRe.test("/mr/tools/home-loan-emi-calculator")).toBe(true);
+    expect(bareRe.test("/hi/contact")).toBe(true);
+    expect(deepRe.test("/gu/areas/kandivali")).toBe(true);
+    expect(bareRe.test("/hi/blog") || deepRe.test("/hi/blog/x")).toBe(false);
+    expect(deepRe.test("/hi/services/rentals")).toBe(false);
   });
 });
