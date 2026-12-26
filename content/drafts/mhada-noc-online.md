@@ -181,6 +181,6 @@ A MHADA NOC is the Mumbai Board's written consent for something you want to do w
 
 ## We will file it for you
 
-Our [MHADA paperwork service](/services/mhada-paperwork) prepares the application and the file against the Board's own list. We apply through the right route and follow it until the certificate is in your hands, for MHADA flats anywhere in Mumbai. [Tell us the flat and the NOC you need on WhatsApp](https://wa.me/919324974133?text=Hi%20Shree%20Giriraj%2C%20I%20need%20a%20MHADA%20NOC%20for%20___%20for%20my%20flat%20in%20___.) and we will tell you what the file needs, free, usually the same day.
+As [MHADA consultants in Mumbai](/services/mhada-paperwork), we prepare the application and the file against the Board's own list. We apply through the right route and follow it until the certificate is in your hands, for MHADA flats anywhere in Mumbai. [Tell us the flat and the NOC you need on WhatsApp](https://wa.me/919324974133?text=Hi%20Shree%20Giriraj%2C%20I%20need%20a%20MHADA%20NOC%20for%20___%20for%20my%20flat%20in%20___.) and we will tell you what the file needs, free, usually the same day.
 
 If the NOC is for a sale and the flat is in Borivali, Kandivali or Malad, we can also find the buyer. Buying one instead? Start with [how to buy a MHADA flat in resale](/blog/how-to-buy-mhada-flat-in-resale).

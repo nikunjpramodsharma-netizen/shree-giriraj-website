@@ -1,7 +1,7 @@
 ---
 title: "Yogi Nagar, Borivali West: what living there is like and what flats closed at"
-metaTitle: "Yogi Nagar, Borivali West: flats, metro, schools"
-metaDescription: "Yogi Nagar, Borivali West: where it is, the metro and station, schools, and what 2 and 3 BHK flats closed at with our office in 2026."
+metaTitle: "Yogi Nagar, Borivali West: prices, pin code"
+metaDescription: "Yogi Nagar, Borivali West: which pin code to use, the metro and station, schools, and what 2 and 3 BHK flats closed at with our office in 2026."
 slug: yogi-nagar-borivali-west
 category: Buying
 heroImage: /blog/yogi-nagar-borivali-west.jpg
@@ -20,7 +20,7 @@ note: >
   that already appear in src/lib/areas.ts are repeated from there. Portal
   figures are attributed to their portal and month and are not edited.
 answer: >
-  Yogi Nagar is a pocket of Borivali West on the Eksar Road side, with newer towers near Metro Line 2A. NoBroker's May 2026 figures put it at 27,000 to 33,800 rupees per sq ft, and our office currently quotes from ₹35,000 per sq ft, negotiable. Our office closed a 2 BHK and a 3 BHK here between June and December 2026.
+  Yogi Nagar is a pocket of Borivali West on the Eksar Road side, near Metro Line 2A, with the pin code 400091 or 400092. NoBroker's May 2026 figures put it at 27,000 to 33,800 rupees per sq ft, and our office currently quotes from ₹35,000 per sq ft, negotiable. Our office closed a 2 BHK and a 3 BHK here between June and December 2026.
 sources:
   - label: "India Post pincode directory, post office records for Borivali West, read 9 December 2026"
     url: https://api.postalpincode.in/postoffice/Borivali
@@ -46,11 +46,11 @@ readNext:
 
 ## The short answer
 
-**Yogi Nagar is a pocket of Borivali West on the Eksar Road side, with newer towers near Metro Line 2A.** NoBroker's May 2026 figures put it at 27,000 to 33,800 rupees per sq ft, and our office currently quotes from ₹35,000 per sq ft, negotiable. Our office closed a 2 BHK and a 3 BHK here between June and December 2026.
+**Yogi Nagar is a pocket of Borivali West on the Eksar Road side, near Metro Line 2A, with the pin code 400091 or 400092.** NoBroker's May 2026 figures put it at 27,000 to 33,800 rupees per sq ft, and our office currently quotes from ₹35,000 per sq ft, negotiable. Our office closed a 2 BHK and a 3 BHK here between June and December 2026.
 
 ---
 
-## Where is Yogi Nagar, and how do you get there?
+## Yogi Nagar pin code, metro and station
 
 Yogi Nagar is in Borivali West, the side of Borivali that lies west of the Western Railway line, on the Eksar Road side of the suburb. India Post lists two post offices for the suburb, Borivali (400091) and Borivali West (400092), and local listings use both codes for Yogi Nagar, so which one applies depends on the address. We therefore do not give a single code here.
 

@@ -169,7 +169,7 @@ No, a society nomination does not make the nominee the Board's allottee. It tell
 
 Start with the death certificate and the heirship certificate. Then settle the society's position, and the rest of the file follows.
 
-Our [MHADA paperwork service](/services/mhada-paperwork) handles this for flats anywhere in Mumbai. We assemble the application against the Board's list, then take it through the Estate Manager's office. [Tell us the flat and the heirs on WhatsApp](https://wa.me/919324974133?text=Hi%20Shree%20Giriraj%2C%20I%20need%20help%20transferring%20a%20MHADA%20flat%20into%20my%20name%20after%20a%20death%20in%20the%20family.%20The%20flat%20is%20in%20___.) and we will tell you what the file needs, free. For the matching step on the municipal record, read [mutation of property](/blog/mutation-of-property).
+Our [MHADA consultant service](/services/mhada-paperwork) handles this for flats anywhere in Mumbai. We assemble the application against the Board's list, then take it through the Estate Manager's office. [Tell us the flat and the heirs on WhatsApp](https://wa.me/919324974133?text=Hi%20Shree%20Giriraj%2C%20I%20need%20help%20transferring%20a%20MHADA%20flat%20into%20my%20name%20after%20a%20death%20in%20the%20family.%20The%20flat%20is%20in%20___.) and we will tell you what the file needs, free. For the matching step on the municipal record, read [mutation of property](/blog/mutation-of-property).
 
 ## Planning to sell or rent the flat after the transfer?
 

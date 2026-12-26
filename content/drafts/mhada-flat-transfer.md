@@ -237,6 +237,6 @@ Yes, to the family members the Mumbai Board's list names: the husband or wife, a
 
 ## We will handle the transfer for you
 
-Shree Giriraj Real Estate has worked in Mumbai property since 1996, from its Borivali West office since 2005, as a MahaRERA registered agency (A51800005726). As the agency handling your MHADA transfer, our [MHADA paperwork service](/services/mhada-paperwork) finds the right form for your case. We build the file against the Mumbai Board's own checklist. We work out the charge for your flat and line up the society's NOC. Then we follow the application until the flat stands in the new name, for MHADA flats anywhere in Mumbai.
+Shree Giriraj Real Estate has worked in Mumbai property since 1996, from its Borivali West office since 2005, as a MahaRERA registered agency (A51800005726). As the agency handling your MHADA transfer, our [MHADA consultant service](/services/mhada-paperwork) finds the right form for your case. We build the file against the Mumbai Board's own checklist. We work out the charge for your flat and line up the society's NOC. Then we follow the application until the flat stands in the new name, for MHADA flats anywhere in Mumbai.
 
 [Tell us the flat and how it is changing hands on WhatsApp](https://wa.me/919324974133?text=Hi%20Shree%20Giriraj%2C%20I%20need%20a%20MHADA%20transfer%20after%20a%20___%20%28sale%2C%20gift%20or%20death%29%20for%20my%20flat%20in%20___.). We will tell you what the file needs and what it will cost, free, usually the same day.

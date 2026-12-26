@@ -1,7 +1,7 @@
 ---
 title: "Orlem, Malad West: the village heart of Malad and what flats closed at"
-metaTitle: "Orlem, Malad West: flats, metro, schools"
-metaDescription: "Orlem, Malad West: pin code 400064, metro and station, schools, what living there is like, and what 2 and 3 BHK flats closed at with our office in 2026."
+metaTitle: "Orlem, Malad West: flat prices, pin code"
+metaDescription: "Orlem pin code is 400064, in Malad West. The metro and station, schools, local life, and what 2 and 3 BHK flats closed at with our office in 2026."
 slug: orlem-malad-west
 category: Buying
 heroImage: /blog/orlem-malad-west.jpg
@@ -50,7 +50,7 @@ readNext:
 
 ---
 
-## Where is Orlem, and how do you get there?
+## Orlem pin code, metro and station
 
 Orlem is in Malad West, on the Marve Road side. Its pin code is 400064, and India Post lists an Orlem sub post office under that code. Our area guide records that the area was once the village of Valnai, and the Metro Line 2A stop at Valnai carries that old name.
 

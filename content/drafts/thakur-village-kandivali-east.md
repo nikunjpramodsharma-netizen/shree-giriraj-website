@@ -1,7 +1,7 @@
 ---
 title: "Thakur Village, Kandivali East: wide roads, schools and what flats closed at"
-metaTitle: "Thakur Village, Kandivali East: flats, metro, schools"
-metaDescription: "Thakur Village, Kandivali East: pin code 400101, metro and station, schools, and what 2 and 3 BHK flats closed at with our office in 2026."
+metaTitle: "Thakur Village: flat prices, pin code, metro"
+metaDescription: "Thakur Village pin code is 400101. What 2 and 3 BHK flats closed at with our office in 2026, plus the metro, Kandivali station and the schools."
 slug: thakur-village-kandivali-east
 category: Buying
 heroImage: /blog/thakur-village-kandivali-east.jpg
@@ -54,7 +54,7 @@ readNext:
 
 ---
 
-## Where is Thakur Village, and how do you get there?
+## Thakur Village pin code, metro and station
 
 Thakur Village is in Kandivali East, on the east side of the Western Express Highway. Its pin code is 400101, the code India Post gives for the Kandivali East post office, and Wikipedia lists the same code for Thakur Village.
 

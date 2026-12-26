@@ -1,7 +1,7 @@
 ---
 title: "Evershine Nagar, Malad West: the premium pocket and what flats closed at"
-metaTitle: "Evershine Nagar, Malad West: flats, metro, schools"
-metaDescription: "Evershine Nagar, Malad West: where it is, the metro and station, schools, and what 2 and 3 BHK flats closed at with our office in 2026."
+metaTitle: "Evershine Nagar, Malad West: prices, metro"
+metaDescription: "Evershine Nagar, Malad West: what 2 and 3 BHK flats closed at with our office in 2026, plus the metro, Malad station, schools and which pin code to use."
 slug: evershine-nagar-malad-west
 category: Buying
 heroImage: /blog/evershine-nagar-malad-west.jpg
@@ -50,7 +50,7 @@ readNext:
 
 ---
 
-## Where is Evershine Nagar, and how do you get there?
+## Evershine Nagar pin code, metro and station
 
 Evershine Nagar is in Malad West, beside New Link Road. India Post lists a Malad West delivery post office under the code 400064, and some portals list a different code for Evershine Nagar itself, so check the code on the building's own address rather than relying on the pocket's name.
 

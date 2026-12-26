@@ -1,7 +1,7 @@
 ---
 title: "I.C. Colony, Borivali West: the East Indian heart of Borivali and what flats closed at"
-metaTitle: "I.C. Colony, Borivali West: flats, metro, schools"
-metaDescription: "I.C. Colony, Borivali West: pin code 400103, the metro, schools, what living there is like, and what 2 and 3 BHK flats closed at with our office in 2026."
+metaTitle: "I.C. Colony, Borivali West: prices, pin code"
+metaDescription: "I.C. Colony pin code is 400103, in Borivali West. What 2 and 3 BHK flats closed at with our office in 2026, plus the metro, schools and local life."
 slug: ic-colony-borivali-west
 category: Buying
 heroImage: /blog/ic-colony-borivali-west.jpg
@@ -48,11 +48,11 @@ readNext:
 
 ## The short answer
 
-**I.C.** Colony is a settled pocket of Borivali West with the pin code 400103, built around the Church of the Immaculate Conception, and Metro Line 2A stops at Mandapeshwar nearby. NoBroker's May 2026 figures run from 19,000 to 31,500 rupees per sq ft by the age of the building, and our office currently quotes from ₹32,000, negotiable.
+I.C. Colony is a settled pocket of Borivali West with the pin code 400103, built around the Church of the Immaculate Conception, and Metro Line 2A stops at Mandapeshwar nearby. NoBroker's May 2026 figures run from 19,000 to 31,500 rupees per sq ft by the age of the building, and our office currently quotes from ₹32,000, negotiable.
 
 ---
 
-## Where is I.C. Colony, and how do you get there?
+## I.C. Colony pin code, metro and station
 
 I.C. Colony is a locality of about 25 hectares in Borivali West. Its pin code is 400103, and India Post's records name Mandapeshwar as the post office for that code. The name comes from the Church of the Immaculate Conception, which stands at the colony's south eastern entrance.
 

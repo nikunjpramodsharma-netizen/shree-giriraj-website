@@ -125,6 +125,10 @@ MHADA is the Maharashtra Housing and Area Development Authority. A great many Mu
 
 We prepare the complete file against the Board's own document list, submit it to the right desk and follow it until it is decided. Every Mumbai Board file goes to the same office in Bandra East. So we take on flats in every suburb, and in the island city too.
 
+## What does a MHADA consultant do?
+
+A MHADA consultant prepares the application for a MHADA flat, checks it against the Board's document list, files it with the Estate Manager and follows it until it is decided. The decision is always the Board's. We are a private agency, separate from MHADA. What we bring is a complete file and someone to follow it. The time limits are 8 days for a rent NOC, 12 working days for a home loan NOC and 15 working days for sale permission. Our [guide to the MHADA NOC online](/blog/mhada-noc-online) explains each one.
+
 ## What you get
 
 - **Transfer of tenement** with the Mumbai Board's Estate Manager. Tenement is MHADA's word for a flat, and the Estate Manager is the officer who handles transfers. For a sale, a gift within the family, or a transfer to a legal heir.
@@ -191,14 +195,14 @@ export const REPO_SERVICES: Record<string, RepoService> = {
     body: COMMERCIAL_PLOTS_BODY,
   },
   "mhada-paperwork": {
-    title: "MHADA NOC, transfer and fees, all Mumbai",
-    heroHeading: "MHADA paperwork, handled end to end",
+    title: "MHADA consultant in Mumbai: NOC and transfer",
+    heroHeading: "MHADA consultant in Mumbai, for the whole file",
     heroSubheading:
       "Transfers, no objection certificates for sale, rent and loans, transfer to heirs and regularisation, for MHADA flats anywhere in Mumbai.",
     answer:
-      "Shree Giriraj Real Estate prepares and follows MHADA files for flats anywhere in Mumbai. We handle transfers, no objection certificates for sale, rent and loans, transfers to heirs and regularisation. The Mumbai Board's transfer charge is ₹45 to ₹60 per sq ft, capped at ₹15,000 to ₹35,000. The rent certificate has an eight day time limit.",
+      "Shree Giriraj Real Estate is a private MHADA consultant for flats anywhere in Mumbai. We prepare and follow the file for transfers, no objection certificates for sale, rent and loans, transfers to heirs and regularisation. The Mumbai Board's transfer charge is ₹45 to ₹60 per sq ft, capped at ₹15,000 to ₹35,000. The rent certificate has an eight day time limit.",
     seoDescription:
-      "MHADA NOC for sale or rent, transfer of tenement, transfer on death and regularisation for flats anywhere in Mumbai, filed with the Mumbai Board.",
+      "MHADA consultant for flats anywhere in Mumbai: NOC for sale, rent or a loan, transfer, transfer on death and regularisation, filed with the Mumbai Board.",
     body: MHADA_PAPERWORK_BODY,
   },
 };

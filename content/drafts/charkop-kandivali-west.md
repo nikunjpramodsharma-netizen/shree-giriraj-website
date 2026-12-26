@@ -1,7 +1,7 @@
 ---
 title: "Charkop, Kandivali West: the MHADA layout, the sectors and what flats closed at"
-metaTitle: "Charkop, Kandivali West: flats, metro, schools"
-metaDescription: "Charkop, Kandivali West: pin code 400067, the MHADA sectors, metro and station, and what 2 and 3 BHK flats closed at with our office in 2026."
+metaTitle: "Charkop, Kandivali West: prices, pin code"
+metaDescription: "Charkop pin code is 400067, in Kandivali West. The MHADA sectors, the metro and station, and what 2 and 3 BHK flats closed at with our office in 2026."
 slug: charkop-kandivali-west
 category: Buying
 heroImage: /blog/charkop-kandivali-west.jpg
@@ -52,7 +52,7 @@ readNext:
 
 ---
 
-## Where is Charkop, and how do you get there?
+## Charkop pin code, metro and station
 
 Charkop is in Kandivali West. Its pin code is 400067, which India Post gives for both the Charkop and Kandivali West post offices. It is a planned layout of MHADA, the state housing board: the sites and services scheme of 1986 cut the land into sectors by twelve metre roads and six metre lanes, with mangroves at Sector 8.
 

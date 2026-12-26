@@ -1,7 +1,7 @@
 ---
 title: "MHB Colony, Borivali West: where it is, the metro and what flats closed at"
-metaTitle: "MHB Colony, Borivali West: flats, metro, schools"
-metaDescription: "MHB Colony, Borivali West: where it is, metro and railway access, what living there is like, and what 2 and 3 BHK flats closed at with our office in 2026."
+metaTitle: "MHB Colony, Borivali West: prices, pin code"
+metaDescription: "MHB Colony, Borivali West: which pin code to use, the Shimpoli metro, Borivali station, and what 2 and 3 BHK flats closed at with our office in 2026."
 slug: mhb-colony-borivali-west
 category: Buying
 heroImage: /blog/mhb-colony-borivali-west.jpg
@@ -20,7 +20,7 @@ note: >
   that already appear in src/lib/areas.ts are repeated from there. Portal
   figures are attributed to their portal and month and are not edited.
 answer: >
-  MHB Colony is a housing board colony in Borivali West, near the Shimpoli end of Metro Line 2A and a short walk or bus ride from Borivali station. Our office currently quotes ₹30,000 to ₹32,000 per sq ft here. A 2 BHK and a 3 BHK closed through our office between June and December 2026.
+  MHB Colony is a housing board colony in Borivali West, near the Shimpoli end of Metro Line 2A. Addresses use the pin code 400091 or 400092. Our office currently quotes ₹30,000 to ₹32,000 per sq ft here. A 2 BHK and a 3 BHK closed through our office between June and December 2026.
 sources:
   - label: "India Post pincode directory, post office records for Borivali West, read 9 December 2026"
     url: https://api.postalpincode.in/postoffice/Borivali
@@ -46,11 +46,11 @@ readNext:
 
 ## The short answer
 
-**MHB Colony is a housing board colony in Borivali West, near the Shimpoli end of Metro Line 2A and a short walk or bus ride from Borivali station.** Our office currently quotes ₹30,000 to ₹32,000 per sq ft here. A 2 BHK and a 3 BHK closed through our office between June and December 2026.
+**MHB Colony is a housing board colony in Borivali West, near the Shimpoli end of Metro Line 2A. Addresses use the pin code 400091 or 400092.** Our office currently quotes ₹30,000 to ₹32,000 per sq ft here. A 2 BHK and a 3 BHK closed through our office between June and December 2026.
 
 ---
 
-## Where is MHB Colony, and how do you get there?
+## MHB Colony pin code, metro and station
 
 MHB Colony is in Borivali West, near the Shimpoli end of the suburb. MHB is the short form of the Maharashtra Housing Board, and the colony is a housing board layout, the kind our area guide describes as a colony built by MHADA, the state housing board, standing by the Borivali West metro. India Post lists Borivali (400091) and Borivali West (400092) as the post offices for the suburb, and listings use both for the colony, so we leave out a single code.
 

@@ -1,7 +1,7 @@
 ---
 title: "Ready reckoner rate in Mumbai 2026: what it means, zone rates for Borivali, Kandivali and Malad, and your stamp duty"
-metaTitle: "Ready reckoner rate Mumbai 2026, by zone"
-metaDescription: "What the ready reckoner rate means, the 2026 to 2027 zone rates for Borivali, Kandivali and Malad from e-ASR, and how they set your stamp duty."
+metaTitle: "Ready reckoner rate Mumbai 2026, by suburb"
+metaDescription: "Ready reckoner rates for 2026 to 2027 in Borivali West, Kandivali West, Malad West and Malad East, per sq m and per sq ft, and how they set your duty."
 slug: ready-reckoner-rate-mumbai
 category: Paperwork
 heroImage: /blog/ready-reckoner.jpg
@@ -64,26 +64,53 @@ These are the residential flat rates from the official e-ASR site, for the year 
 
 Each suburb is split into numbered zones. A zone is a block of streets or a main road, so check which zone your building falls in.
 
-| Area | e-ASR zone | Where the zone is | Per sq m (₹) | Per sq ft (₹) |
-|---|---|---|---|---|
-| Borivali West | 83/361 | Between the railway and S.V. Road | 1,03,630 | 9,628 |
-| Borivali West | 83/366 | West of S.V. Road, south of L.T. Road | 1,56,830 | 14,570 |
-| Borivali West | 83/367 | Buildings on S.V. Road | 1,58,610 | 14,735 |
-| Borivali West | 83/364 | Between Link Road and Eksar Road, north of L.T. Road | 1,44,600 | 13,434 |
-| Borivali West | 83/363 | West of Link Road, north of Gorai Road | 1,48,620 | 13,807 |
-| Borivali West | 83/365 | West of Link Road, south of Gorai Road | 1,08,160 | 10,048 |
-| Borivali West | 83/375 | Between Devidas Road and L.T. Road, east of Eksar Road | 1,73,040 | 16,076 |
-| Kandivali West | 79/353 | Between Borsapada Road and Malad, M.G. Cross Roads to Link Road | 1,57,850 | 14,665 |
-| Kandivali West | 79/354 | The older village area | 1,48,170 | 13,765 |
-| Kandivali West | 79/355 | North of Borsapada Road, Manthanpada Road to Link Road | 1,59,010 | 14,773 |
-| Kandivali West | 79/356 | Buildings on M.G. Road | 1,54,540 | 14,357 |
-| Malad West | 63/298 | Between S.V. Road and Link Road, south of Mamledarwadi Road | 1,47,580 | 13,711 |
-| Malad West | 63/301 | West of Link Road, Malad South | 1,93,910 | 18,015 |
-| Malad West | 64/305 | West of S.V. Road, Chunilal Girdharlal Marg to Mamledarwadi Road | 1,47,580 | 13,711 |
-| Malad West | 64/315 | Between S.V. Road and Link Road, Malad North | 1,50,840 | 14,014 |
-| Malad East | 62/291 | Between the railway and the Western Express Highway | 1,45,660 | 13,532 |
+### Ready reckoner rate in Borivali West
 
-Per square foot is the per square metre figure divided by 10.764, rounded. This table is a selection of the main residential zones, not the full list. Some zones carry a separate, lower or higher rate for named projects, slum areas or MHADA colonies.
+**The ready reckoner rate in Borivali West runs from ₹1,03,630 to ₹1,73,040 per sq m across the main zones we list, about ₹9,628 to ₹16,076 per sq ft.**
+
+| e-ASR zone | Where the zone is | Per sq m (₹) | Per sq ft (₹) |
+|---|---|---|---|
+| 83/361 | Between the railway and S.V. Road | 1,03,630 | 9,628 |
+| 83/366 | West of S.V. Road, south of L.T. Road | 1,56,830 | 14,570 |
+| 83/367 | Buildings on S.V. Road | 1,58,610 | 14,735 |
+| 83/364 | Between Link Road and Eksar Road, north of L.T. Road | 1,44,600 | 13,434 |
+| 83/363 | West of Link Road, north of Gorai Road | 1,48,620 | 13,807 |
+| 83/365 | West of Link Road, south of Gorai Road | 1,08,160 | 10,048 |
+| 83/375 | Between Devidas Road and L.T. Road, east of Eksar Road | 1,73,040 | 16,076 |
+
+### Ready reckoner rate in Kandivali West
+
+**The ready reckoner rate in Kandivali West runs from ₹1,48,170 to ₹1,59,010 per sq m across the main zones we list, about ₹13,765 to ₹14,773 per sq ft.**
+
+| e-ASR zone | Where the zone is | Per sq m (₹) | Per sq ft (₹) |
+|---|---|---|---|
+| 79/353 | Between Borsapada Road and Malad, M.G. Cross Roads to Link Road | 1,57,850 | 14,665 |
+| 79/354 | The older village area | 1,48,170 | 13,765 |
+| 79/355 | North of Borsapada Road, Manthanpada Road to Link Road | 1,59,010 | 14,773 |
+| 79/356 | Buildings on M.G. Road | 1,54,540 | 14,357 |
+
+### Ready reckoner rate in Malad West
+
+**The ready reckoner rate in Malad West runs from ₹1,47,580 to ₹1,93,910 per sq m across the main zones we list, about ₹13,711 to ₹18,015 per sq ft.**
+
+| e-ASR zone | Where the zone is | Per sq m (₹) | Per sq ft (₹) |
+|---|---|---|---|
+| 63/298 | Between S.V. Road and Link Road, south of Mamledarwadi Road | 1,47,580 | 13,711 |
+| 63/301 | West of Link Road, Malad South | 1,93,910 | 18,015 |
+| 64/305 | West of S.V. Road, Chunilal Girdharlal Marg to Mamledarwadi Road | 1,47,580 | 13,711 |
+| 64/315 | Between S.V. Road and Link Road, Malad North | 1,50,840 | 14,014 |
+
+### Ready reckoner rate in Malad East
+
+**The ready reckoner rate in Malad East is ₹1,45,660 per sq m, about ₹13,532 per sq ft, in the main zone between the railway and the Western Express Highway.**
+
+| e-ASR zone | Where the zone is | Per sq m (₹) | Per sq ft (₹) |
+|---|---|---|---|
+| 62/291 | Between the railway and the Western Express Highway | 1,45,660 | 13,532 |
+
+### How to read these rates
+
+Per square foot is the per square metre figure divided by 10.764, rounded. These tables are a selection of the main residential zones, not the full list. Some zones carry a separate, lower or higher rate for named projects, slum areas or MHADA colonies.
 
 **How to read a rate:** it is the starting value for a flat in that zone. The department's valuation rules then adjust it for the specific flat, including the age deduction explained below.
 

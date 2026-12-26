@@ -223,6 +223,6 @@ If you are buying, ask the seller for this letter on the first visit and check t
 
 ## Papers missing? We trace them
 
-A certified copy from the Board's file can keep your sale, loan or transfer moving. Our [MHADA paperwork service](/services/mhada-paperwork) prepares the Form 9 application for certified copies. We work out which papers your sale, loan or transfer needs, and follow the file with the Estate Manager, for MHADA flats anywhere in Mumbai.
+A certified copy from the Board's file can keep your sale, loan or transfer moving. Our [MHADA consultant service in Mumbai](/services/mhada-paperwork) prepares the Form 9 application for certified copies. We work out which papers your sale, loan or transfer needs, and follow the file with the Estate Manager, for MHADA flats anywhere in Mumbai.
 
 Shree Giriraj Real Estate has worked in Mumbai property since 1996, from its Borivali West office since 2005, as a MahaRERA registered agency (A51800005726). [Tell us the flat and which papers are missing on WhatsApp](https://wa.me/919324974133?text=Hi%20Shree%20Giriraj%2C%20my%20MHADA%20allotment%20letter%20is%20missing%20for%20my%20flat%20in%20___.), and we will tell you what the file needs, free, usually the same day.

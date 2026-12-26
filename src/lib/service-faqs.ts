@@ -184,6 +184,10 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
   ],
   "mhada-paperwork": [
     {
+      q: "Do I need a MHADA consultant to get a NOC?",
+      a: "No, a flat owner can apply for a MHADA NOC directly, and the rent application is open to anyone on the Aaple Sarkar portal. A MHADA consultant helps when the file has several parts, such as a sale with a loan, a transfer to heirs or a missing allotment letter. The Estate Manager of the Mumbai Board decides either way.",
+    },
+    {
       q: "Which MHADA paperwork does Shree Giriraj handle?",
       a: "Shree Giriraj Real Estate handles every MHADA permission a flat owner needs: transfer of tenement, and the no objection certificates for sale, rent and a loan. Also transfer on the death of the original allottee, regularisation, and the society's lease and land transfer papers. Tell us what you hold and we will tell you which of these you need.",
       href: "/blog/mhada-flat-transfer",
